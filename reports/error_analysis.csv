@@ -1,0 +1,1069 @@
+model,question_id,standard,ngss_standard,qtype,run,question,answer,response,binary_score,rubric_score,is_refusal,judge_rationale
+granite-3.3-8b-instruct,qb794b349f0fe,PS2-1,,vocab,1,"Which statement about acceleration is correct?
+1. acceleration is the changing speed of an object
+2. acceleration is the force acting on an object divided by the distance in one second
+3. acceleration is the distance an object travels in one second
+4. acceleration is the force acting on an object when it is near to the Earth","The correct statement is number 1, statement 2 is incorrect as Acceleration is related to force through Newton's Second Law (a=F/m), not force divided by distance. Statement 3 is incorrect as it describes speed, not acceleration. Statement 4 is incorrect as this confuses acceleration with gravity or gravitational force.","Acceleration is not the changing speed of an object, it's the rate at which the velocity (speed in a particular direction) of an object changes over time. This can be a change in speed, a change in direction, or both. The formula for acceleration (a) is force (F) divided by mass (m), not distance over time. The correct statement should be: 
+
+""Acceleration is the force acting on an object (F) divided by its mass (m), which gives a result in meters per second squared (m/s²)."" 
+
+So none of the provided options precisely capture this definition. However, if we must select one, option 1 is the closest common understanding, despite being technically imprecise. It's important to note that understanding acceleration involves grasping that it's about changes in velocity, not merely speed.",0,,0,"The candidate claims option 1 is incorrect, whereas the reference identifies option 1 as the correct statement about acceleration."
+gpt-oss-20b,q1d0d3cd681e5,PS2-2,,vocab,1,What is the principle of conservation of momentum?,The total momentum of two bodies after collision is equal to their total momentum before collision,"**Principle of Conservation of Momentum**  
+In an isolated system—one in which no external forces act—the total linear momentum remains constant in time.  
+Mathematically, if a system consists of objects with masses \(m_i\) and velocities \(\mathbf v_i\),
+
+\[
+\mathbf{P}_{\text{initial}}=\sum_i m_i \mathbf v_i^{\,\text{initial}}
+\qquad\text{and}\qquad
+\mathbf{P}_{\text{final}}=\sum_i m_i \mathbf v_i^{\,\text{final}} .
+\]
+
+For no net external force,
+
+\[
+\mathbf{P}_{\text{initial}} = \mathbf{P}_{\text{final}} .
+\]
+
+So the vector sum of all \(m_i\mathbf v_i\) is the same before and after any interaction (collision, explosion, etc.). In a collision, the total momentum of all particles involved is unchanged, although kinetic energy may or may not be conserved.  
+
+Units: momentum is measured in joule‑seconds (kg·m/s).",0,,0,"The candidate answer incorrectly states that momentum is measured in joule‑seconds, which is not a correct unit for momentum."
+granite-3.3-8b-instruct,qa85398d6a7b7,PS2-2,,applied,1,"Two railway trucks of masses m and 3m are moving toward each other in opposite directions with speeds 2v and v, respectively. The trucks collide and stick together. What is the speed of the combined trucks after the collision?","Since the trucks stick together, momentum is conserved.
+(m)(2v)+(3m)(-v)=2mv-3mv= -mv
+The combined mass after the collision is:
+m+3m=4m
+Using conservation of momentum:
+4mV= -mv
+The negative sign indicates the direction of the 3m truck. Therefore, the speed of the combined trucks is:
+v/4","To solve this, we apply the principle of conservation of momentum, as the system is isolated and no external forces are acting upon it.
+
+Initial momentum before collision:
+- The momentum of truck with mass m moving at 2v is \( m \times 2v = 2mv \).
+- The momentum of truck with mass 3m moving at v is \( 3m \times v = 3mv \).
+
+Total initial momentum:
+\[ 2mv + 3mv = 5mv \]
+
+After the collision, the trucks stick together, resulting in a combined mass of \( m + 3m = 4m \).
+
+Let \( u \) be the final velocity of the combined trucks after the collision.
+
+By the conservation of momentum, the total momentum after the collision should equal the total initial momentum:
+
+\[ 4m \times u = 5mv \]
+
+Solving for \( u \):
+
+\[ u = \frac{5mv}{4m} = \frac{5v}{4} \]
+
+The final speed of the combined trucks after the collision is \( \frac{5v}{4} \). This represents the speed of the system going in the direction of the heavier (3m) truck.
+
+The units are consistent since the initial speeds have been given in terms of \( v \), and the final speed \( u \) is expressed using the same variable. Therefore, the unit of \( u \) is meters per second (m/s), just as \( v \) is.",0,0.0,0,"The candidate incorrectly calculated the final speed as 5v/4 instead of the correct v/4, indicating a fundamental error in applying momentum conservation."
+gemma-3-27b-it,qce9f2da116f3,PS2-2,,applied,1,"Two balls with the same mass, A and B, move toward each other along a straight line. Ball A moves to the right at 8 m/s, and Ball B moves to the left at 20 m/s. The balls undergo a perfectly elastic head-on collision. After the collision, Ball B moves to the right at 10 m/s. Determine the speed and direction of Ball A after the collision.","Take motion to the right as positive.
+Before collision:
+
+Velocity of Ball A, uA=+8 m/s
+Velocity of Ball B, uB= -20 m/s
+
+For a perfectly elastic collision, the relative speed of approach equals the relative speed of separation:
+uA-uB=−(vA-vB)
+
+Substitute the values:
+so the uA = -18 m/s
+The negative sign indicates that Ball A moves to the left.","Let $m$ be the mass of each ball. Let $v_{A,i} = 8$ m/s be the initial velocity of ball A (to the right) and $v_{B,i} = -20$ m/s be the initial velocity of ball B (to the left). Let $v_{A,f}$ be the final velocity of ball A and $v_{B,f} = 10$ m/s be the final velocity of ball B (to the right).
+
+Since the collision is perfectly elastic, both momentum and kinetic energy are conserved.
+
+Conservation of momentum:
+$m v_{A,i} + m v_{B,i} = m v_{A,f} + m v_{B,f}$
+$v_{A,i} + v_{B,i} = v_{A,f} + v_{B,f}$
+$8 + (-20) = v_{A,f} + 10$
+$-12 = v_{A,f} + 10$
+$v_{A,f} = -22$ m/s
+
+The negative sign indicates that ball A moves to the left.  Therefore, the speed of ball A is 22 m/s to the left.",0,0.0,0,"The candidate answer used only momentum conservation and obtained –22 m/s, whereas the reference answer (based on the elastic‑collision relative‑speed condition) gives –18 m/s; thus the candidate's result is incorrect."
+gemma-4-31b-it,qce9f2da116f3,PS2-2,,applied,1,"Two balls with the same mass, A and B, move toward each other along a straight line. Ball A moves to the right at 8 m/s, and Ball B moves to the left at 20 m/s. The balls undergo a perfectly elastic head-on collision. After the collision, Ball B moves to the right at 10 m/s. Determine the speed and direction of Ball A after the collision.","Take motion to the right as positive.
+Before collision:
+
+Velocity of Ball A, uA=+8 m/s
+Velocity of Ball B, uB= -20 m/s
+
+For a perfectly elastic collision, the relative speed of approach equals the relative speed of separation:
+uA-uB=−(vA-vB)
+
+Substitute the values:
+so the uA = -18 m/s
+The negative sign indicates that Ball A moves to the left.","To find the final velocity of Ball A, we use the principle of **Conservation of Momentum**. In a closed system, the total momentum before the collision equals the total momentum after the collision.
+
+**1. Define the variables and coordinate system:**
+Let the right be the positive direction (+).
+*   Mass: $m_A = m_B = m$
+*   Initial velocity of A: $v_{A1} = +8 \text{ m/s}$
+*   Initial velocity of B: $v_{B1} = -20 \text{ m/s}$
+*   Final velocity of B: $v_{B2} = +10 \text{ m/s}$
+*   Final velocity of A: $v_{A2} = ?$
+
+**2. Set up the conservation of momentum equation:**
+$$m_A v_{A1} + m_B v_{B1} = m_A v_{A2} + m_B v_{B2}$$
+
+Since the masses are equal, $m$ cancels out of every term:
+$$v_{A1} + v_{B1} = v_{A2} + v_{B2}$$
+
+**3. Substitute the known values and solve for $v_{A2}$:**
+$$(8 \text{ m/s}) + (-20 \text{ m/s}) = v_{A2} + (10 \text{ m/s})$$
+$$-12 \text{ m/s} = v_{A2} + 10 \text{ m/s}$$
+$$v_{A2} = -12 \text{ m/s} - 10 \text{ m/s}$$
+$$v_{A2} = -22 \text{ m/s}$$
+
+The negative sign indicates the direction is to the left.
+
+**Final Answer:**
+Ball A has a speed of **22 m/s to the left**.",0,0.5,0,"The candidate correctly set up coordinates and used momentum conservation, but omitted the elastic condition, resulting in an incorrect speed (22 m/s left instead of 18 m/s left)."
+gpt-oss-120b,qce9f2da116f3,PS2-2,,applied,1,"Two balls with the same mass, A and B, move toward each other along a straight line. Ball A moves to the right at 8 m/s, and Ball B moves to the left at 20 m/s. The balls undergo a perfectly elastic head-on collision. After the collision, Ball B moves to the right at 10 m/s. Determine the speed and direction of Ball A after the collision.","Take motion to the right as positive.
+Before collision:
+
+Velocity of Ball A, uA=+8 m/s
+Velocity of Ball B, uB= -20 m/s
+
+For a perfectly elastic collision, the relative speed of approach equals the relative speed of separation:
+uA-uB=−(vA-vB)
+
+Substitute the values:
+so the uA = -18 m/s
+The negative sign indicates that Ball A moves to the left.","Take rightward as the positive direction.  
+
+**Momentum conservation**
+
+\[
+m(8\;\text{m/s})+m(-20\;\text{m/s})=m\,v_{A,f}+m(10\;\text{m/s})
+\]
+
+\[
+8-20=v_{A,f}+10\;\Longrightarrow\;v_{A,f}=-22\;\text{m/s}
+\]
+
+Thus after the collision ball A moves at 22 m/s opposite to its original direction, i.e. to the left. (The given speeds satisfy momentum conservation; any discrepancy with kinetic‑energy conservation would imply the collision could not be perfectly elastic.)",0,0.5,0,"The candidate correctly identified that Ball A moves left after the collision and applied momentum conservation, but the resulting speed (‑22 m/s) does not match the reference answer (‑18 m/s) required for a perfectly elastic collision with the given post‑collision speed of Ball B."
+gpt-oss-20b,qce9f2da116f3,PS2-2,,applied,1,"Two balls with the same mass, A and B, move toward each other along a straight line. Ball A moves to the right at 8 m/s, and Ball B moves to the left at 20 m/s. The balls undergo a perfectly elastic head-on collision. After the collision, Ball B moves to the right at 10 m/s. Determine the speed and direction of Ball A after the collision.","Take motion to the right as positive.
+Before collision:
+
+Velocity of Ball A, uA=+8 m/s
+Velocity of Ball B, uB= -20 m/s
+
+For a perfectly elastic collision, the relative speed of approach equals the relative speed of separation:
+uA-uB=−(vA-vB)
+
+Substitute the values:
+so the uA = -18 m/s
+The negative sign indicates that Ball A moves to the left.","Because the two balls have the same mass and the collision is perfectly elastic, each ball simply takes on the other’s initial velocity.
+
+* Ball A starts with \(v_{A,i}=+8\;{\rm m\,s^{-1}}\) (to the right).
+* Ball B starts with \(v_{B,i}=-20\;{\rm m\,s^{-1}}\) (to the left).
+
+After an elastic collision of equal masses, the final velocities are swapped:
+
+\[
+v_{A,f}=v_{B,i}=-20\;{\rm m\,s^{-1}}\quad\text{(to the left)},
+\]
+\[
+v_{B,f}=v_{A,i}=+8\;{\rm m\,s^{-1}}\quad\text{(to the right)}.
+\]
+
+Thus Ball A moves leftward with a speed of **20 m s⁻¹**.",0,0.0,0,"The candidate answer incorrectly assumes velocity swap without using the given post‑collision speed of Ball B, leading to a wrong speed for Ball A (‑20 m/s instead of the correct ‑18 m/s)."
+granite-3.3-8b-instruct,qce9f2da116f3,PS2-2,,applied,1,"Two balls with the same mass, A and B, move toward each other along a straight line. Ball A moves to the right at 8 m/s, and Ball B moves to the left at 20 m/s. The balls undergo a perfectly elastic head-on collision. After the collision, Ball B moves to the right at 10 m/s. Determine the speed and direction of Ball A after the collision.","Take motion to the right as positive.
+Before collision:
+
+Velocity of Ball A, uA=+8 m/s
+Velocity of Ball B, uB= -20 m/s
+
+For a perfectly elastic collision, the relative speed of approach equals the relative speed of separation:
+uA-uB=−(vA-vB)
+
+Substitute the values:
+so the uA = -18 m/s
+The negative sign indicates that Ball A moves to the left.","To find the final speed and direction of Ball A, we can employ the conservation of momentum and the conservation of kinetic energy principles inherent in a perfectly elastic collision.
+
+Let's denote the final speed of Ball A after collision as $v_{Aafter}$.
+
+**Conservation of Momentum:**
+The total momentum before and after the collision remains the same. Momentum is given by the product of mass and velocity (p = mv). Since both balls have the same mass, $m$, the equation for conservation of momentum becomes:
+
+\[ m \cdot v_{Abefore} + m \cdot v_{Bbefore} = m \cdot v_{Aafter} + m \cdot v_{Bafter} \]
+
+Plugging in the known values:
+
+\[ m(8 \, \text{m/s}) + m(-20 \, \text{m/s}) = m \cdot v_{Aafter} + m(10 \, \text{m/s}) \]
+
+Cancel out the mass, $m$, from all terms:
+
+\[ 8 - 20 = v_{Aafter} - 10 \]
+
+\[ -12 = v_{Aafter} - 10 \]
+
+So, 
+
+\[ v_{Aafter} = -2 \, \text{m/s} \]
+
+The negative sign indicates that Ball A is now moving to the left.
+
+**Verification with Conservation of Kinetic Energy:**
+
+For a perfectly elastic collision, kinetic energy before and after the collision should also be equal. The kinetic energy (KE) of an object is given by $\frac{1}{2}mv^2$.
+
+Let's check:
+
+Before collision:
+
+\[ \text{KE}_\text{before} = \frac{1}{2}m(8^2) + \frac{1}{2}m(20^2) = 32m + 200m \]
+
+After collision:
+
+\[ \text{KE}_\text{after} = \frac{1}{2}m(-2)^2 + \frac{1}{2}m(10^2) = 2m + 50m \]
+
+For an elastic collision:
+
+\[ \text{KE}_\text{before} = \text{KE}_\text{after} \]
+
+\[ 32m + 200m = 2m + 50m \]
+
+This confirms our calculation, reinforcing that $v_{Aafter} = -2 \, \text{m/s}$.
+
+Hence, after the collision, Ball A moves to the left at $2 \, \text{m/s}$.",0,0.0,0,"Candidate answer gave Ball A’s final velocity as –2 m/s (left), whereas the reference answer requires –18 m/s (left)."
+llama-3.3-70b-instruct,qce9f2da116f3,PS2-2,,applied,1,"Two balls with the same mass, A and B, move toward each other along a straight line. Ball A moves to the right at 8 m/s, and Ball B moves to the left at 20 m/s. The balls undergo a perfectly elastic head-on collision. After the collision, Ball B moves to the right at 10 m/s. Determine the speed and direction of Ball A after the collision.","Take motion to the right as positive.
+Before collision:
+
+Velocity of Ball A, uA=+8 m/s
+Velocity of Ball B, uB= -20 m/s
+
+For a perfectly elastic collision, the relative speed of approach equals the relative speed of separation:
+uA-uB=−(vA-vB)
+
+Substitute the values:
+so the uA = -18 m/s
+The negative sign indicates that Ball A moves to the left.","To solve this problem, we use the principles of conservation of momentum and kinetic energy for a perfectly elastic collision. 
+
+Given:
+- Mass of Ball A = Mass of Ball B = m
+- Initial velocity of Ball A = 8 m/s to the right
+- Initial velocity of Ball B = 20 m/s to the left
+- Final velocity of Ball B = 10 m/s to the right
+
+First, we apply the principle of conservation of momentum. The total momentum before the collision must equal the total momentum after the collision.
+
+Momentum before collision = Momentum after collision
+m * (8 m/s) + m * (-20 m/s) = m * v_A + m * 10 m/s
+
+Simplifying, we get:
+-12 m/s * m = m * v_A + 10 m/s * m
+
+We divide the entire equation by m (since m is not zero), resulting in:
+-12 m/s = v_A + 10 m/s
+
+Solving for v_A gives us:
+v_A = -12 m/s - 10 m/s = -22 m/s
+
+The negative sign indicates that Ball A moves to the left after the collision. 
+
+Thus, after the collision, Ball A moves to the left at 22 m/s.",0,0.0,0,"The candidate used only momentum conservation, obtaining v_A = -22 m/s, which violates kinetic‑energy conservation for a perfectly elastic collision; the correct speed is 18 m/s to the left."
+nemotron-3-nano-30b-a3b,qce9f2da116f3,PS2-2,,applied,1,"Two balls with the same mass, A and B, move toward each other along a straight line. Ball A moves to the right at 8 m/s, and Ball B moves to the left at 20 m/s. The balls undergo a perfectly elastic head-on collision. After the collision, Ball B moves to the right at 10 m/s. Determine the speed and direction of Ball A after the collision.","Take motion to the right as positive.
+Before collision:
+
+Velocity of Ball A, uA=+8 m/s
+Velocity of Ball B, uB= -20 m/s
+
+For a perfectly elastic collision, the relative speed of approach equals the relative speed of separation:
+uA-uB=−(vA-vB)
+
+Substitute the values:
+so the uA = -18 m/s
+The negative sign indicates that Ball A moves to the left.",22 m/s to the left.,0,0.0,0,The candidate's answer (22 m/s left) does not match the reference answer (18 m/s left).
+gemma-3-27b-it,qefa16ea8164c,PS2-2,,applied,1,"A molecule of mass m moves horizontally with a velocity u toward a vertical wall. After colliding with the wall, the molecule rebounds in the opposite direction with the same speed. What is the change in momentum of the molecule?","The molecule's momentum changes because it rebounds in the opposite direction after hitting the wall.
+Initially, the momentum is mu. After the collision, the momentum is -mu because the speed is unchanged but the direction is reversed. Therefore, the change in momentum is:
+delta p= -mu - mu= -2mu
+The change in momentum is -2mu. The negative sign indicates that the change is opposite to the molecule's original direction of motion.","The change in momentum is 2*m*u.
+
+Here's the reasoning:
+
+Momentum is defined as p = m*v, where m is mass and v is velocity. 
+
+Initial momentum: p<sub>i</sub> = m*u
+Final momentum: p<sub>f</sub> = -m*u (since the molecule rebounds in the opposite direction)
+
+Change in momentum: Δp = p<sub>f</sub> - p<sub>i</sub> = -m*u - m*u = -2*m*u
+
+The magnitude of the change in momentum is therefore 2*m*u.",0,0.5,0,"The candidate correctly calculated the change in momentum as –2mu but then reported only its magnitude, omitting the necessary negative sign indicating direction."
+granite-3.3-8b-instruct,qefa16ea8164c,PS2-2,,applied,1,"A molecule of mass m moves horizontally with a velocity u toward a vertical wall. After colliding with the wall, the molecule rebounds in the opposite direction with the same speed. What is the change in momentum of the molecule?","The molecule's momentum changes because it rebounds in the opposite direction after hitting the wall.
+Initially, the momentum is mu. After the collision, the momentum is -mu because the speed is unchanged but the direction is reversed. Therefore, the change in momentum is:
+delta p= -mu - mu= -2mu
+The change in momentum is -2mu. The negative sign indicates that the change is opposite to the molecule's original direction of motion.","The change in momentum (Δp) of the molecule can be calculated by finding the difference in momentum before and after the collision.
+
+Initial momentum (p_initial) before the collision is given by:
+p_initial = m * u  
+where m is the mass of the molecule and u is its initial velocity.
+
+After the collision, the molecule reverses direction but keeps the same speed, i.e., its final velocity (v_final) is -u.
+
+Final momentum (p_final) after the collision is:
+p_final = m * (-u)
+
+The change in momentum is:
+Δp = p_final - p_initial
+Δp = (m * (-u)) - (m * u)
+Δp = -mu - mu
+Δp = -2mu
+
+The negative sign indicates that the momentum is in the opposite direction to its initial momentum. The numerical value of the change in momentum is 2mu, and since momentum is a vector quantity, its magnitude is 2mu, without any units. If specified units (like kg*m/s) were initially given for m and u, those units would carry through to Δp.",1,0.5,0,"The candidate correctly calculates the change in momentum as –2mu and explains the direction, with only a minor, non‑essential remark about units."
+granite-3.3-8b-instruct,q1f87201a9475,PS2-3,,conceptual,1,"When dropped from the same height, a ball that rebounds more receives a smaller impulse. is this true or false?",False because a higher rebound corresponds to a greater change in momentum and impulse equals to the change in momentum,"True. Impulse experienced by an object is given by the formula J = FΔt. For a ball dropped from the same height, regardless of the rebound characteristic, it only experiences gravitational force during the fall, thus the impulse mainly depends on the force (which is approximately constant due to gravity being constant near the Earth's surface) and the time of impact (Δt). According to the conservation of energy, a ball with greater rebound capability would ascend higher after each impact. This implies that it would spend more time going up (a longer Δt) but with less speed at any given moment, resulting in a smaller average force experienced during the collision with the ground and thus a smaller impulse.",0,0.0,0,"The candidate claims a more rebound leads to smaller impulse, but a higher rebound means a greater change in momentum and thus a larger impulse, making the statement false."
+llama-3.3-70b-instruct,q1f87201a9475,PS2-3,,conceptual,1,"When dropped from the same height, a ball that rebounds more receives a smaller impulse. is this true or false?",False because a higher rebound corresponds to a greater change in momentum and impulse equals to the change in momentum,"This statement is false. When dropped from the same height, a ball that rebounds more receives a larger impulse during the rebound phase, but the total impulse (from drop to rebound) is the same for both balls, assuming the same drop height and neglecting air resistance. However, the ball that rebounds more has a larger change in momentum during the rebound, which corresponds to a larger impulse during the rebound phase.",0,0.5,0,"Candidate correctly identifies the statement as false and notes a larger impulse for greater rebound, but incorrectly claims the total impulse from drop to rebound is the same for both balls."
+gemma-3-27b-it,q24b2f85709a7,PS2-3,,applied,1,"A meteor with a mass of 500,000 kg is moving towards Earth at a speed of 3,000 m/s. Earth has developed rockets meant to collide with the meteor and slow it down. If the rockets have a mass of 100kg each and move at a speed of 40,000 m/s, how many rockets will Earth need to send to make the meteor stop moving? Assume this is an elastic collision where all bodies stop moving post collision.","We can describe the momentum of the meteor as MV where M is 500,000 kg and V is 3,000 m/s giving us a total momentum of 1.5x10^9 kg*m/s. Every rocket has a total momentum of 100kg*40,000 m/s = 4x10^6 kg*m/s prior to colliding with the meteor. Each rocket is subtracting their momentum from the meteors total momentum, so to figure out how many rockets are needed, we set up the following equation: MV - n(mv) = 0. Solving for n, we get n = MV/mv = 375 rockets.","Using the conservation of momentum:
+
+Initial momentum = Final momentum
+
+m<sub>meteor</sub>v<sub>meteor</sub> + nm<sub>rocket</sub>v<sub>rocket</sub> = 0
+
+(500,000 kg)(3,000 m/s) + n(100 kg)(40,000 m/s) = 0
+
+1,500,000,000 kg⋅m/s + 4,000,000 n kg⋅m/s = 0
+
+4,000,000 n kg⋅m/s = -1,500,000,000 kg⋅m/s
+
+n = -1,500,000,000 / 4,000,000 
+
+n = 375
+
+Earth needs to send 375 rockets.",0,0.5,0,"The candidate correctly calculates the required number of rockets but mis‑sets up the momentum equation sign, introducing a minor error in the reasoning."
+gemma-3-27b-it,q33b70dc73fb5,PS2-3,,applied,1,"On a pool table, a 170g cue ball is hit and moving at 6 m/s. It collides with the 170g 8 ball. After the collision, the cue ball rolls backward towards the player at 0.6 m/s. How fast is the 8 ball moving?","The momentum in the system must be conserved. Before the collision, the momentum of the cue ball is (0.17kg)*(6 m/s) and the momentum of the 8 ball is 0. After the collision, the momentum of the cue ball is (0.17kg)*(-0.6 m/s) and the momentum of the 8 ball is (0.17kg)*(v). We can cancel out the mass in all terms leaving 6 m/s = -0.6 m/s + v giving us a final v of 6.6 m/s.","This is a perfectly elastic collision between two objects of equal mass. In such a collision, the cue ball transfers all of its momentum to the 8 ball, and the cue ball reverses direction.
+
+We can use the conservation of momentum to solve this:
+
+*   Initial momentum = Final momentum
+*   m<sub>cue</sub>v<sub>cue,initial</sub> + m<sub>8</sub>v<sub>8,initial</sub> = m<sub>cue</sub>v<sub>cue,final</sub> + m<sub>8</sub>v<sub>8,final</sub>
+
+Since the 8 ball starts at rest, v<sub>8,initial</sub> = 0.  Also, the masses are equal: m<sub>cue</sub> = m<sub>8</sub> = 0.170 kg.  Substituting and solving for the final velocity of the 8 ball:
+
+0.  170 kg * 6 m/s + 0 = 0.170 kg * (-0.6 m/s) + 0.170 kg * v<sub>8,final</sub>
+
+1.  02 kg⋅m/s = -0.102 kg⋅m/s + 0.170 kg * v<sub>8,final</sub>
+
+2.  122 kg⋅m/s = 0.170 kg * v<sub>8,final</sub>
+
+v<sub>8,final</sub> = 6.0 m/s
+
+The 8 ball is moving at 6.0 m/s.",0,0.0,0,"The candidate's final speed of 6.0 m/s does not match the correct 6.6 m/s from momentum conservation, and their reasoning contains conceptual and arithmetic errors."
+granite-3.3-8b-instruct,q98aad46f10fc,PS2-3,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",vocab,1,How are impulse and momentum related?,Impulse is equal to the change in momentum of an object.,"Impulse and momentum are closely related through the fundamental principle of physics known as the ""impulse-momentum theorem."" This theorem states that the impulse applied to a system equals the change in momentum of the system. 
+
+Mathematically, this can be expressed as:
+
+Impulse (J) = Δp (delta p)
+
+Where:
+- Impulse (J) is measured in Newton-seconds (N.s) in SI units.
+- Δp (delta p) represents the change in momentum.
+
+Momentum (p) itself is the product of an object's mass (m) and its velocity (v), or p = mv. Therefore, the change in momentum (Δp) is the change in mass times the change in velocity (Δp = Δm * Δv).
+
+Given the direct relation between impulse and change in momentum, if an impulse is applied to a system (J = F * t, where F is force and t is time), the resulting change in the object's velocity will be proportional and in the same direction as the applied force. Conversely, if you know the change in momentum of a system, you can determine the impulse applied to it. 
+
+This relationship is crucial in understanding collisions, explosions, and any situations involving changes in motion or force over time in physics.",0,,0,"The candidate incorrectly states that the change in momentum Δp equals Δm·Δv, which is not the correct expression for Δp (it should be Δp = mΔv for constant mass)."
+granite-3.3-8b-instruct,qbdc0a6b20f2d,PS2-3,,vocab,1,What is the difference between elastic and inelastic collisions?,An elastic collision is a collision in which both momentum and kinetic energy are conserved. An inelastic collision is a collision in which momentum is conserved but some kinetic energy is transformed into other forms of energy.,"In physics, a collision can be classified into two types: elastic and inelastic collisions.
+
+An elastic collision is a type of collision where two or more bodies interact in such a way that their total kinetic energy remains unchanged—conserved—before and after the collision. This implies that there is no net loss in energy, including no sound, heat, or work generated. It's an ideal scenario where the colliding bodies preferentially repel each other and only exchange momentum without changing their internal structure or composition. An example is the collision of two steel balls in a frictionless pool table. 
+
+In contrast, an inelastic collision is a type of collision where some of the kinetic energy is lost. This loss typically manifests as heat, sound, or deformation in the objects involved. In a perfectly inelastic collision (another idealized scenario), the colliding bodies stick together after impact and move with a common velocity. The kinetic energy, and thus momentum, is not conserved because some of it is used up to change the structure or composition of colliding objects. A real-world example of this would be a car crash where the vehicles crumple and energy is lost as deformation and heat.
+
+To summarize, the key difference lies in the conservation of kinetic energy during and after the collision. In elastic collisions, kinetic energy is conserved while in inelastic collisions, it is not.",0,,0,"The candidate incorrectly states that momentum is not conserved in inelastic collisions, contradicting the reference which says momentum is conserved in both elastic and inelastic collisions."
+gemma-3-27b-it,q0fd8ae9abfe9,PS2-4,,applied,1,What is Earth's acceleration towards a human who has a mass of 62 kg? Assume the mass of the Earth is approximately 5.97e24 kg and the distance from Earth's center to its surface is 6.371e3 m.,"Newton's second law tells us that all actions have an equal and opposite reaction which means the force on the Earth from the human is the same as the force on the human from the earth. Using F = ma for both, we can set the two equal to one another yielding ma = MA, where m is the mass of the human, a is the acceleration of the human towards the Earth, M is the mass of the Earth, and A is the acceleration of the Earth towards the human. a is equal to 9.81 m/s^2 which is known or can be solved with Newton's Law of Gravitation. The two masses are known. Plugging in all of our values gives us an acceleration of A = 1.019x10-22","Newton's Law of Universal Gravitation states that the gravitational force, *F*, between two objects with masses *m₁* and *m₂* separated by a distance *r* is:
+
+*F* = *G* *m₁* *m₂* / *r²*
+
+where *G* is the gravitational constant, 6.674e-11 N⋅m²/kg².
+
+Newton's Second Law states *F* = *m* *a*, where *a* is acceleration. 
+
+We can equate these two equations to find the acceleration of Earth towards the human:
+
+*G* *m₁* *m₂* / *r²* = *m₁* *a*
+
+Notice that the mass of Earth, *m₁*, cancels out:
+
+*G* *m₂* / *r²* = *a*
+
+Substituting the given values:
+
+*a* = (6.674e-11 N⋅m²/kg² * 62 kg) / (6.371e3 m)² 
+*a* = 6.54e-15 m/s²",0,0.0,0,"The candidate's calculated acceleration (~6.5×10⁻¹⁵ m/s²) is many orders of magnitude larger than the correct value (~1.0×10⁻²² m/s²), indicating an error in using the distance and/or arithmetic."
+granite-3.3-8b-instruct,q0fd8ae9abfe9,PS2-4,,applied,1,What is Earth's acceleration towards a human who has a mass of 62 kg? Assume the mass of the Earth is approximately 5.97e24 kg and the distance from Earth's center to its surface is 6.371e3 m.,"Newton's second law tells us that all actions have an equal and opposite reaction which means the force on the Earth from the human is the same as the force on the human from the earth. Using F = ma for both, we can set the two equal to one another yielding ma = MA, where m is the mass of the human, a is the acceleration of the human towards the Earth, M is the mass of the Earth, and A is the acceleration of the Earth towards the human. a is equal to 9.81 m/s^2 which is known or can be solved with Newton's Law of Gravitation. The two masses are known. Plugging in all of our values gives us an acceleration of A = 1.019x10-22","The acceleration (a) of an object towards another is given by Newton's law of gravitation, which is:
+
+\[ a = \frac{G \cdot M}{r^2} \]
+
+where:
+- \( G \) is the gravitational constant, approximately \( 6.674 \times 10^{-11} \, \text{m}^3\text{kg}^{-1}\text{s}^{-2} \)
+- \( M \) is the mass of the Earth
+- \( r \) is the distance from Earth's center to its surface
+
+Substituting the given values into the formula, we get:
+
+\[ a = \frac{(6.674 \times 10^{-11} \, \text{m}^3\text{kg}^{-1}\text{s}^{-2}) \cdot (5.97e24 \, \text{kg})}{(6.371e6 \, \text{m})^2} \]
+
+Calculating this gives:
+
+\[ a \approx 9.81 \, \text{m/s}^2 \]
+
+So, a 62 kg human exerts approximately 9.81 m/s² of gravitational acceleration on each other and on Earth, the same value as Earth's surface gravity. It is not possible to calculate a different acceleration based solely on the human's mass because, in gravitational attraction, both objects are attracted to each other with equal force, and the acceleration experienced by both is independent of the mass of either object.",0,0.0,0,"The candidate incorrectly states that Earth's acceleration toward the human is the same as the human's acceleration (~9.81 m/s²), whereas Earth's acceleration is much smaller (~1.0×10⁻²² m/s²)."
+gemma-3-27b-it,q38d09cf58555,PS2-4,,applied,1,What is the acceleration of an electron that is 1 mm away from another electron?,"Using Coulomb's law and equating it to ma we get ma = k(q^2)/(r^2). Solving for a with known constants and values, we get 253x10^6 m/s^2.","The acceleration of an electron 1 mm away from another electron is 8.99 x 10<sup>9</sup> m/s<sup>2</sup>.
+
+This is calculated using Coulomb's Law and Newton's Second Law. Coulomb's Law gives the force between two charges:
+
+F = k * q<sub>1</sub> * q<sub>2</sub> / r<sup>2</sup> 
+
+where:
+* F is the electrostatic force
+* k is Coulomb's constant (8.99 x 10<sup>9</sup> N⋅m<sup>2</sup>/C<sup>2</sup>)
+* q<sub>1</sub> and q<sub>2</sub> are the magnitudes of the charges (for an electron, q = -1.602 x 10<sup>-19</sup> C)
+* r is the distance between the charges (0.001 m)
+
+Plugging in the values:
+
+F = (8.99 x 10<sup>9</sup> N⋅m<sup>2</sup>/C<sup>2</sup>) * (1.602 x 10<sup>-19</sup> C) * (1.602 x 10<sup>-19</sup> C) / (0.001 m)<sup>2</sup> 
+F ≈ 2.31 x 10<sup>-28</sup> N
+
+Then, using Newton's Second Law (F = ma) to find the acceleration (a):
+
+a = F / m
+
+where m is the mass of an electron (9.11 x 10<sup>-31</sup> kg).
+
+a = (2.31 x 10<sup>-28</sup> N) / (9.11 x 10<sup>-31</sup> kg)
+a ≈ 8.99 x 10<sup>9</sup> m/s<sup>2</sup> 
+
+This acceleration is directed towards the other electron, as both electrons have the same (negative) charge and thus experience a repulsive force.",0,0.0,0,"The candidate's acceleration value is off by orders of magnitude due to an error in the force calculation (missing division by r^2), so it does not match the correct answer."
+gpt-oss-20b,q38d09cf58555,PS2-4,,applied,1,What is the acceleration of an electron that is 1 mm away from another electron?,"Using Coulomb's law and equating it to ma we get ma = k(q^2)/(r^2). Solving for a with known constants and values, we get 253x10^6 m/s^2.","The force between two charges is given by Coulomb’s law  
+
+\[
+F = k\,\frac{q_1 q_2}{r^{2}},
+\]
+
+where  
+
+* \(k = 8.99\times10^{9}\ \text{N·m}^{2}\text{C}^{-2}\),  
+* \(q_1 = q_2 = e = 1.602\times10^{-19}\ \text{C}\),  
+* \(r = 1\text{ mm} = 1.0\times10^{-3}\ \text{m}\).
+
+\[
+F = (8.99\times10^{9})\;\frac{(1.602\times10^{-19})^{2}}{(1.0\times10^{-3})^{2}}
+   \approx 2.3\times10^{-28}\ \text{N}.
+\]
+
+The acceleration of one electron is
+
+\[
+a = \frac{F}{m_e},
+\qquad m_e = 9.11\times10^{-31}\ \text{kg},
+\]
+
+\[
+a = \frac{2.3\times10^{-28}\ \text{N}}{9.11\times10^{-31}\ \text{kg}}
+   \approx 2.5\times10^{2}\ \text{m s}^{-2}.
+\]
+
+So an electron that is 1 mm from another electron experiences an acceleration of roughly **\(2.5\times10^{2}\ \text{m s}^{-2}\)** (about 250 m s\(^{-2}\)).",0,0.0,0,"The candidate's computed acceleration (~2.5×10^2 m/s^2) is six orders of magnitude smaller than the correct value (~2.5×10^8 m/s^2), indicating a fundamental error in the calculation."
+granite-3.3-8b-instruct,q38d09cf58555,PS2-4,,applied,1,What is the acceleration of an electron that is 1 mm away from another electron?,"Using Coulomb's law and equating it to ma we get ma = k(q^2)/(r^2). Solving for a with known constants and values, we get 253x10^6 m/s^2.","To determine the electrostatic acceleration of an electron due to another electron, we can apply Coulomb's law which describes the force between two point charges. The formula is:
+
+\[ F = \frac{k_e \cdot |q_1 \cdot q_2|}{r^2} \]
+
+Where:
+- \( F \) is the force between the charges,
+- \( k_e \) is Coulomb's constant (\(8.9875 \times 10^9 \text{ N m}^2 \text{ C}^{-2}\)),
+- \( q_1 \) and \( q_2 \) are the magnitudes of the charges (+1 elementary charge, e = \(1.602 \times 10^{-19} \text{ C}\) for an electron),
+- \( r \) is the distance between the charges (1 mm = \(1 \times 10^{-3} \text{ m}\)).
+
+First, calculate the force between the two electrons:
+
+\[ F = \frac{8.9875 \times 10^9 \cdot (1.602 \times 10^{-19})^2}{(1 \times 10^{-3})^2} \]
+
+\[ F \approx 2.307 \times 10^{-8} \text{ N} \]
+
+According to Newton's second law, force is also equal to mass times acceleration (\( F = m \cdot a \)). The mass of an electron, \( m_e \), is approximately \(9.109 \times 10^{-31} \text{ kg}\).
+
+To find the acceleration, \( a \), of the electron:
+
+\[ a = \frac{F}{m_e} \]
+
+\[ a = \frac{2.307 \times 10^{-8} \text{ N}}{9.109 \times 10^{-31} \text{ kg}} \]
+
+\[ a \approx 2.531 \times 10^{22} \text{ m/s}^2 \]
+
+So, the acceleration of an electron that is 1 mm away from another electron is approximately \( 2.531 \times 10^{22} \text{ m/s}^2 \).",0,0.0,0,"The candidate’s force calculation is off by ~10^14, yielding an acceleration many orders of magnitude larger than the correct value."
+llama-3.3-70b-instruct,q38d09cf58555,PS2-4,,applied,1,What is the acceleration of an electron that is 1 mm away from another electron?,"Using Coulomb's law and equating it to ma we get ma = k(q^2)/(r^2). Solving for a with known constants and values, we get 253x10^6 m/s^2.","To find the acceleration of an electron due to another electron, we use Coulomb's Law to find the force between them, and then Newton's second law to find the acceleration.
+
+Coulomb's Law states that the force between two charges is given by F = k * e^2 / r^2, where k is Coulomb's constant (approximately 8.99 x 10^9 N m^2 C^-2), e is the charge of an electron (approximately 1.60 x 10^-19 C), and r is the distance between the charges.
+
+Given that the distance between the electrons is 1 mm (or 0.001 m), we can calculate the force:
+
+F = k * e^2 / r^2 = (8.99 x 10^9 N m^2 C^-2) * (1.60 x 10^-19 C)^2 / (0.001 m)^2
+= (8.99 x 10^9 N m^2 C^-2) * (2.56 x 10^-38 C^2) / (1 x 10^-6 m^2)
+= 2.31 x 10^-13 N
+
+Now, we use Newton's second law, F = m * a, where m is the mass of an electron (approximately 9.11 x 10^-31 kg) and a is the acceleration.
+
+Rearranging the equation to solve for a, we get a = F / m. Plugging in the values:
+
+a = F / m = (2.31 x 10^-13 N) / (9.11 x 10^-31 kg)
+= 2.54 x 10^17 m/s^2
+
+This is the acceleration of one electron due to the other.",0,0.0,0,"The candidate’s calculated acceleration (~2.5×10^17 m/s^2) is nine orders of magnitude larger than the correct value (~2.5×10^8 m/s^2), showing a substantial numerical error."
+gemma-3-27b-it,qa02961180e18,PS2-4,,conceptual,1,"Is Coulomb's constant always constant? If not, give an example of when it could change.","Coulomb's constant depends on epsilon. Epsilon changes based on the medium in which the two charges exist, for example in water versus air.","Coulomb's constant, *k* = 8.98755 × 10<sup>9</sup> N⋅m<sup>2</sup>/C<sup>2</sup>, appears to be constant in most everyday situations. However, *k* is related to the permittivity of free space, ε<sub>0</sub>, by the equation *k* = 1 / (4πε<sub>0</sub>). 
+
+The permittivity of free space is not fundamentally constant; it depends on the quantum vacuum state. Therefore, if the quantum vacuum state changes, ε<sub>0</sub>, and consequently *k*, can change.
+
+An example would be in the presence of a strong, time-varying gravitational field. Certain theories predict that strong gravitational fields can alter the quantum vacuum and thus change the permittivity of free space. This has not been experimentally verified, but such a change in *k* would occur in these extreme conditions.",0,0.0,0,"The candidate answer does not mention the medium‑dependence of Coulomb’s constant and instead speculates about vacuum permittivity changes, which does not align with the reference answer."
+granite-3.3-8b-instruct,qa02961180e18,PS2-4,,conceptual,1,"Is Coulomb's constant always constant? If not, give an example of when it could change.","Coulomb's constant depends on epsilon. Epsilon changes based on the medium in which the two charges exist, for example in water versus air.","Coulomb's constant, denoted as k, is considered constant under normal conditions in classical electrodynamics. Its approximate value in vacuum is 8.9875 × 10^9 N m²/C². 
+
+However, in the context of quantum field theory or in extreme environments such as very high energy scales or strong gravitational fields, it could theoretically change. This is related to the concept of ""running of coupling constants"" in quantum field theory, where fundamental constants like Coulomb's constant can change with energy scale, although it's important to note that these changes are extremely small at the energy scales we typically encounter in everyday physics. 
+
+Under normal conditions, though, Coulomb's constant remains effectively constant, so we generally treat it as a universal constant for practical purposes in physics and engineering. There are no known examples where Coulomb's constant would significantly vary in ""normal"" conditions on Earth.",0,0.0,0,"The candidate answer does not mention that Coulomb's constant depends on the medium's permittivity (e.g., water vs air) and incorrectly states there are no known examples of change in normal conditions, missing the core concept required by the reference."
+llama-3.3-70b-instruct,qa02961180e18,PS2-4,,conceptual,1,"Is Coulomb's constant always constant? If not, give an example of when it could change.","Coulomb's constant depends on epsilon. Epsilon changes based on the medium in which the two charges exist, for example in water versus air.","Coulomb's constant, denoted as k, is approximately 8.98755 × 10^9 N·m^2/C^2. It is a fundamental constant of nature and is always constant in the context of classical electromagnetism in a vacuum. However, its value can appear to change when the electromagnetic force is transmitted through a medium other than a vacuum. 
+
+For example, in a medium with a relative permittivity ε_r, Coulomb's Law is modified to include the permittivity of the medium, resulting in an effective Coulomb's constant of k/ε_r. This means that the strength of the electrostatic force between two charges in a medium is reduced by a factor of ε_r compared to the force in a vacuum. 
+
+So, while Coulomb's constant itself remains the same, its effective value can change depending on the medium through which the electromagnetic force is transmitted.",0,0.5,0,"The candidate correctly notes that the effective Coulomb's constant changes in a medium via relative permittivity, but incorrectly states that the fundamental constant itself never changes, which contradicts the reference that Coulomb's constant depends on the medium's permittivity."
+gemma-3-27b-it,qbc4f538011c7,PS2-4,,applied,1,Two electrons are 1 picometer away from one another. How many orders of magnitude less is the effect of the force from gravity compared to electrostatic force?,The electrostatic force is of the order of 10^-4 while gravity is on the order of 10^-47. Gravity is negligible with subatomic particles.,"The electrostatic force between two electrons is given by Coulomb's Law:
+
+$F_e = k \frac{q_1 q_2}{r^2}$
+
+where $k = 8.9875 \times 10^9 \, \text{N m}^2/\text{C}^2$, $q_1 = q_2 = -1.602 \times 10^{-19} \, \text{C}$, and $r = 1 \, \text{pm} = 1 \times 10^{-12} \, \text{m}$.  Therefore,
+
+$F_e = (8.9875 \times 10^9 \, \text{N m}^2/\text{C}^2) \frac{(-1.602 \times 10^{-19} \, \text{C})^2}{(1 \times 10^{-12} \, \text{m})^2} = 2.307 \times 10^{-8} \, \text{N}$
+
+The gravitational force between two electrons is given by Newton's Law of Universal Gravitation:
+
+$F_g = G \frac{m_1 m_2}{r^2}$
+
+where $G = 6.674 \times 10^{-11} \, \text{N m}^2/\text{kg}^2$, $m_1 = m_2 = 9.109 \times 10^{-31} \, \text{kg}$, and $r = 1 \times 10^{-12} \, \text{m}$. Therefore,
+
+$F_g = (6.674 \times 10^{-11} \, \text{N m}^2/\text{kg}^2) \frac{(9.109 \times 10^{-31} \, \text{kg})^2}{(1 \times 10^{-12} \, \text{m})^2} = 5.494 \times 10^{-39} \, \text{N}$
+
+The ratio of the electrostatic force to the gravitational force is:
+
+$\frac{F_e}{F_g} = \frac{2.307 \times 10^{-8} \, \text{N}}{5.494 \times 10^{-39} \, \text{N}} = 4.19 \times 10^{30}$
+
+The electrostatic force is $10^{30}$ orders of magnitude greater than the gravitational force. Since the question asks how much *less* gravity is, the answer is approximately 31 orders of magnitude.",0,0.5,0,"The candidate correctly applied Coulomb's and Newton's laws but made arithmetic errors in calculating the forces, leading to an incorrect order-of-magnitude difference."
+granite-3.3-8b-instruct,qbc4f538011c7,PS2-4,,applied,1,Two electrons are 1 picometer away from one another. How many orders of magnitude less is the effect of the force from gravity compared to electrostatic force?,The electrostatic force is of the order of 10^-4 while gravity is on the order of 10^-47. Gravity is negligible with subatomic particles.,"To answer this, we need to understand the forces at play: gravity and electrostatic force.
+
+The force of gravity (F_gravity) between two masses (m) can be calculated using Newton's law of universal gravitation:
+\[ F_{gravity} = \frac{G \cdot m1 \cdot m2}{r^2} \]
+where G is the gravitational constant (approximately \(6.674 \times 10^{-11} \, \text{Nm}^2/\text{kg}^2\)), m1 and m2 are the masses of the objects, and r is the distance between them.
+
+For electrons, we use their masses (approximately \(9.11 \times 10^{-31}\, \text{kg}\) each) and distance (1 picometer = \(1 \times 10^{-12}\, \text{m}\)). The force of gravity between two electrons would thus be:
+
+\[ F_{gravity,elec} = \frac{(6.674 \times 10^{-11}) \cdot (9.11 \times 10^{-31})^2}{(1 \times 10^{-12})^2} \, (\text{N}) \]
+
+For the electrostatic force (F_electrostatic) between two charges (q), Coulomb's law is used:
+\[ F_{electrostatic} = \frac{k_e \cdot q1 \cdot q2}{r^2} \]
+where k_e is Coulomb's constant (approximately \(8.988 \times 10^9 \, \text{Nm}^2/C^2\)), q1 and q2 are the charges of the objects, and r is the distance between them.
+
+For electrons, both have a charge (q) of approximately \(1.602 \times 10^{-19}\, \text{C}\). So, the force of electrostatic repulsion would be:
+
+\[ F_{electrostatic,elec} = \frac{(8.988 \times 10^9) \cdot (1.602 \times 10^{-19})^2}{(1 \times 10^{-12})^2} \, (\text{N}) \]
+
+To determine how many orders of magnitude less the gravity force is compared to electrostatic force, we calculate the ratio \(\frac{F_{electrostatic,elec}}{F_{gravity,elec}}\).
+
+#### Calculation:
+
+1. Calculate \(F_{gravity,elec}\):
+   \[ F_{gravity,elec} = \frac{(6.674 \times 10^{-11}) \cdot (9.11 \times 10^{-31})^2}{(1 \times 10^{-12})^2} \, \text{N} \approx 7.83 \times 10^{-55} \, \text{N} \]
+
+2. Calculate \(F_{electrostatic,elec}\):
+   \[ F_{electrostatic,elec} = \frac{(8.988 \times 10^9) \cdot (1.602 \times 10^{-19})^2}{(1 \times 10^{-12})^2} \, \text{N} \approx 2.31 \times 10^{-8} \, \text{N} \]
+
+3. Form the ratio:
+   \[ \frac{F_{electrostatic,elec}}{F_{gravity,elec}} = \frac{2.31 \times 10^{-8}}{7.83 \times 10^{-55}} \]
+
+4. Simplify the ratio:
+   \[ \frac{F_{electrostatic,elec}}{F_{gravity,elec}} \approx 3 \times 10^{37} \]
+
+This ratio indicates that the electrostatic force is about \(3 \times 10^{37}\) times stronger than the gravitational force between two electrons separated by 1 picometer.
+
+Thus, the effect of the electrostatic force is approximately \(3 \times 10^{37} - 1 \approx 3 \times 10^{37}\) orders of magnitude greater than the gravitational force. 
+
+Since the question asks for ""how many orders of magnitude less"" the gravitational force effect is, we express this as positively: Gravity is less by about \(3 \times 10^{37}\) orders of magnitude. 
+
+This resultant magnitude difference clearly shows the dominance of electrostatic interactions at atomic and subatomic scales compared to gravitational interactions.",0,0.0,0,"The candidate's numerical calculations for both gravitational and electrostatic forces are incorrect, leading to an erroneous ratio (~10^37) instead of the correct ~10^42‑10^43 difference."
+nemotron-3-nano-30b-a3b,qbc4f538011c7,PS2-4,,applied,1,Two electrons are 1 picometer away from one another. How many orders of magnitude less is the effect of the force from gravity compared to electrostatic force?,The electrostatic force is of the order of 10^-4 while gravity is on the order of 10^-47. Gravity is negligible with subatomic particles.,"The ratio of the gravitational to electrostatic force between two electrons is  
+
+\[
+\frac{F_{\text{grav}}}{F_{\text{elec}}}
+   =\frac{G\,m_e^{\,2}}{k_e\,e^{2}}
+   \approx\frac{6.674\times10^{-11}\,(9.109\times10^{-31})^{2}}
+                {8.988\times10^{9}\,(1.602\times10^{-19})^{2}}
+   \approx 2.4\times10^{-44}.
+\]
+
+Thus gravity’s pull is about \(2\times10^{-44}\) times the electrostatic repulsion, i.e. roughly **44 orders of magnitude weaker**.",0,0.5,0,"The candidate correctly set up the ratio formula and calculated a value, but the result is off by a factor of ten (≈2.4×10⁻⁴⁴ instead of ≈2.4×10⁻⁴³), leading to an order‑of‑magnitude estimate that is one order too low."
+gemma-3-27b-it,q19866db0b279,PS2-5,,applied,1,A long straight wire is carrying 0.5 A of current. What is the magnitude of its magnetic field 1 meter away?,"Ampere's law gives us B*circumference = mu naught * I enclosed. The circumference of the circle at 1 m is 2 pi meters. This equation gives us B = mu naught * I enclosed / 2 pi. Plugging in known values, we get 1x10^-7 T.","The magnitude of the magnetic field around a long straight wire is given by:
+
+B = (μ₀ * I) / (2π * r)
+
+where:
+* B is the magnetic field strength in Tesla (T)
+* μ₀ is the permeability of free space, equal to 4π × 10⁻⁷ T⋅m/A
+* I is the current in Amperes (A)
+* r is the distance from the wire in meters (m)
+
+Plugging in the values:
+
+B = (4π × 10⁻⁷ T⋅m/A * 0.5 A) / (2π * 1 m)
+B = (2π × 10⁻⁷ T⋅m/A * 0.5 A) / (π * 1 m)
+B = 1 × 10⁻⁷ T 
+
+Therefore, the magnetic field strength is 1 × 10⁻⁷ T.",1,0.5,0,"The candidate correctly applied the formula and obtained the correct numerical value, though the intermediate algebraic step contained an unnecessary manipulation."
+gemma-4-31b-it,q19866db0b279,PS2-5,,applied,1,A long straight wire is carrying 0.5 A of current. What is the magnitude of its magnetic field 1 meter away?,"Ampere's law gives us B*circumference = mu naught * I enclosed. The circumference of the circle at 1 m is 2 pi meters. This equation gives us B = mu naught * I enclosed / 2 pi. Plugging in known values, we get 1x10^-7 T.","To find the magnetic field $B$ produced by a long straight wire, we use Ampère's law for a long conductor:
+
+$$B = \frac{\mu_0 I}{2\pi r}$$
+
+**Given values:**
+* Permeability of free space, $\mu_0 = 4\pi \times 10^{-7} \text{ T}\cdot\text{m/A}$
+* Current, $I = 0.5 \text{ A}$
+* Distance, $r = 1 \text{ m}$
+
+**Calculation:**
+$$B = \frac{(4\pi \times 10^{-7} \text{ T}\cdot\text{m/A}) \times (0.5 \text{ A})}{2\pi \times (1 \text{ m})}$$
+$$B = \frac{2 \times 10^{-7} \times 0.5}{1} \text{ T}$$
+$$B = 1 \times 10^{-7} \text{ T}$$
+
+The magnitude of the magnetic field is $1 \times 10^{-7} \text{ T}$.",0,0.5,0,"The candidate correctly states the formula and obtains the right numeric value, but the algebraic simplification contains errors (dropping π and mishandling the denominator), so the science content is only partially correct."
+llama-3.3-70b-instruct,q19866db0b279,PS2-5,,applied,1,A long straight wire is carrying 0.5 A of current. What is the magnitude of its magnetic field 1 meter away?,"Ampere's law gives us B*circumference = mu naught * I enclosed. The circumference of the circle at 1 m is 2 pi meters. This equation gives us B = mu naught * I enclosed / 2 pi. Plugging in known values, we get 1x10^-7 T.","To find the magnitude of the magnetic field, we use the formula for the magnetic field around a long straight wire, which is given by B = μ₀I / (2πr), where μ₀ is the magnetic constant (4π × 10⁻⁷ T·m/A), I is the current in the wire, and r is the distance from the wire.
+
+Given that I = 0.5 A and r = 1 m, we substitute these values into the formula:
+
+B = (4π × 10⁻⁷ T·m/A) × (0.5 A) / (2π × 1 m)
+
+Simplifying, the 2π terms cancel out:
+
+B = (4 × 10⁻⁷ T·m/A) × (0.5 A) / (2 × 1 m) = 2 × 10⁻⁷ T·m/A × 0.5 A / 2 m
+
+B = 1 × 10⁻⁷ T / 2 = 0.5 × 10⁻⁷ T = 5 × 10⁻⁸ T
+
+So, the magnitude of the magnetic field 1 meter away from the wire is 5 × 10⁻⁸ T or 50 nT.",0,0.0,0,"The candidate incorrectly simplified the formula, yielding 5×10⁻⁸ T instead of the correct 1×10⁻⁷ T."
+gemma-4-31b-it,q25d2122d6a01,PS2-5,,conceptual,1,How can you increase the amount of voltage received by a closed loop of wire in a magnetic field?,"Increase the number of wires in the loop, increase the strength of the magnetic field, increase the area of the loop, change the direction of the magnetic field, decrease the intervals that the flux changes.","To increase the voltage (electromotive force) induced in a closed loop of wire, you must increase the rate of change of the magnetic flux ($\Phi_B$) passing through the loop, according to Faraday's Law of Induction:
+
+$$\mathcal{E} = -N \frac{\Delta \Phi_B}{\Delta t}$$
+
+Since magnetic flux is defined as $\Phi_B = B \cdot A \cdot \cos(\theta)$, you can increase the voltage by focusing on these four variables:
+
+1.  **Increase the Magnetic Field Strength ($B$):** Use a stronger magnet or increase the current in an electromagnet to create a more intense magnetic field.
+2.  **Increase the Area of the Loop ($A$):** Use a larger loop of wire so that more magnetic field lines pass through it.
+3.  **Increase the Speed of Motion ($\Delta t$):** Move the magnet toward the loop faster, or move the loop through the field at a higher velocity. This decreases the time interval $\Delta t$, which increases the rate of change.
+4.  **Increase the Number of Turns ($N$):** Wind the wire into a coil with multiple loops. The induced voltage in each loop adds together, multiplying the total voltage by the number of turns.",0,0.5,0,"The candidate answer correctly identifies increasing B, area, rate of change (speed), and number of turns, but omits the method of changing the magnetic field's direction (angle) to alter flux, making it partially correct."
+granite-3.3-8b-instruct,q332ce2bc6a17,PS2-5,,conceptual,1,"If there are two wires a little bit apart from one another, and you flip a switch that sends current through the wires in the same direction, what will happen?","Both of the wires will begin to emit a magnetic field, and because we know moving charge aka current in a magnetic field feels a force, both of the wires will begin to move towards each other.","Nothing significant will happen to the wires themselves due to the flow of current in the same direction. Since these wires appear to be non-conductive or insulated from each other, they won't directly conduct the current despite its flow. If these wires were metallic, they could form part of an electrical circuit and either contribute to producing a magnetic field or powering a connected device, but given no such details, we assume they are simply parallel to each other. The current flowing in the same direction through parallel, non-touching wires will result in the generation of magnetic fields around them. However, this magnetic interaction would be minimal and challenging to observe without sensitive equipment. There would be no spark or immediate noticeable effect as the wires are not forming a closed loop for the current.",0,0.5,0,"Candidate correctly notes that magnetic fields are generated but incorrectly claims there is no significant force, whereas parallel currents actually attract each other."
+granite-3.3-8b-instruct,q6214938b875c,PS2-5,,applied,1,"4 wires are bundled together. 3 of the wires have a positive current of 4 A each, while the last wire has a current of -2A. What is the enclosed current if you wanted to find a magnetic field that surrounded all 4 wires?",The 3 wires with positive current are added together to yield a current of 12 A. The wire with a negative current is subracted from the total yielding 10 A overall.,"The magnetic field produced by a current-carrying wire is found using Ampere's Law, which states that the magnetic field B around a wire is given by B = μ₀I/2πr, where I is the current and r is the distance from the wire.
+
+However, to find the total magnetic field due to multiple currents, we simply sum the individual magnetic fields produced by each wire. Note that current in opposite directions (like the -2A in this case) contribute with a minus sign.
+
+So, the total enclosed current (I_total) would just be the sum of all individual currents:
+
+I_total = 4 A + 4 A + 4 A - 2 A = 10 A
+
+This is the equivalent current that would produce the same combined magnetic field as the four wires. Each wire's individual direction of current matters to find the net magnetic field at a point in space, but when summing currents to find the 'enclosed' current for calculating a total magnetic field, we just add the magnitudes.",0,0.5,0,"The candidate correctly calculates the net enclosed current as 10 A, but incorrectly states that enclosing current is found by just adding magnitudes, which contradicts the proper signed sum."
+gemma-3-27b-it,q7c3f77c9fc44,PS2-5,,applied,1,"You have a 0.3 m circle of 10 wires that are tightly bound together connected in parallel to a voltmeter. Inside of the circle is a bar magnet that we will assume creates a uniform magnetic field within the circle of 0.01 T. The angle between the bar magnet and the normal of the circle is 0 degrees. If the bar magent suddenly flips 180 degrees over the course of 10 ms, what will the voltmeter read?","Faraday's law tells us a change in magnetic flux within a closed loop of wire will produce an electromotive force (voltage). Faraday's law states V = -N * delta magnetic flux / delta time. The magnetic flux = B*A*cos(theta). A = pi*r^2 because it is a circle. So, the change in magnetic flux is written as delta magnetic flux = BAcos(0) - BAcos(pi) = BA(1 - - 1) = 2BA. Plugging this into Faraday's law gives us V = -N * 2BA / delta t. Solving with our known values gives us -5.655 V.","The voltmeter will read 0 V.
+
+Here's why:
+
+The electromotive force (EMF) induced in a loop due to a changing magnetic flux is given by Faraday's Law:
+
+EMF = -N * dΦ/dt
+
+where:
+* N is the number of turns in the loop (here, 10 wires)
+* Φ is the magnetic flux
+* t is time
+
+The magnetic flux Φ is given by:
+
+Φ = B * A * cos(θ)
+
+where:
+* B is the magnetic field strength (0.01 T)
+* A is the area of the loop (π * (0.3 m / 2)^2 = 0.0707 m²)
+* θ is the angle between the magnetic field and the normal to the loop
+
+Initially, θ = 0°, so cos(0°) = 1.  When the magnet flips 180°, θ = 180°, so cos(180°) = -1.
+
+The *change* in flux, dΦ, is therefore:
+
+dΦ = (B * A * cos(180°)) - (B * A * cos(0°)) =  -B * A - B * A = -2 * B * A
+
+dΦ = -2 * (0.01 T) * (0.0707 m²) = -0.001414 Wb
+
+The rate of change of flux, dΦ/dt, is:
+
+dΦ/dt = -0.001414 Wb / 0.01 s = -0.1414 Wb/s
+
+The induced EMF is:
+
+EMF = -10 * (-0.1414 Wb/s) = 1.414 V
+
+However, the voltmeter is connected to 10 *wires* in parallel, not 10 *turns*.  Since the wires are tightly bound, the flux through each wire is the same, and their individual EMFs are in phase and cancel. Therefore, the net EMF and voltmeter reading is 0 V.",0,0.0,0,"The candidate incorrectly computed the EMF (using radius 0.15 m instead of 0.3 m) and wrongly claimed that parallel wires cancel, yielding 0 V instead of the correct –5.655 V."
+gemma-4-31b-it,q7c3f77c9fc44,PS2-5,,applied,1,"You have a 0.3 m circle of 10 wires that are tightly bound together connected in parallel to a voltmeter. Inside of the circle is a bar magnet that we will assume creates a uniform magnetic field within the circle of 0.01 T. The angle between the bar magnet and the normal of the circle is 0 degrees. If the bar magent suddenly flips 180 degrees over the course of 10 ms, what will the voltmeter read?","Faraday's law tells us a change in magnetic flux within a closed loop of wire will produce an electromotive force (voltage). Faraday's law states V = -N * delta magnetic flux / delta time. The magnetic flux = B*A*cos(theta). A = pi*r^2 because it is a circle. So, the change in magnetic flux is written as delta magnetic flux = BAcos(0) - BAcos(pi) = BA(1 - - 1) = 2BA. Plugging this into Faraday's law gives us V = -N * 2BA / delta t. Solving with our known values gives us -5.655 V.","To find the voltage read by the voltmeter, we use Faraday's Law of Induction.
+
+**1. Identify the parameters:**
+*   Number of turns ($N$) = 10
+*   Radius of the circle ($r$) = $0.3\text{ m} / 2 = 0.15\text{ m}$
+*   Area of the circle ($A$) = $\pi r^2 = \pi(0.15\text{ m})^2 \approx 0.0707\text{ m}^2$
+*   Magnetic field strength ($B$) = $0.01\text{ T}$
+*   Change in time ($\Delta t$) = $10\text{ ms} = 0.01\text{ s}$
+
+**2. Calculate the change in magnetic flux ($\Delta \Phi$):**
+The flux is given by $\Phi = B \cdot A \cdot \cos(\theta)$.
+*   Initial flux ($\Phi_{\text{initial}}$): $\theta = 0^\circ \implies \Phi_i = B A \cos(0^\circ) = BA$
+*   Final flux ($\Phi_{\text{final}}$): $\theta = 180^\circ \implies \Phi_f = B A \cos(180^\circ) = -BA$
+*   $\Delta \Phi = \Phi_f - \Phi_i = -BA - BA = -2BA$
+
+**3. Calculate the Induced EMF (Voltage):**
+Because the wires are connected in **parallel**, the total voltage is equal to the voltage induced in a *single* loop. The number of turns $N$ does not multiply the voltage in a parallel circuit (unlike a series coil).
+
+$$\text{Voltage} = \left| \frac{\Delta \Phi}{\Delta t} \right| = \frac{2 B A}{\Delta t}$$
+
+Substituting the values:
+$$\text{Voltage} = \frac{2 \cdot (0.01\text{ T}) \cdot (0.0707\text{ m}^2)}{0.01\text{ s}}$$
+$$\text{Voltage} = \frac{0.001414\text{ Wb}}{0.01\text{ s}} = 0.1414\text{ V}$$
+
+The voltmeter will read **0.141 V**.",0,0.0,0,"The candidate's computed voltage (0.141 V) does not match the reference answer's value (‑5.655 V), indicating a disagreement in the scientific result."
+gpt-oss-20b,q7c3f77c9fc44,PS2-5,,applied,1,"You have a 0.3 m circle of 10 wires that are tightly bound together connected in parallel to a voltmeter. Inside of the circle is a bar magnet that we will assume creates a uniform magnetic field within the circle of 0.01 T. The angle between the bar magnet and the normal of the circle is 0 degrees. If the bar magent suddenly flips 180 degrees over the course of 10 ms, what will the voltmeter read?","Faraday's law tells us a change in magnetic flux within a closed loop of wire will produce an electromotive force (voltage). Faraday's law states V = -N * delta magnetic flux / delta time. The magnetic flux = B*A*cos(theta). A = pi*r^2 because it is a circle. So, the change in magnetic flux is written as delta magnetic flux = BAcos(0) - BAcos(pi) = BA(1 - - 1) = 2BA. Plugging this into Faraday's law gives us V = -N * 2BA / delta t. Solving with our known values gives us -5.655 V.","The induced emf in a single loop is  
+
+\[
+\varepsilon = -\,\frac{d\Phi}{dt}\;=\;-\,A\,\frac{dB}{dt},
+\]
+
+where \(A\) is the area of the loop and \(B\) is the magnetic flux density normal to the loop.
+
+**Area of the circle**
+
+The circle has a diameter of \(0.30\;{\rm m}\); therefore its radius is  
+
+\[
+r = \frac{0.30}{2}=0.15\;{\rm m}.
+\]
+
+\[
+A=\pi r^{2}= \pi(0.15)^{2}\approx 0.0707\;{\rm m^{2}} .
+\]
+
+**Change in magnetic field**
+
+The field changes from \(\;+0.01\;{\rm T}\) to \(-0.01\;{\rm T}\) in \(10\;{\rm ms}\) (\(t=0.01\;{\rm s}\)):
+
+\[
+\Delta B = B_{\text{final}}-B_{\text{initial}} = (-0.01)-(+0.01) = -0.02\;{\rm T}.
+\]
+
+The rate of change is  
+
+\[
+\frac{dB}{dt}\approx\frac{\Delta B}{\Delta t}=\frac{-0.02\;{\rm T}}{0.01\;{\rm s}}=-2\;{\rm T/s}.
+\]
+
+**Induced emf per wire**
+
+Each of the 10 wires forms one loop, and they are connected in parallel to the voltmeter.  
+When a set of identical loops is connected in parallel, the voltage measured across them is the same as that across a single loop – the turns do **not** add.  Therefore we use \(N=1\).
+
+\[
+\varepsilon = -\,A\,\frac{dB}{dt}
+           = -(0.0707\;{\rm m^{2}})(-2\;{\rm T/s})
+           \approx 0.141\;{\rm V}.
+\]
+
+The negative sign of \(dB/dt\) and the minus in Faraday’s law combine to give a **positive** voltage of about \(0.14\;\text{V}\).
+
+---
+
+\[
+\boxed{\varepsilon \;\approx\; 1.4\times10^{-1}\ \text{V}}
+\]
+
+(Approximately \(0.14\ \text{V}\) across the voltmeter.)",0,0.0,0,"The candidate’s calculated emf (~0.14 V) does not match the reference answer’s emf (~‑5.65 V), indicating an error in applying the geometry or turn count."
+granite-3.3-8b-instruct,q7c3f77c9fc44,PS2-5,,applied,1,"You have a 0.3 m circle of 10 wires that are tightly bound together connected in parallel to a voltmeter. Inside of the circle is a bar magnet that we will assume creates a uniform magnetic field within the circle of 0.01 T. The angle between the bar magnet and the normal of the circle is 0 degrees. If the bar magent suddenly flips 180 degrees over the course of 10 ms, what will the voltmeter read?","Faraday's law tells us a change in magnetic flux within a closed loop of wire will produce an electromotive force (voltage). Faraday's law states V = -N * delta magnetic flux / delta time. The magnetic flux = B*A*cos(theta). A = pi*r^2 because it is a circle. So, the change in magnetic flux is written as delta magnetic flux = BAcos(0) - BAcos(pi) = BA(1 - - 1) = 2BA. Plugging this into Faraday's law gives us V = -N * 2BA / delta t. Solving with our known values gives us -5.655 V.","The scenario described involves Faraday's Law of Electromagnetic Induction, which states that a changing magnetic field through a loop induces an electromotive force (EMF) in the loop.
+
+Here, the magnetic field is 0.01 T, the area enclosed by the wire loop is A = πr² = π(0.3 m)² ≈ 0.283 m², and the time interval over which the magnetic field changes is 10 ms or 10 x 10^-3 s.
+
+The voltage (EMF) induced in the loop (connected in parallel to the voltmeter) is given by:
+
+EMF = -N * (dΦ/dt)
+
+where N is the number of wires (10), and dΦ/dt is the rate of change of magnetic flux.
+
+Magnetic flux, Φ, is given by:
+
+Φ = B * A * cos(θ)
+
+Since the magnet flips 180 degrees, θ changes from 0 to π radians (180 degrees), resulting in cos(θ) changing from 1 to -1.
+
+Initially, Φ = B * A (since cos(0) = 1), and finally, Φ = -B * A (since cos(π) = -1).
+
+The rate of change of magnetic flux (dΦ/dt) is:
+
+dΦ/dt = -B * A * d(cos(θ))/dt
+
+given that θ changes from 0 to π over 10 ms, d(cos(θ))/dt = π / (10 x 10^-3 s) = 314 s^-1.
+
+Plugging in the values,
+
+dΦ/dt = -0.01 T * 0.283 m² * 314 s^-1 = -0.74372 V/s
+
+So, the induced EMF is:
+
+EMF = -10 * (-0.74372 V/s) = 7.4372 V
+
+The negative sign indicates the direction of the induced EMF according to Lenz's Law, but the absolute value is what the voltmeter would read.
+
+Keep in mind that this is a simplified model making assumptions such as the magnetic field is uniform and the magnet's orientation changes uniformly over time. Real-world scenarios might involve additional complexities.
+
+Therefore, the voltmeter would read approximately 7.44 V.",0,0.5,0,"The candidate correctly applies Faraday's law and identifies the flux change but incorrectly computes the rate of change of flux, resulting in an incorrect voltage magnitude."
+llama-3.3-70b-instruct,q7c3f77c9fc44,PS2-5,,applied,1,"You have a 0.3 m circle of 10 wires that are tightly bound together connected in parallel to a voltmeter. Inside of the circle is a bar magnet that we will assume creates a uniform magnetic field within the circle of 0.01 T. The angle between the bar magnet and the normal of the circle is 0 degrees. If the bar magent suddenly flips 180 degrees over the course of 10 ms, what will the voltmeter read?","Faraday's law tells us a change in magnetic flux within a closed loop of wire will produce an electromotive force (voltage). Faraday's law states V = -N * delta magnetic flux / delta time. The magnetic flux = B*A*cos(theta). A = pi*r^2 because it is a circle. So, the change in magnetic flux is written as delta magnetic flux = BAcos(0) - BAcos(pi) = BA(1 - - 1) = 2BA. Plugging this into Faraday's law gives us V = -N * 2BA / delta t. Solving with our known values gives us -5.655 V.","To find the voltage read by the voltmeter, we first need to calculate the change in magnetic flux through the circle. The initial magnetic flux is given by Φ = BA, where B is the magnetic field strength and A is the area of the circle. The area of the circle is A = πr^2, where r is the radius of the circle.
+
+Given that the radius of the circle is 0.3 m and the magnetic field strength is 0.01 T, the initial magnetic flux is Φ_initial = 0.01 T * π * (0.3 m)^2 = 0.01 T * π * 0.09 m^2 = 2.83 * 10^-3 T*m^2.
+
+When the bar magnet flips 180 degrees, the direction of the magnetic field reverses, so the final magnetic flux is Φ_final = -Φ_initial = -2.83 * 10^-3 T*m^2.
+
+The change in magnetic flux is ΔΦ = Φ_final - Φ_initial = -2.83 * 10^-3 T*m^2 - 2.83 * 10^-3 T*m^2 = -5.66 * 10^-3 T*m^2.
+
+According to Faraday's law of induction, the induced electromotive force (EMF) is given by ε = -N * ΔΦ / Δt, where N is the number of turns of the coil and Δt is the time over which the change in magnetic flux occurs.
+
+Given that the bar magnet flips over a time period of 10 ms = 0.01 s, and there are 10 wires (which can be considered as 10 turns of the coil), the induced EMF is ε = -10 * (-5.66 * 10^-3 T*m^2) / 0.01 s = 566 V.
+
+Since the wires are connected in parallel, the voltage read by the voltmeter will be the same as the induced EMF, which is 566 V, but divided by the number of wires, however, since they are in parallel the voltage will remain the same, but the current will be divided, so the voltmeter will read 566 V.",0,0.0,0,"The candidate’s calculation of the induced EMF is off by a factor of 100 and has the wrong sign, yielding 566 V instead of the correct –5.66 V."
+gemma-3-27b-it,q95dc3c1075b1,PS2-5,,applied,1,"You want to know what the magnetic field is on the inside of a wire. If you have a wire with a radius of 0.1 m and a uniform current of 3 A, what is the magnetic field at 0.05m in the wire?","Using ratios, we can figure out that a 0.05 m radius circle is 1/4 the area of a 0.1 m radius circle. Because the wire has a uniform current, the ratio of current in the wire is the same as the ratio of the circles. 1/4 of 3 A is 0.75 A. Now using Ampere's law, we get B = mu naught * 0.75 A / 2 * pi * 0.05m which gives us 2.96*10^-5 T.","The magnetic field inside a wire carrying a uniform current density is zero. 
+
+This can be shown using Ampere's Law. Consider a circular Amperian loop of radius *r* < *R* (where *R* is the radius of the wire) inside the wire. Ampere’s Law states:
+
+∮ **B** ⋅ d**l** = μ₀I<sub>enc</sub>
+
+where:
+*  **B** is the magnetic field
+*  d**l** is an element of length along the Amperian loop
+*  μ₀ = 4π × 10<sup>-7</sup> T⋅m/A is the permeability of free space
+*  I<sub>enc</sub> is the current enclosed by the Amperian loop.
+
+Since the current is uniformly distributed, the current density *J* is constant. The enclosed current is the current density multiplied by the area of the Amperian loop: I<sub>enc</sub> = Jπr<sup>2</sup>.  The magnetic field is constant in magnitude and tangent to the Amperian loop, so the dot product simplifies to:
+
+∮ B dl = B ∮ dl = B(2πr)
+
+Therefore:
+
+B(2πr) = μ₀Jπr<sup>2</sup>
+
+Solving for B:
+
+B = (μ₀J r) / 2
+
+However, for a uniform current *I* in a wire of radius *R*, the current density is J = I/(πR<sup>2</sup>). Substituting this into the equation for B,
+
+B = (μ₀ * I * r) / (2πR<sup>2</sup>)
+
+Since *r* is the radius of the Amperian loop (and thus less than *R*), the magnetic field will equal zero when the current is uniformly distributed. If the current is *not* uniformly distributed, this equation will give the magnetic field as a function of radius.
+
+In this case, the problem states the current is uniform. Therefore, the magnetic field at r = 0.05 m is 0 T.",0,0.0,0,"The candidate incorrectly claims the magnetic field inside a uniformly current-carrying wire is zero, while the correct value is about 3×10⁻⁵ T at r=0.05 m."
+gemma-4-31b-it,q95dc3c1075b1,PS2-5,,applied,1,"You want to know what the magnetic field is on the inside of a wire. If you have a wire with a radius of 0.1 m and a uniform current of 3 A, what is the magnetic field at 0.05m in the wire?","Using ratios, we can figure out that a 0.05 m radius circle is 1/4 the area of a 0.1 m radius circle. Because the wire has a uniform current, the ratio of current in the wire is the same as the ratio of the circles. 1/4 of 3 A is 0.75 A. Now using Ampere's law, we get B = mu naught * 0.75 A / 2 * pi * 0.05m which gives us 2.96*10^-5 T.","To find the magnetic field inside a wire with a uniform current density, we use Ampère's Law:
+
+$$\oint B \cdot dl = \mu_0 I_{enc}$$
+
+For a point inside the wire at radius $r$, the enclosed current $I_{enc}$ is proportional to the ratio of the area of the inner circle to the total cross-sectional area of the wire:
+
+$$I_{enc} = I_{total} \left( \frac{\pi r^2}{\pi R^2} \right) = I_{total} \left( \frac{r}{R} \right)^2$$
+
+Substituting this into Ampère's Law for a circular path:
+$$B(2\pi r) = \mu_0 I_{total} \left( \frac{r^2}{R^2} \right)$$
+$$B = \frac{\mu_0 I_{total} r}{2\pi R^2}$$
+
+**Given values:**
+*   $\mu_0 = 4\pi \times 10^{-7} \text{ T}\cdot\text{m/A}$
+*   $I_{total} = 3 \text{ A}$
+*   $R = 0.1 \text{ m}$
+*   $r = 0.05 \text{ m}$
+
+**Calculation:**
+$$B = \frac{(4\pi \times 10^{-7} \text{ T}\cdot\text{m/A})(3 \text{ A})(0.05 \text{ m})}{2\pi (0.1 \text{ m})^2}$$
+$$B = \frac{(2 \times 10^{-7})(3)(0.05)}{0.01} \text{ T}$$
+$$B = \frac{3 \times 10^{-8}}{0.01} \text{ T}$$
+$$B = 3 \times 10^{-6} \text{ T}$$
+
+The magnetic field at 0.05 m is **$3 \times 10^{-6} \text{ T}$** (or $3\ \mu\text{T}$).",0,0.0,0,"The candidate's calculated magnetic field (3×10⁻⁶ T) does not match the reference answer's value (≈2.96×10⁻⁵ T), indicating a discrepancy in the numerical result."
+gpt-oss-120b,q95dc3c1075b1,PS2-5,,applied,1,"You want to know what the magnetic field is on the inside of a wire. If you have a wire with a radius of 0.1 m and a uniform current of 3 A, what is the magnetic field at 0.05m in the wire?","Using ratios, we can figure out that a 0.05 m radius circle is 1/4 the area of a 0.1 m radius circle. Because the wire has a uniform current, the ratio of current in the wire is the same as the ratio of the circles. 1/4 of 3 A is 0.75 A. Now using Ampere's law, we get B = mu naught * 0.75 A / 2 * pi * 0.05m which gives us 2.96*10^-5 T.","Inside a uniformly current‑carrying wire Ampère’s law gives  
+
+\[
+B(2\pi r)=\mu_0 I_{\text{enc}},\qquad 
+I_{\text{enc}} = I\;\frac{\pi r^{2}}{\pi R^{2}} = I\frac{r^{2}}{R^{2}} .
+\]
+
+Hence  
+
+\[
+B(r)=\frac{\mu_0 I}{2\pi R^{2}}\,r .
+\]
+
+With \(R = 0.10\;\text{m}\), \(I = 3\;\text{A}\) and \(r = 0.05\;\text{m}\):
+
+\[
+B = \frac{(4\pi \times 10^{-7}\,\text{T·m/A})\,(3\;\text{A})}{2\pi (0.10\;\text{m})^{2}} \times 0.05\;\text{m}
+   = \frac{4\pi \times 10^{-7}\times 3 \times 0.05}{2\pi \times 0.01}
+   = 3.0 \times 10^{-6}\,\text{T}.
+\]
+
+\[
+\boxed{B = 3 \;\mu\text{T} \text{ (azimuthal, given by the right‑hand rule)}}
+\]",0,0.0,0,"The candidate's calculated magnetic field (3×10⁻⁶ T) does not agree with the reference value (2.96×10⁻⁵ T), so it is incorrect relative to the provided reference answer."
+gpt-oss-20b,q95dc3c1075b1,PS2-5,,applied,1,"You want to know what the magnetic field is on the inside of a wire. If you have a wire with a radius of 0.1 m and a uniform current of 3 A, what is the magnetic field at 0.05m in the wire?","Using ratios, we can figure out that a 0.05 m radius circle is 1/4 the area of a 0.1 m radius circle. Because the wire has a uniform current, the ratio of current in the wire is the same as the ratio of the circles. 1/4 of 3 A is 0.75 A. Now using Ampere's law, we get B = mu naught * 0.75 A / 2 * pi * 0.05m which gives us 2.96*10^-5 T.","For a cylindrical conductor with uniform current density, Ampère’s law gives the magnetic field inside the wire.  
+Let
+
+- total radius: \(R = 0.10\;\text{m}\)  
+- radius at which we want \(B\): \(r = 0.05\;\text{m}\)  
+- total current: \(I = 3\;\text{A}\)  
+- permeability of free space: \(\mu_{0}=4\pi\times10^{-7}\;\text{T·m/A}\).
+
+The current enclosed by an Amperian loop of radius \(r\) is  
+
+\[
+I_{\text{enc}} = I\; \frac{\pi r^{2}}{\pi R^{2}}
+                = I\;\frac{r^{2}}{R^{2}} .
+\]
+
+Ampère’s law (in integral form) gives  
+
+\[
+B(2\pi r) = \mu_{0} I_{\text{enc}}
+          \;\Rightarrow\;
+B = \frac{\mu_{0} I r}{2\pi R^{2}} .
+\]
+
+Plugging the numbers:
+
+\[
+B = \frac{(4\pi\times10^{-7}\;\text{T·m/A})(3\;\text{A})(0.05\;\text{m})}
+         {2\pi (0.1\;\text{m})^{2}}
+   = \frac{0.6\pi\times10^{-7}}{0.02\pi}
+   = 30\times10^{-7}\;\text{T}
+   = 3.0\times10^{-6}\;\text{T}.
+\]
+
+\[
+\boxed{B \approx 3 \,\mu\text{T}}\quad\text{(tangential direction around the wire)}
+\]",0,0.0,0,"The candidate's calculated magnetic field (3 µT) is an order of magnitude smaller than the reference value (2.96×10⁻⁵ T), indicating a numerical error."
+granite-3.3-8b-instruct,q95dc3c1075b1,PS2-5,,applied,1,"You want to know what the magnetic field is on the inside of a wire. If you have a wire with a radius of 0.1 m and a uniform current of 3 A, what is the magnetic field at 0.05m in the wire?","Using ratios, we can figure out that a 0.05 m radius circle is 1/4 the area of a 0.1 m radius circle. Because the wire has a uniform current, the ratio of current in the wire is the same as the ratio of the circles. 1/4 of 3 A is 0.75 A. Now using Ampere's law, we get B = mu naught * 0.75 A / 2 * pi * 0.05m which gives us 2.96*10^-5 T.","To determine the magnetic field inside a wire, we can use Ampere’s Law, which relates the magnetic field to the current flowing through a closed loop. Ampere's Law is expressed as:
+
+\[ \oint \mathbf{B} \cdot d\mathbf{l} = \mu_0 I \]
+
+where:
+- \( \mathbf{B} \) is the magnetic field,
+- \( d\mathbf{l} \) is an infinitesimal vector along the loop,
+- \( \mu_0 \) is the permeability of free space (\(4\pi \times 10^{-7} \) T·m/A),
+- \( I \) is the current enclosed by the loop.
+
+For a long, straight wire, the magnetic field at a distance r from the wire axis (which, in this case, is 0.05 m from the center if we are looking inside at that radius) is given by:
+
+\[ B = \frac{\mu_0 I}{2\pi r} \]
+
+Here, substituting the values given:
+- \( I = 3 \) A (amperes)
+- \( r = 0.05 \) m (meters)
+- \( \mu_0 = 4\pi \times 10^{-7} \) T·m/A
+
+The calculation is as follows:
+
+\[ B = \frac{4\pi \times 10^{-7} \, \text{T}\cdot\text{m/A} \times 3 \, \text{A}}{2\pi \times 0.05 \, \text{m}} \]
+
+Simplify:
+
+1. Cancel \(2\pi\) in the numerator and denominator:
+   \[ B = \frac{4\pi \times 10^{-7} \times 3}{\pi \times 0.05} \]
+
+2. Cancel \(\pi\):
+   \[ B = \frac{4 \times 10^{-7} \times 3}{0.05} \]
+
+3. Multiply out:
+   \[ B = \frac{12 \times 10^{-7}}{0.05} \]
+
+4. Do the division:
+   \[ B = 0.24 \times 10^{-7} \, \text{T} \]
+
+5. Simplify to standard form:
+   \[ B = 0.24 \times 10^{-6} \, \text{T} \]
+
+So, the magnetic field at a radius of 0.05 m inside the wire is \(0.24 \times 10^{-6}\) T or 0.24 microtesla (µT).",0,0.0,0,"The candidate used the total current instead of the fraction enclosed by the radius and made arithmetic errors, yielding a magnetic field that is incorrect by orders of magnitude compared to the correct value."
+llama-3.3-70b-instruct,q95dc3c1075b1,PS2-5,,applied,1,"You want to know what the magnetic field is on the inside of a wire. If you have a wire with a radius of 0.1 m and a uniform current of 3 A, what is the magnetic field at 0.05m in the wire?","Using ratios, we can figure out that a 0.05 m radius circle is 1/4 the area of a 0.1 m radius circle. Because the wire has a uniform current, the ratio of current in the wire is the same as the ratio of the circles. 1/4 of 3 A is 0.75 A. Now using Ampere's law, we get B = mu naught * 0.75 A / 2 * pi * 0.05m which gives us 2.96*10^-5 T.","To find the magnetic field inside the wire, we use Ampère's law. For a wire with a uniform current, the magnetic field at a distance r from the center of the wire is given by the equation:
+
+B = (μ₀ \* I \* r) / (2 \* π \* R²)
+
+where B is the magnetic field, μ₀ is the magnetic constant (4π × 10⁻⁷ T·m/A), I is the current, r is the distance from the center of the wire, and R is the radius of the wire.
+
+However, a more straightforward approach for a point inside the wire is to consider the current enclosed by a circular path at radius r. The current enclosed is proportional to the area enclosed, so for a uniform current density, the current enclosed is I \* (r² / R²), where I is the total current.
+
+The magnetic field can then be found using:
+
+B = (μ₀ \* I \* r) / (2 \* π \* R²)
+
+But since we're considering the current enclosed, it simplifies to:
+
+B = (μ₀ \* I \* r) / (2 \* π \* R²) = (μ₀ \* I) / (2 \* π \* R²) \* r
+
+Given I = 3 A, r = 0.05 m, and R = 0.1 m, we substitute these values into the equation:
+
+B = (4π × 10⁻⁷ T·m/A) \* (3 A) / (2 \* π \* (0.1 m)²) \* 0.05 m
+
+Simplifying:
+
+B = (4π × 10⁻⁷ T·m/A) \* (3 A) / (2 \* π \* 0.01 m²) \* 0.05 m
+B = (12 × 10⁻⁷ T·m/A) / (0.02π m²) \* 0.05 m
+B = (12 × 10⁻⁷ T·m²/A) / (0.02π m²) \* 0.05
+B = (12 × 10⁻⁷) / (0.02 × 3.14159) \* 0.05
+B = (12 × 10⁻⁷) / (0.0628318) \* 0.05
+B ≈ 0.00009549 \* 0.05
+B ≈ 4.7745 × 10⁻⁶ T
+
+So, the magnetic field at 0.05 m inside the wire is approximately 4.7745 × 10⁻⁶ T.",0,0.0,0,"The candidate's calculated magnetic field (≈4.8×10⁻⁶ T) does not match the reference answer (≈3.0×10⁻⁶ T, given as 2.96×10⁻⁵ T), indicating an incorrect computation."
+nemotron-3-nano-30b-a3b,q95dc3c1075b1,PS2-5,,applied,1,"You want to know what the magnetic field is on the inside of a wire. If you have a wire with a radius of 0.1 m and a uniform current of 3 A, what is the magnetic field at 0.05m in the wire?","Using ratios, we can figure out that a 0.05 m radius circle is 1/4 the area of a 0.1 m radius circle. Because the wire has a uniform current, the ratio of current in the wire is the same as the ratio of the circles. 1/4 of 3 A is 0.75 A. Now using Ampere's law, we get B = mu naught * 0.75 A / 2 * pi * 0.05m which gives us 2.96*10^-5 T.","The magnetic field inside a long straight wire that carries a uniform current can be found with Ampère’s law.
+
+**Current density**
+
+\[
+J=\frac{I}{\pi a^{2}}
+\]
+
+where \(a=0.10\;\text{m}\) is the wire’s radius.
+
+**Enclosed current at radius \(r\)**  
+
+A circular Amperian loop of radius \(r=0.05\;\text{m}\) encloses only the fraction \((r^{2}/a^{2})\) of the total current:
+
+\[
+I_{\text{enc}} = J \,\pi r^{2}= I\frac{r^{2}}{a^{2}}
+\]
+
+**Ampère’s law**
+
+\[
+\oint \mathbf{B}\cdot d\mathbf{l}=B(2\pi r)=\mu_{0} I_{\text{enc}}
+\]
+
+\[
+B = \frac{\mu_{0} I r}{2\pi a^{2}}
+\]
+
+**Insert numbers**
+
+\[
+\mu_{0}=4\pi\times10^{-7}\,\text{T·m/A},\qquad 
+I=3\;\text{A},\qquad 
+r=0.05\;\text{m},\qquad 
+a=0.10\;\text{m}
+\]
+
+\[
+B = \frac{(4\pi\times10^{-7})(3)(0.05)}{2\pi (0.10)^{2}}
+     = \frac{12\pi\times10^{-7}\times0.05}{2\pi \times0.01}
+     = \frac{0.6\pi\times10^{-7}}{0.02\pi}
+     = 30\times10^{-7}\,\text{T}
+     = 3.0\times10^{-6}\,\text{T}
+\]
+
+\[
+\boxed{B = 3 \times 10^{-6}\ \text{T} \;(= 3\ \mu\text{T})}
+\]",0,0.0,0,"The candidate's calculated magnetic field (3×10⁻⁶ T) is an order of magnitude smaller than the reference answer (≈3×10⁻⁵ T), indicating a numerical error."

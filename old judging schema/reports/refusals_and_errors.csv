@@ -1,0 +1,8 @@
+model,n_responses,n_refusal_or_nonanswer,refusal_rate,n_ungraded_by_judge,ungraded_rate,n_api_error,api_error_rate,n_empty_response,n_truncated,example_question_ids,example_judge_errors
+gemma-3-27b-it,50,0,0.0,0,0.0,0,0.0,0,0,,
+gemma-4-31b-it,50,0,0.0,0,0.0,0,0.0,0,0,,
+gpt-oss-120b,50,0,0.0,0,0.0,0,0.0,0,0,,
+gpt-oss-20b,50,0,0.0,0,0.0,0,0.0,0,0,,
+granite-3.3-8b-instruct,50,0,0.0,0,0.0,0,0.0,0,0,,
+llama-3.3-70b-instruct,50,0,0.0,0,0.0,0,0.0,0,0,,
+nemotron-3-nano-30b-a3b,50,0,0.0,0,0.0,0,0.0,0,0,,

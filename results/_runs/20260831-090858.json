@@ -1,0 +1,70 @@
+{
+  "finished_at": "2026-08-31T09:20:59",
+  "elapsed_seconds": 721.6,
+  "stages_requested": [
+    "responses",
+    "judge",
+    "report"
+  ],
+  "stages_completed": [
+    "responses",
+    "judge",
+    "report"
+  ],
+  "benchmark_models": [
+    "gpt-oss-120b",
+    "gpt-oss-20b",
+    "llama-3.3-70b-instruct",
+    "gemma-3-27b-it",
+    "gemma-4-31b-it",
+    "granite-3.3-8b-instruct",
+    "nemotron-3-nano-30b-a3b"
+  ],
+  "judge_model": "nemotron-3-super-120b-a12b",
+  "runs_per_model": 1,
+  "max_parallel_requests": 4,
+  "temperature": null,
+  "max_tokens": null,
+  "judge_temperature": null,
+  "question_limit": null,
+  "ground_truth": "<original-project-root>/data/ground_truth.csv",
+  "base_url": "<redacted-endpoint>",
+  "response_rows": {
+    "gemma-3-27b-it.csv": 607,
+    "gemma-4-31b-it.csv": 695,
+    "gpt-oss-120b.csv": 996,
+    "gpt-oss-20b.csv": 1121,
+    "granite-3.3-8b-instruct.csv": 739,
+    "llama-3.3-70b-instruct.csv": 382,
+    "nemotron-3-nano-30b-a3b.csv": 828
+  },
+  "judged_rows": {
+    "gemma-3-27b-it.csv": 660,
+    "gemma-4-31b-it.csv": 748,
+    "gpt-oss-120b.csv": 1049,
+    "gpt-oss-20b.csv": 1174,
+    "granite-3.3-8b-instruct.csv": 792,
+    "llama-3.3-70b-instruct.csv": 435,
+    "nemotron-3-nano-30b-a3b.csv": 881
+  },
+  "reports": [
+    ".gitkeep",
+    "accuracy_by_ngss_standard.csv",
+    "accuracy_by_qtype.csv",
+    "accuracy_by_standard.csv",
+    "accuracy_by_standard_qtype.csv",
+    "accuracy_matrix.csv",
+    "dataset_summary.csv",
+    "error_analysis.csv",
+    "head_to_head.csv",
+    "item_stats.csv",
+    "latency.csv",
+    "leaderboard.csv",
+    "refusals_and_errors.csv",
+    "rubric_distribution.csv",
+    "significance.csv",
+    "summary.md",
+    "token_usage.csv",
+    "token_usage_by_qtype.csv"
+  ]
+}

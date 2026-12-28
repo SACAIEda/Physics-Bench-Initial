@@ -1,0 +1,104 @@
+09:08:58 INFO pipeline: Starting stages ['responses', 'judge', 'report'] | judge=nemotron-3-super-120b-a12b | runs/model=1 | parallel=4
+09:08:58 INFO pipeline: Starting stages ['responses', 'judge', 'report'] | judge=nemotron-3-super-120b-a12b | runs/model=1 | parallel=4
+09:08:58 INFO pipeline: ========================================================================
+09:08:58 INFO pipeline: ========================================================================
+09:08:58 INFO pipeline: Stage 1/3 - collecting answers from the models under test
+09:08:58 INFO pipeline: Stage 1/3 - collecting answers from the models under test
+09:08:58 INFO pipeline: ========================================================================
+09:08:58 INFO pipeline: ========================================================================
+09:08:58 INFO dataset: Loaded 50 question(s) from ground_truth.csv | 5 standard(s), 6 NGSS standard(s), 3 type(s).
+09:08:58 INFO dataset: Loaded 50 question(s) from ground_truth.csv | 5 standard(s), 6 NGSS standard(s), 3 type(s).
+09:08:58 INFO run_models: Answers: 7 model(s) x 50 question(s) x 1 run(s) = 350 request(s); 0 already done, 350 to do (4 in parallel).
+09:08:58 INFO run_models: Answers: 7 model(s) x 50 question(s) x 1 run(s) = 350 request(s); 0 already done, 350 to do (4 in parallel).
+09:15:03 INFO run_models:   gpt-oss-120b                       50 row(s), 0 API error(s)
+09:15:03 INFO run_models:   gpt-oss-120b                       50 row(s), 0 API error(s)
+09:15:03 INFO run_models:   gpt-oss-20b                        50 row(s), 0 API error(s)
+09:15:03 INFO run_models:   gpt-oss-20b                        50 row(s), 0 API error(s)
+09:15:03 INFO run_models:   llama-3.3-70b-instruct             50 row(s), 0 API error(s)
+09:15:03 INFO run_models:   llama-3.3-70b-instruct             50 row(s), 0 API error(s)
+09:15:03 INFO run_models:   gemma-3-27b-it                     50 row(s), 0 API error(s)
+09:15:03 INFO run_models:   gemma-3-27b-it                     50 row(s), 0 API error(s)
+09:15:03 INFO run_models:   gemma-4-31b-it                     50 row(s), 0 API error(s)
+09:15:03 INFO run_models:   gemma-4-31b-it                     50 row(s), 0 API error(s)
+09:15:03 INFO run_models:   granite-3.3-8b-instruct            50 row(s), 0 API error(s)
+09:15:03 INFO run_models:   granite-3.3-8b-instruct            50 row(s), 0 API error(s)
+09:15:03 INFO run_models:   nemotron-3-nano-30b-a3b            50 row(s), 0 API error(s)
+09:15:03 INFO run_models:   nemotron-3-nano-30b-a3b            50 row(s), 0 API error(s)
+09:15:03 INFO pipeline: Stage 1/3 finished in 365.3s.
+09:15:03 INFO pipeline: Stage 1/3 finished in 365.3s.
+09:15:03 INFO pipeline: ========================================================================
+09:15:03 INFO pipeline: ========================================================================
+09:15:03 INFO pipeline: Stage 2/3 - grading those answers against your reference answers
+09:15:03 INFO pipeline: Stage 2/3 - grading those answers against your reference answers
+09:15:03 INFO pipeline: ========================================================================
+09:15:03 INFO pipeline: ========================================================================
+09:15:03 INFO dataset: Loaded 50 question(s) from ground_truth.csv | 5 standard(s), 6 NGSS standard(s), 3 type(s).
+09:15:03 INFO dataset: Loaded 50 question(s) from ground_truth.csv | 5 standard(s), 6 NGSS standard(s), 3 type(s).
+09:15:03 INFO judge: Judging: 7 model(s), 350 response(s) with nemotron-3-super-120b-a12b; 0 already graded, 350 to do (4 in parallel).
+09:15:03 INFO judge: Judging: 7 model(s), 350 response(s) with nemotron-3-super-120b-a12b; 0 already graded, 350 to do (4 in parallel).
+09:20:59 INFO judge:   gpt-oss-120b                       50 row(s) | accuracy 96.0%  | 0 refusal(s) | 0 ungraded
+09:20:59 INFO judge:   gpt-oss-120b                       50 row(s) | accuracy 96.0%  | 0 refusal(s) | 0 ungraded
+09:20:59 INFO judge:   gpt-oss-20b                        50 row(s) | accuracy 92.0%  | 0 refusal(s) | 0 ungraded
+09:20:59 INFO judge:   gpt-oss-20b                        50 row(s) | accuracy 92.0%  | 0 refusal(s) | 0 ungraded
+09:20:59 INFO judge:   llama-3.3-70b-instruct             50 row(s) | accuracy 86.0%  | 0 refusal(s) | 0 ungraded
+09:20:59 INFO judge:   llama-3.3-70b-instruct             50 row(s) | accuracy 86.0%  | 0 refusal(s) | 0 ungraded
+09:20:59 INFO judge:   gemma-3-27b-it                     50 row(s) | accuracy 82.0%  | 0 refusal(s) | 0 ungraded
+09:20:59 INFO judge:   gemma-3-27b-it                     50 row(s) | accuracy 82.0%  | 0 refusal(s) | 0 ungraded
+09:20:59 INFO judge:   gemma-4-31b-it                     50 row(s) | accuracy 88.0%  | 0 refusal(s) | 0 ungraded
+09:20:59 INFO judge:   gemma-4-31b-it                     50 row(s) | accuracy 88.0%  | 0 refusal(s) | 0 ungraded
+09:20:59 INFO judge:   granite-3.3-8b-instruct            50 row(s) | accuracy 68.0%  | 0 refusal(s) | 0 ungraded
+09:20:59 INFO judge:   granite-3.3-8b-instruct            50 row(s) | accuracy 68.0%  | 0 refusal(s) | 0 ungraded
+09:20:59 INFO judge:   nemotron-3-nano-30b-a3b            50 row(s) | accuracy 94.0%  | 0 refusal(s) | 0 ungraded
+09:20:59 INFO judge:   nemotron-3-nano-30b-a3b            50 row(s) | accuracy 94.0%  | 0 refusal(s) | 0 ungraded
+09:20:59 INFO pipeline: Stage 2/3 finished in 356.0s.
+09:20:59 INFO pipeline: Stage 2/3 finished in 356.0s.
+09:20:59 INFO pipeline: ========================================================================
+09:20:59 INFO pipeline: ========================================================================
+09:20:59 INFO pipeline: Stage 3/3 - building the report tables
+09:20:59 INFO pipeline: Stage 3/3 - building the report tables
+09:20:59 INFO pipeline: ========================================================================
+09:20:59 INFO pipeline: ========================================================================
+09:20:59 INFO report:   (skipped run_variance.csv - not enough data)
+09:20:59 INFO report:   (skipped run_variance.csv - not enough data)
+09:20:59 INFO report: Wrote 17 report(s) to <original-project-root>/reports
+09:20:59 INFO report: Wrote 17 report(s) to <original-project-root>/reports
+09:20:59 INFO report:   accuracy_by_ngss_standard.csv       42 rows
+09:20:59 INFO report:   accuracy_by_ngss_standard.csv       42 rows
+09:20:59 INFO report:   accuracy_by_qtype.csv               21 rows
+09:20:59 INFO report:   accuracy_by_qtype.csv               21 rows
+09:20:59 INFO report:   accuracy_by_standard.csv            35 rows
+09:20:59 INFO report:   accuracy_by_standard.csv            35 rows
+09:20:59 INFO report:   accuracy_by_standard_qtype.csv     105 rows
+09:20:59 INFO report:   accuracy_by_standard_qtype.csv     105 rows
+09:20:59 INFO report:   accuracy_matrix.csv                  6 rows
+09:20:59 INFO report:   accuracy_matrix.csv                  6 rows
+09:20:59 INFO report:   dataset_summary.csv                 22 rows
+09:20:59 INFO report:   dataset_summary.csv                 22 rows
+09:20:59 INFO report:   error_analysis.csv                  47 rows
+09:20:59 INFO report:   error_analysis.csv                  47 rows
+09:20:59 INFO report:   head_to_head.csv                    21 rows
+09:20:59 INFO report:   head_to_head.csv                    21 rows
+09:20:59 INFO report:   item_stats.csv                      50 rows
+09:20:59 INFO report:   item_stats.csv                      50 rows
+09:20:59 INFO report:   latency.csv                         28 rows
+09:20:59 INFO report:   latency.csv                         28 rows
+09:20:59 INFO report:   leaderboard.csv                      7 rows
+09:20:59 INFO report:   leaderboard.csv                      7 rows
+09:20:59 INFO report:   refusals_and_errors.csv              7 rows
+09:20:59 INFO report:   refusals_and_errors.csv              7 rows
+09:20:59 INFO report:   rubric_distribution.csv              7 rows
+09:20:59 INFO report:   rubric_distribution.csv              7 rows
+09:20:59 INFO report:   significance.csv                    21 rows
+09:20:59 INFO report:   significance.csv                    21 rows
+09:20:59 INFO report:   summary.md                           7 rows
+09:20:59 INFO report:   summary.md                           7 rows
+09:20:59 INFO report:   token_usage.csv                      7 rows
+09:20:59 INFO report:   token_usage.csv                      7 rows
+09:20:59 INFO report:   token_usage_by_qtype.csv            21 rows
+09:20:59 INFO report:   token_usage_by_qtype.csv            21 rows
+09:20:59 INFO pipeline: Stage 3/3 finished in 0.3s.
+09:20:59 INFO pipeline: Stage 3/3 finished in 0.3s.
+09:20:59 INFO pipeline: Finished in 721.6s. Manifest: <original-project-root>/results/_runs/20260831-090858.json
+09:20:59 INFO pipeline: Finished in 721.6s. Manifest: <original-project-root>/results/_runs/20260831-090858.json
+09:20:59 INFO pipeline: Reports are in <original-project-root>/reports - start with summary.md and leaderboard.csv.
+09:20:59 INFO pipeline: Reports are in <original-project-root>/reports - start with summary.md and leaderboard.csv.

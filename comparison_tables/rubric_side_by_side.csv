@@ -1,0 +1,8 @@
+model,n_rubric_eligible,rubric_mean_old,rubric_mean_new,delta,n_partial_old,n_partial_new,n_rubric_changed
+gemma-3-27b-it,35,0.8714,0.7429,-0.1286,9,4,9
+gemma-4-31b-it,35,0.9143,0.9,-0.0143,4,3,3
+gpt-oss-120b,35,0.9714,0.9571,-0.0143,2,1,1
+gpt-oss-20b,35,0.9571,0.8857,-0.0714,3,0,4
+granite-3.3-8b-instruct,35,0.8143,0.7143,-0.1,11,4,9
+llama-3.3-70b-instruct,35,0.8857,0.8286,-0.0571,6,2,6
+nemotron-3-nano-30b-a3b,35,0.9429,0.9286,-0.0143,2,1,3

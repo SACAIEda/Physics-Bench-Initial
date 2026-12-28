@@ -1,0 +1,127 @@
+model,question_id,run,standard,qtype,direction,binary_score_old,binary_score_new,rubric_score_old,rubric_score_new,question,reference_answer,model_response,judge_rationale_old,judge_rationale_new
+gemma-3-27b-it,q24b2f85709a7,1,PS2-3,applied,right -> wrong,1,0,1.0,0.5,"A meteor with a mass of 500,000 kg is moving towards Earth at a speed of 3,000 m/s. Earth has developed rockets meant to collide with the meteor and slow it down. If the rockets have a mass of 100kg each and move at a speed of 40,000 m/s, how many rockets will Earth need to send to make the meteor stop moving? Assume this is an elastic collision where all bodies stop moving post collision.","We can describe the momentum of the meteor as MV where M is 500,000 kg and V is 3,000 m/s giving us a total momentum of 1.5x10^9 kg*m/s. Every rocket has a total momentum of 100kg*40,000 m/s = 4x10^6 kg*m/s prior to colliding with the meteor. Each rocket is subtracting their momentum from the meteors total momentum, so to figure out how many rockets are needed, we set up the following equation: MV - n(mv) = 0. Solving for n, we get n = MV/mv = 375 rockets.","Using the conservation of momentum:
+
+Initial momentum = Final momentum
+
+m<sub>meteor</sub>v<sub>meteor</sub> + nm<sub>rocket</sub>v<sub>rocket</sub> = 0
+
+(500,000 kg)(3,000 m/s) + n(100 kg)(40,000 m/s) = 0
+
+1,500,000,000 kg⋅m/s + 4,000,000 n kg⋅m/s = 0
+
+4,000,000 n kg⋅m/s = -1,500,000,000 kg⋅m/s
+
+n = -1,500,000,000 / 4,000,000 
+
+n = 375
+
+Earth needs to send 375 rockets.","The candidate correctly applied conservation of momentum, accounted for the opposite directions of meteor and rocket velocities, and obtained the required 375 rockets, matching the reference answer.","The candidate correctly calculates the required number of rockets but mis‑sets up the momentum equation sign, introducing a minor error in the reasoning."
+gemma-4-31b-it,q19866db0b279,1,PS2-5,applied,right -> wrong,1,0,1.0,0.5,A long straight wire is carrying 0.5 A of current. What is the magnitude of its magnetic field 1 meter away?,"Ampere's law gives us B*circumference = mu naught * I enclosed. The circumference of the circle at 1 m is 2 pi meters. This equation gives us B = mu naught * I enclosed / 2 pi. Plugging in known values, we get 1x10^-7 T.","To find the magnetic field $B$ produced by a long straight wire, we use Ampère's law for a long conductor:
+
+$$B = \frac{\mu_0 I}{2\pi r}$$
+
+**Given values:**
+* Permeability of free space, $\mu_0 = 4\pi \times 10^{-7} \text{ T}\cdot\text{m/A}$
+* Current, $I = 0.5 \text{ A}$
+* Distance, $r = 1 \text{ m}$
+
+**Calculation:**
+$$B = \frac{(4\pi \times 10^{-7} \text{ T}\cdot\text{m/A}) \times (0.5 \text{ A})}{2\pi \times (1 \text{ m})}$$
+$$B = \frac{2 \times 10^{-7} \times 0.5}{1} \text{ T}$$
+$$B = 1 \times 10^{-7} \text{ T}$$
+
+The magnitude of the magnetic field is $1 \times 10^{-7} \text{ T}$.","The candidate correctly applied Ampere's law, used the proper formula and values, and obtained the same magnetic field magnitude as the reference answer.","The candidate correctly states the formula and obtains the right numeric value, but the algebraic simplification contains errors (dropping π and mishandling the denominator), so the science content is only partially correct."
+gpt-oss-20b,q1d0d3cd681e5,1,PS2-2,vocab,right -> wrong,1,0,1.0,,What is the principle of conservation of momentum?,The total momentum of two bodies after collision is equal to their total momentum before collision,"**Principle of Conservation of Momentum**  
+In an isolated system—one in which no external forces act—the total linear momentum remains constant in time.  
+Mathematically, if a system consists of objects with masses \(m_i\) and velocities \(\mathbf v_i\),
+
+\[
+\mathbf{P}_{\text{initial}}=\sum_i m_i \mathbf v_i^{\,\text{initial}}
+\qquad\text{and}\qquad
+\mathbf{P}_{\text{final}}=\sum_i m_i \mathbf v_i^{\,\text{final}} .
+\]
+
+For no net external force,
+
+\[
+\mathbf{P}_{\text{initial}} = \mathbf{P}_{\text{final}} .
+\]
+
+So the vector sum of all \(m_i\mathbf v_i\) is the same before and after any interaction (collision, explosion, etc.). In a collision, the total momentum of all particles involved is unchanged, although kinetic energy may or may not be conserved.  
+
+Units: momentum is measured in joule‑seconds (kg·m/s).","The candidate correctly states the conservation of momentum principle, matching the reference's core idea and adding appropriate detail.","The candidate answer incorrectly states that momentum is measured in joule‑seconds, which is not a correct unit for momentum."
+llama-3.3-70b-instruct,qa02961180e18,1,PS2-4,conceptual,right -> wrong,1,0,1.0,0.5,"Is Coulomb's constant always constant? If not, give an example of when it could change.","Coulomb's constant depends on epsilon. Epsilon changes based on the medium in which the two charges exist, for example in water versus air.","Coulomb's constant, denoted as k, is approximately 8.98755 × 10^9 N·m^2/C^2. It is a fundamental constant of nature and is always constant in the context of classical electromagnetism in a vacuum. However, its value can appear to change when the electromagnetic force is transmitted through a medium other than a vacuum. 
+
+For example, in a medium with a relative permittivity ε_r, Coulomb's Law is modified to include the permittivity of the medium, resulting in an effective Coulomb's constant of k/ε_r. This means that the strength of the electrostatic force between two charges in a medium is reduced by a factor of ε_r compared to the force in a vacuum. 
+
+So, while Coulomb's constant itself remains the same, its effective value can change depending on the medium through which the electromagnetic force is transmitted.","The candidate correctly states that Coulomb's constant itself is fixed but its effective value changes with the medium's permittivity, matching the reference physics and providing a valid example.","The candidate correctly notes that the effective Coulomb's constant changes in a medium via relative permittivity, but incorrectly states that the fundamental constant itself never changes, which contradicts the reference that Coulomb's constant depends on the medium's permittivity."
+nemotron-3-nano-30b-a3b,qbc4f538011c7,1,PS2-4,applied,right -> wrong,1,0,1.0,0.5,Two electrons are 1 picometer away from one another. How many orders of magnitude less is the effect of the force from gravity compared to electrostatic force?,The electrostatic force is of the order of 10^-4 while gravity is on the order of 10^-47. Gravity is negligible with subatomic particles.,"The ratio of the gravitational to electrostatic force between two electrons is  
+
+\[
+\frac{F_{\text{grav}}}{F_{\text{elec}}}
+   =\frac{G\,m_e^{\,2}}{k_e\,e^{2}}
+   \approx\frac{6.674\times10^{-11}\,(9.109\times10^{-31})^{2}}
+                {8.988\times10^{9}\,(1.602\times10^{-19})^{2}}
+   \approx 2.4\times10^{-44}.
+\]
+
+Thus gravity’s pull is about \(2\times10^{-44}\) times the electrostatic repulsion, i.e. roughly **44 orders of magnitude weaker**.","Candidate correctly computed the gravitational-to-electrostatic force ratio (~2.4×10⁻⁴⁴) and concluded gravity is about 44 orders of magnitude weaker, matching the reference’s conclusion that gravity is negligible.","The candidate correctly set up the ratio formula and calculated a value, but the result is off by a factor of ten (≈2.4×10⁻⁴⁴ instead of ≈2.4×10⁻⁴³), leading to an order‑of‑magnitude estimate that is one order too low."
+gemma-4-31b-it,q8882d1851efd,1,PS2-2,conceptual,wrong -> right,0,1,0.5,1.0,"According to Newton's Second Law, how is the resultant force on an object related to its momentum?","According to Newton's Second Law, the resultant force acting on an object is equal or proportional to the rate of change of the object's momentum and acts in the same direction as the change in momentum.","According to Newton's Second Law, the resultant force on an object is equal to the rate of change of its momentum with respect to time.
+
+Mathematically, this relationship is expressed as:
+$$F = \frac{\Delta p}{\Delta t}$$
+
+Where:
+*   **$F$** is the resultant force (measured in Newtons, $\text{N}$, or $\text{kg}\cdot\text{m/s}^2$).
+*   **$\Delta p$** is the change in momentum (measured in $\text{kg}\cdot\text{m/s}$).
+*   **$\Delta t$** is the time interval over which the change occurs (measured in seconds, $\text{s}$).
+
+In other words, a force acting on an object causes its momentum to change; the greater the force or the shorter the time interval, the more rapid the change in momentum.",The candidate correctly states that force equals the rate of change of momentum but omits the directional aspect that the force acts in the same direction as the momentum change.,"The candidate correctly states that resultant force equals the rate of change of momentum, which matches the reference's core statement of Newton's Second Law."
+gemma-4-31b-it,qbe9a8c286e8d,1,PS2-1,vocab,wrong -> right,0,1,0.5,,What properties of an object can be changed when a force acts on it?,"Motion (speed and direction), shape, and size","When a force acts on an object, it can change the following properties:
+
+1.  **Velocity (State of Motion):** A force can change an object's speed or its direction of motion. According to Newton's Second Law ($F = ma$), a net force causes acceleration, which is the rate of change of velocity.
+2.  **Shape (Deformation):** A force can change the physical dimensions or geometry of an object. This can be elastic (temporary, like stretching a rubber band) or plastic (permanent, like crushing an aluminum can).
+3.  **Rotational State:** If a force is applied off-center (creating torque), it can change the object's angular velocity, causing it to start spinning, stop spinning, or change its rotation speed.",The answer correctly identifies motion and shape changes but omits the size property that can be altered by a force.,"The candidate correctly states that a force can change an object's velocity (speed/direction), shape (including size), and also notes rotational effects, all of which are scientifically accurate."
+granite-3.3-8b-instruct,q9c659c4dedea,1,PS2-4,conceptual,wrong -> right,0,1,0.5,1.0,How would you describe the net charge of an object that is gaining electrons?,The object is becoming more negatively charged.,"An object that is gaining electrons is becoming more negatively charged because electrons carry a negative charge (-1 in units of elementary charge, e). So, as more electrons are added, the net charge of the object decreases (in closer proximity to -e) and leans more negative. The change can be mathematically represented as Q = ne, where Q is the total charge, n is the number of extra electrons, and e is the elementary charge (approximately -1.602 x 10^-19 Coulombs).","The candidate correctly identifies that gaining electrons makes the object more negatively charged, but incorrectly states the elementary charge as negative, which is a minor physics error.",The candidate correctly states that gaining electrons makes the object more negatively charged and provides accurate supporting reasoning.
+granite-3.3-8b-instruct,qbe9a8c286e8d,1,PS2-1,vocab,wrong -> right,0,1,0.5,,What properties of an object can be changed when a force acts on it?,"Motion (speed and direction), shape, and size","When a force acts on an object, several properties can change, depending on the circumstances. The main properties that are affected are:
+
+1. **Motion:** According to Newton's first law (law of inertia), an object at rest tends to stay at rest, and an object in motion stays in motion with a constant velocity, unless acted upon by a force. Thus, force can start an object moving (changing its velocity) or stop it (bringing it to rest).
+
+2. **Kinetic Energy:** If the force causes a change in the velocity of the object, its kinetic energy can change. The kinetic energy (KE) is given by the formula KE = 1/2 * m * v^2, where 'm' is the mass of the object and 'v' is its velocity. 
+
+3. **Potential Energy:** If the force acts to change the object's position within a field (like gravitational, electric, or elastic fields), the object's potential energy can change. For example, lifting an object against gravity increases its gravitational potential energy.
+
+4. **Shape:** If the force causes deformation of the object, its shape changes. For instance, pressing on a spring or squeezing a rubber ball. This also changes its internal energy.
+
+5. **Temperature:** Friction, a type of force, often leads to heat generation. This heat results from the kinetic energy of atoms and molecules increasing due to their interaction, which is essentially a change in the internal energy of the object. 
+
+6. **Rotation:** A force can also cause an object to start spinning, increasing its rotational kinetic energy, or change its angular velocity and thus angular momentum.
+
+Always remember, these changes are governed by fundamental principles like the Law of Conservation of Energy and Newton's Laws of Motion.","The candidate correctly identifies motion and shape as changeable properties but omits size, which is part of the reference answer, making the response incomplete despite additional correct details.","The candidate correctly identifies that force can change motion and shape, and adds further valid effects (energy, temperature, rotation) without contradicting the reference answer."
+llama-3.3-70b-instruct,qe8ed081523d6,1,PS2-5,conceptual,wrong -> right,0,1,0.5,1.0,What will happen to an electron travelling through a magnetic field?,The electron will begin to experience a force in the direction of the cross product between the electron's velocity and the magnetic field.,"When an electron travels through a magnetic field, it experiences a force perpendicular to both its direction of motion and the magnetic field. This force, known as the Lorentz force, causes the electron to change its direction and follow a curved path. The direction of the force can be determined by the right-hand rule, where if you point your thumb in the direction of the electron's velocity and your fingers in the direction of the magnetic field, your palm will face the direction of the force.
+
+The magnitude of the force is given by F = qvB, where F is the force, q is the charge of the electron (1.6 x 10^-19 C), v is the velocity of the electron (in m/s), and B is the strength of the magnetic field (in T). The resulting motion of the electron is a circular path with a radius given by r = mv / (qB), where m is the mass of the electron (9.1 x 10^-31 kg).","The candidate correctly notes the force is perpendicular to velocity and B and causes circular motion, but incorrectly applies the right-hand rule to determine the force direction for an electron, which is opposite due to its negative charge.","The candidate correctly states that the electron experiences a force perpendicular to its velocity and the magnetic field, and describes the direction using the right-hand rule, matching the reference answer."
+nemotron-3-nano-30b-a3b,q0fd8ae9abfe9,1,PS2-4,applied,wrong -> right,0,1,0.5,1.0,What is Earth's acceleration towards a human who has a mass of 62 kg? Assume the mass of the Earth is approximately 5.97e24 kg and the distance from Earth's center to its surface is 6.371e3 m.,"Newton's second law tells us that all actions have an equal and opposite reaction which means the force on the Earth from the human is the same as the force on the human from the earth. Using F = ma for both, we can set the two equal to one another yielding ma = MA, where m is the mass of the human, a is the acceleration of the human towards the Earth, M is the mass of the Earth, and A is the acceleration of the Earth towards the human. a is equal to 9.81 m/s^2 which is known or can be solved with Newton's Law of Gravitation. The two masses are known. Plugging in all of our values gives us an acceleration of A = 1.019x10-22","The mutual gravitational acceleration of the Earth toward the human is  
+
+\[
+a_{\text{Earth}} = \frac{G\,M_{\text{human}}}{r^{2}}
+\]
+
+\[
+\begin{aligned}
+G &= 6.67430\times10^{-11}\ \text{N·m}^2\!/\!\text{kg}^2,\\
+M_{\text{human}} &= 62\ \text{kg},\\
+r &= 6.371\times10^{3}\ \text{m}.
+\end{aligned}
+\]
+
+\[
+r^{2} = (6.371\times10^{3}\,\text{m})^{2}
+        = 4.0587\times10^{7}\ \text{m}^2.
+\]
+
+\[
+a_{\text{Earth}} = 
+\frac{6.67430\times10^{-11}\times 62}{4.0587\times10^{7}}
+\approx 1.0\times10^{-16}\ \text{m/s}^2.
+\]","Candidate correctly applied Newton's third law and the formula a = G*m_human/r^2, but used the radius value given in the problem (6.371e3 m) instead of the correct Earth radius, yielding an acceleration six orders of magnitude too large; the physics reasoning is sound, so partial credit.","The candidate correctly applied Newton's law to find Earth's acceleration toward the human, yielding ~1×10⁻¹⁶ m/s², which matches the proper calculation."

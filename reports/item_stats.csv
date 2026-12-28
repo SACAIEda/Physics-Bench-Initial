@@ -1,0 +1,55 @@
+question_id,standard,ngss_standard,qtype,n_models,fraction_correct,discrimination,trivial,hard,question
+qce9f2da116f3,PS2-2,,applied,7,0.0,0.0,0,1,"Two balls with the same mass, A and B, move toward each other along a straight line. Ball A moves to the right at 8 m/s, and Ball B moves to the left at 20 m/s. The balls undergo a perfectly elastic head-on collision. After the collision, Ball B moves to the right at 10 m/s. Determine the speed and direction of Ball A after the collision."
+q95dc3c1075b1,PS2-5,,applied,7,0.0,0.0,0,1,"You want to know what the magnetic field is on the inside of a wire. If you have a wire with a radius of 0.1 m and a uniform current of 3 A, what is the magnetic field at 0.05m in the wire?"
+q7c3f77c9fc44,PS2-5,,applied,7,0.2857,0.4518,0,0,"You have a 0.3 m circle of 10 wires that are tightly bound together connected in parallel to a voltmeter. Inside of the circle is a bar magnet that we will assume creates a uniform magnetic field within the circle of 0.01 T. The angle between the bar magnet and the normal of the circle is 0 degrees. If the bar magent suddenly flips 180 degrees over the course of 10 ms, what will the voltmeter read?"
+q38d09cf58555,PS2-4,,applied,7,0.4286,0.4949,0,0,What is the acceleration of an electron that is 1 mm away from another electron?
+qa02961180e18,PS2-4,,conceptual,7,0.5714,0.4949,0,0,"Is Coulomb's constant always constant? If not, give an example of when it could change."
+qbc4f538011c7,PS2-4,,applied,7,0.5714,0.4949,0,0,Two electrons are 1 picometer away from one another. How many orders of magnitude less is the effect of the force from gravity compared to electrostatic force?
+q1f87201a9475,PS2-3,,conceptual,7,0.7143,0.4518,0,0,"When dropped from the same height, a ball that rebounds more receives a smaller impulse. is this true or false?"
+q0fd8ae9abfe9,PS2-4,,applied,7,0.7143,0.4518,0,0,What is Earth's acceleration towards a human who has a mass of 62 kg? Assume the mass of the Earth is approximately 5.97e24 kg and the distance from Earth's center to its surface is 6.371e3 m.
+q19866db0b279,PS2-5,,applied,7,0.7143,0.4518,0,0,A long straight wire is carrying 0.5 A of current. What is the magnitude of its magnetic field 1 meter away?
+qb794b349f0fe,PS2-1,,vocab,7,0.8571,0.3499,0,0,"Which statement about acceleration is correct?
+1. acceleration is the changing speed of an object
+2. acceleration is the force acting on an object divided by the distance in one second
+3. acceleration is the distance an object travels in one second
+4. acceleration is the force acting on an object when it is near to the Earth"
+q1d0d3cd681e5,PS2-2,,vocab,7,0.8571,0.3499,0,0,What is the principle of conservation of momentum?
+qa85398d6a7b7,PS2-2,,applied,7,0.8571,0.3499,0,0,"Two railway trucks of masses m and 3m are moving toward each other in opposite directions with speeds 2v and v, respectively. The trucks collide and stick together. What is the speed of the combined trucks after the collision?"
+qefa16ea8164c,PS2-2,,applied,7,0.8571,0.3499,0,0,"A molecule of mass m moves horizontally with a velocity u toward a vertical wall. After colliding with the wall, the molecule rebounds in the opposite direction with the same speed. What is the change in momentum of the molecule?"
+q24b2f85709a7,PS2-3,,applied,7,0.8571,0.3499,0,0,"A meteor with a mass of 500,000 kg is moving towards Earth at a speed of 3,000 m/s. Earth has developed rockets meant to collide with the meteor and slow it down. If the rockets have a mass of 100kg each and move at a speed of 40,000 m/s, how many rockets will Earth need to send to make the meteor stop moving? Assume this is an elastic collision where all bodies stop moving post collision."
+q33b70dc73fb5,PS2-3,,applied,7,0.8571,0.3499,0,0,"On a pool table, a 170g cue ball is hit and moving at 6 m/s. It collides with the 170g 8 ball. After the collision, the cue ball rolls backward towards the player at 0.6 m/s. How fast is the 8 ball moving?"
+q98aad46f10fc,PS2-3,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",vocab,7,0.8571,0.3499,0,0,How are impulse and momentum related?
+qbdc0a6b20f2d,PS2-3,,vocab,7,0.8571,0.3499,0,0,What is the difference between elastic and inelastic collisions?
+q25d2122d6a01,PS2-5,,conceptual,7,0.8571,0.3499,0,0,How can you increase the amount of voltage received by a closed loop of wire in a magnetic field?
+q332ce2bc6a17,PS2-5,,conceptual,7,0.8571,0.3499,0,0,"If there are two wires a little bit apart from one another, and you flip a switch that sends current through the wires in the same direction, what will happen?"
+q6214938b875c,PS2-5,,applied,7,0.8571,0.3499,0,0,"4 wires are bundled together. 3 of the wires have a positive current of 4 A each, while the last wire has a current of -2A. What is the enclosed current if you wanted to find a magnetic field that surrounded all 4 wires?"
+q4562d8c3e360,PS2-1,,applied,7,1.0,0.0,1,0,A car of mass 500 kg has a horizontal force driving force of 3000 N acting on it. It has a forward horizontal acceleration of 3 m/s2. What is the resistive force acting horizontally?
+q7e1ec5cb710d,PS2-1,,conceptual,7,1.0,0.0,1,0,"An object has a velocity v, acceleration a, and is acted on by a force F. Which quantities must be in the same direction?"
+q852430a35d12,PS2-1,"Analyze data to support the claim that Newton’s second law of motion describes the mathematical relationship among the net force on a macroscopic object, its mass, and its acceleration.",vocab,7,1.0,0.0,1,0,What formula can be used to calculate the acceleration of free fall of an object?
+q90e2ad278bed,PS2-1,,conceptual,7,1.0,0.0,1,0,Two forces of 200 N and 100 N act on an object to the right. The frictional force acting on the object is 50 N to the left. What is the resultant force acting on the object?
+qabc34019c04f,PS2-1,,applied,7,1.0,0.0,1,0,An object of mass 5 kg has a weight of 30 N on planet P. What is the gravitational field strength of Planet P?
+qbe9a8c286e8d,PS2-1,,vocab,7,1.0,0.0,1,0,What properties of an object can be changed when a force acts on it?
+qe36937b1a637,PS2-1,,conceptual,7,1.0,0.0,1,0,How is the relationship between mass and acceleration in a constant force?
+qee4cf76f9db5,PS2-1,,applied,7,1.0,0.0,1,0,An athlete accelerates a 6 kg metal ball in a straight line. The ball moves from rest to a speed of 10 m/s in a distance of 15 m. What is the average resultant force on the metal ball?
+qf77ac103453f,PS2-1,,applied,7,1.0,0.0,1,0,A block of mass 8 kg is pulled across a rough surface by a 64 N force. Force X also acts on the block but in opposite direction. The acceleration of the block is 4 m/s2. What is the magnitude of X?
+q0680c734ca1f,PS2-2,,applied,7,1.0,0.0,1,0,"A truck with a mass of 25,000 kg is acted on by a constant resultant force. The truct accelerates from 8 m/s to 28 m/s in 250 s. Calculate the change in momentum of the truck!"
+q444a3f332a30,PS2-2,,conceptual,7,1.0,0.0,1,0,A car starts from rest and gains momentum as it moves. What does the slope of a momentum-time graph represent?
+q749651fe7c8f,PS2-2,Use mathematical representations to support the claim that the total momentum of a system of objects is conserved when there is no net force on the system.,vocab,7,1.0,0.0,1,0,What is momentum?
+q8882d1851efd,PS2-2,,conceptual,7,1.0,0.0,1,0,"According to Newton's Second Law, how is the resultant force on an object related to its momentum?"
+qc8ca58da66b7,PS2-2,,vocab,7,1.0,0.0,1,0,What is the unit of momentum?
+qfe57c6989cd7,PS2-2,,conceptual,7,1.0,0.0,1,0,"In an inelastic collision where no external forces act on the system, is momentum conserved? is kinetic energy conserved?"
+qaf18f05d0206,PS2-3,,vocab,7,1.0,0.0,1,0,What is the formula of impulse?
+qb2895bbbb4c9,PS2-3,,applied,7,1.0,0.0,1,0,"An object with a mass of 3m and a velocity of 5 m/s collides with an object of mass m and a velocity of -1 m/s. If this is a perfectly inelastic collision, what is the velocity of the resulting object(s)?"
+qb9f884d39535,PS2-3,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",applied,7,1.0,0.0,1,0,"A 62kg human is in a car crash. They were not wearing a seatbelt and was driving at 40km/hr until 10 ms later they were completely still. If the driver was wearing their seatbelt, and they took 100ms to come to a complete stop, what is the difference in force the driver experiences between the two scenarios?"
+qdfe2162403d4,PS2-3,,conceptual,7,1.0,0.0,1,0,Why are padded dashboards safer than non-padded dashboards during a car collision?
+qfa97cfbc6890,PS2-3,,conceptual,7,1.0,0.0,1,0,How can a smaller force produce the same change in momentum as a larger force?
+q01719092a9af,PS2-4,,applied,7,1.0,0.0,1,0,Show how Newton's Law of Gravitation on Earth simplifies to F = mg where g is approximately 9.81 m/s^2. Assume the mass of the Earth is approximately 5.97e24 kg and the distance from Earth's center to its surface is 6.371e3 m.
+q80a388cb9c4d,PS2-4,,vocab,7,1.0,0.0,1,0,What does it mean when an object has neutral charge?
+q9c659c4dedea,PS2-4,,conceptual,7,1.0,0.0,1,0,How would you describe the net charge of an object that is gaining electrons?
+qb1d094e1041f,PS2-4,,vocab,7,1.0,0.0,1,0,What does electrostatic mean?
+qb25734bf35b8,PS2-4,Use mathematical representations of Newton’s Law of Gravitation and Coulomb’s Law to describe and predict the gravitational and electrostatic forces between objects.,vocab,7,1.0,0.0,1,0,What is the standard unit of mass?
+qf213d0f93b70,PS2-4,,conceptual,7,1.0,0.0,1,0,"In a conductive sphere, why does all of the charge rest on the surface?"
+q10efdf91aabf,PS2-5,,vocab,7,1.0,0.0,1,0,What does drift velocity refer to?
+q3d7dba3b2cd4,PS2-5,Plan and conduct an investigation to provide evidence that an electric current can produce a magnetic field and that a changing magnetic field can produce an electric current.,vocab,7,1.0,0.0,1,0,What does ferromagnetic mean?
+q4d419c5acbf7,PS2-5,,vocab,7,1.0,0.0,1,0,What does magnetic flux mean?
+qe8ed081523d6,PS2-5,,conceptual,7,1.0,0.0,1,0,What will happen to an electron travelling through a magnetic field?

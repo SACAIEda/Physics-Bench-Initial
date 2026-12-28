@@ -1,0 +1,8 @@
+model,n_compared,n_agree,agreement_rate,n_flips,n_wrong_to_right,n_right_to_wrong,net_change,mcnemar_p,significant_at_05
+gemma-4-31b-it,50,47,0.94,3,2,1,1,1.0,no
+llama-3.3-70b-instruct,50,48,0.96,2,1,1,0,1.0,no
+granite-3.3-8b-instruct,50,48,0.96,2,2,0,2,0.5,no
+nemotron-3-nano-30b-a3b,50,48,0.96,2,1,1,0,1.0,no
+gemma-3-27b-it,50,49,0.98,1,0,1,-1,1.0,no
+gpt-oss-20b,50,49,0.98,1,0,1,-1,1.0,no
+gpt-oss-120b,50,50,1.0,0,0,0,0,1.0,no

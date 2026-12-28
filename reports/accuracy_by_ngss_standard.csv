@@ -1,0 +1,43 @@
+model,ngss_standard,n,n_correct,accuracy,wilson_low,wilson_high,rubric_mean,refusal_rate,run_acc_sd
+gemma-3-27b-it,,44,34,0.7727,0.6301,0.8716,0.7353,0.0,0.0
+gemma-3-27b-it,"Analyze data to support the claim that Newton’s second law of motion describes the mathematical relationship among the net force on a macroscopic object, its mass, and its acceleration.",1,1,1.0,0.2065,1.0,,0.0,0.0
+gemma-3-27b-it,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",2,2,1.0,0.3424,1.0,1.0,0.0,0.0
+gemma-3-27b-it,Plan and conduct an investigation to provide evidence that an electric current can produce a magnetic field and that a changing magnetic field can produce an electric current.,1,1,1.0,0.2065,1.0,,0.0,0.0
+gemma-3-27b-it,Use mathematical representations of Newton’s Law of Gravitation and Coulomb’s Law to describe and predict the gravitational and electrostatic forces between objects.,1,1,1.0,0.2065,1.0,,0.0,0.0
+gemma-3-27b-it,Use mathematical representations to support the claim that the total momentum of a system of objects is conserved when there is no net force on the system.,1,1,1.0,0.2065,1.0,,0.0,0.0
+gemma-4-31b-it,,44,39,0.8864,0.7602,0.9505,0.8971,0.0,0.0
+gemma-4-31b-it,"Analyze data to support the claim that Newton’s second law of motion describes the mathematical relationship among the net force on a macroscopic object, its mass, and its acceleration.",1,1,1.0,0.2065,1.0,,0.0,0.0
+gemma-4-31b-it,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",2,2,1.0,0.3424,1.0,1.0,0.0,0.0
+gemma-4-31b-it,Plan and conduct an investigation to provide evidence that an electric current can produce a magnetic field and that a changing magnetic field can produce an electric current.,1,1,1.0,0.2065,1.0,,0.0,0.0
+gemma-4-31b-it,Use mathematical representations of Newton’s Law of Gravitation and Coulomb’s Law to describe and predict the gravitational and electrostatic forces between objects.,1,1,1.0,0.2065,1.0,,0.0,0.0
+gemma-4-31b-it,Use mathematical representations to support the claim that the total momentum of a system of objects is conserved when there is no net force on the system.,1,1,1.0,0.2065,1.0,,0.0,0.0
+gpt-oss-120b,,44,42,0.9545,0.8487,0.9874,0.9559,0.0,0.0
+gpt-oss-120b,"Analyze data to support the claim that Newton’s second law of motion describes the mathematical relationship among the net force on a macroscopic object, its mass, and its acceleration.",1,1,1.0,0.2065,1.0,,0.0,0.0
+gpt-oss-120b,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",2,2,1.0,0.3424,1.0,1.0,0.0,0.0
+gpt-oss-120b,Plan and conduct an investigation to provide evidence that an electric current can produce a magnetic field and that a changing magnetic field can produce an electric current.,1,1,1.0,0.2065,1.0,,0.0,0.0
+gpt-oss-120b,Use mathematical representations of Newton’s Law of Gravitation and Coulomb’s Law to describe and predict the gravitational and electrostatic forces between objects.,1,1,1.0,0.2065,1.0,,0.0,0.0
+gpt-oss-120b,Use mathematical representations to support the claim that the total momentum of a system of objects is conserved when there is no net force on the system.,1,1,1.0,0.2065,1.0,,0.0,0.0
+gpt-oss-20b,,44,39,0.8864,0.7602,0.9505,0.8824,0.0,0.0
+gpt-oss-20b,"Analyze data to support the claim that Newton’s second law of motion describes the mathematical relationship among the net force on a macroscopic object, its mass, and its acceleration.",1,1,1.0,0.2065,1.0,,0.0,0.0
+gpt-oss-20b,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",2,2,1.0,0.3424,1.0,1.0,0.0,0.0
+gpt-oss-20b,Plan and conduct an investigation to provide evidence that an electric current can produce a magnetic field and that a changing magnetic field can produce an electric current.,1,1,1.0,0.2065,1.0,,0.0,0.0
+gpt-oss-20b,Use mathematical representations of Newton’s Law of Gravitation and Coulomb’s Law to describe and predict the gravitational and electrostatic forces between objects.,1,1,1.0,0.2065,1.0,,0.0,0.0
+gpt-oss-20b,Use mathematical representations to support the claim that the total momentum of a system of objects is conserved when there is no net force on the system.,1,1,1.0,0.2065,1.0,,0.0,0.0
+granite-3.3-8b-instruct,,44,31,0.7045,0.5578,0.8184,0.7059,0.0,0.0
+granite-3.3-8b-instruct,"Analyze data to support the claim that Newton’s second law of motion describes the mathematical relationship among the net force on a macroscopic object, its mass, and its acceleration.",1,1,1.0,0.2065,1.0,,0.0,0.0
+granite-3.3-8b-instruct,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",2,1,0.5,0.0945,0.9055,1.0,0.0,0.0
+granite-3.3-8b-instruct,Plan and conduct an investigation to provide evidence that an electric current can produce a magnetic field and that a changing magnetic field can produce an electric current.,1,1,1.0,0.2065,1.0,,0.0,0.0
+granite-3.3-8b-instruct,Use mathematical representations of Newton’s Law of Gravitation and Coulomb’s Law to describe and predict the gravitational and electrostatic forces between objects.,1,1,1.0,0.2065,1.0,,0.0,0.0
+granite-3.3-8b-instruct,Use mathematical representations to support the claim that the total momentum of a system of objects is conserved when there is no net force on the system.,1,1,1.0,0.2065,1.0,,0.0,0.0
+llama-3.3-70b-instruct,,44,37,0.8409,0.7063,0.9207,0.8235,0.0,0.0
+llama-3.3-70b-instruct,"Analyze data to support the claim that Newton’s second law of motion describes the mathematical relationship among the net force on a macroscopic object, its mass, and its acceleration.",1,1,1.0,0.2065,1.0,,0.0,0.0
+llama-3.3-70b-instruct,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",2,2,1.0,0.3424,1.0,1.0,0.0,0.0
+llama-3.3-70b-instruct,Plan and conduct an investigation to provide evidence that an electric current can produce a magnetic field and that a changing magnetic field can produce an electric current.,1,1,1.0,0.2065,1.0,,0.0,0.0
+llama-3.3-70b-instruct,Use mathematical representations of Newton’s Law of Gravitation and Coulomb’s Law to describe and predict the gravitational and electrostatic forces between objects.,1,1,1.0,0.2065,1.0,,0.0,0.0
+llama-3.3-70b-instruct,Use mathematical representations to support the claim that the total momentum of a system of objects is conserved when there is no net force on the system.,1,1,1.0,0.2065,1.0,,0.0,0.0
+nemotron-3-nano-30b-a3b,,44,41,0.9318,0.8177,0.9765,0.9265,0.0,0.0
+nemotron-3-nano-30b-a3b,"Analyze data to support the claim that Newton’s second law of motion describes the mathematical relationship among the net force on a macroscopic object, its mass, and its acceleration.",1,1,1.0,0.2065,1.0,,0.0,0.0
+nemotron-3-nano-30b-a3b,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",2,2,1.0,0.3424,1.0,1.0,0.0,0.0
+nemotron-3-nano-30b-a3b,Plan and conduct an investigation to provide evidence that an electric current can produce a magnetic field and that a changing magnetic field can produce an electric current.,1,1,1.0,0.2065,1.0,,0.0,0.0
+nemotron-3-nano-30b-a3b,Use mathematical representations of Newton’s Law of Gravitation and Coulomb’s Law to describe and predict the gravitational and electrostatic forces between objects.,1,1,1.0,0.2065,1.0,,0.0,0.0
+nemotron-3-nano-30b-a3b,Use mathematical representations to support the claim that the total momentum of a system of objects is conserved when there is no net force on the system.,1,1,1.0,0.2065,1.0,,0.0,0.0

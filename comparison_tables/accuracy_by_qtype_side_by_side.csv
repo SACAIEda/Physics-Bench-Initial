@@ -1,0 +1,22 @@
+model,qtype,n,schema,accuracy_old,accuracy_new,delta,n_flips
+gemma-3-27b-it,applied,20,binary+rubric,0.6,0.55,-0.05,1
+gemma-4-31b-it,applied,20,binary+rubric,0.85,0.8,-0.05,1
+gpt-oss-120b,applied,20,binary+rubric,0.9,0.9,0.0,0
+gpt-oss-20b,applied,20,binary+rubric,0.8,0.8,0.0,0
+granite-3.3-8b-instruct,applied,20,binary+rubric,0.6,0.6,0.0,0
+llama-3.3-70b-instruct,applied,20,binary+rubric,0.75,0.75,0.0,0
+nemotron-3-nano-30b-a3b,applied,20,binary+rubric,0.85,0.85,0.0,2
+gemma-3-27b-it,conceptual,15,binary+rubric,0.9333,0.9333,0.0,0
+gemma-4-31b-it,conceptual,15,binary+rubric,0.8667,0.9333,0.0667,1
+gpt-oss-120b,conceptual,15,binary+rubric,1.0,1.0,0.0,0
+gpt-oss-20b,conceptual,15,binary+rubric,1.0,1.0,0.0,0
+granite-3.3-8b-instruct,conceptual,15,binary+rubric,0.7333,0.8,0.0667,1
+llama-3.3-70b-instruct,conceptual,15,binary+rubric,0.8667,0.8667,0.0,2
+nemotron-3-nano-30b-a3b,conceptual,15,binary+rubric,1.0,1.0,0.0,0
+gemma-3-27b-it,vocab,15,binary only,1.0,1.0,0.0,0
+gemma-4-31b-it,vocab,15,binary only,0.9333,1.0,0.0667,1
+gpt-oss-120b,vocab,15,binary only,1.0,1.0,0.0,0
+gpt-oss-20b,vocab,15,binary only,1.0,0.9333,-0.0667,1
+granite-3.3-8b-instruct,vocab,15,binary only,0.7333,0.8,0.0667,1
+llama-3.3-70b-instruct,vocab,15,binary only,1.0,1.0,0.0,0
+nemotron-3-nano-30b-a3b,vocab,15,binary only,1.0,1.0,0.0,0

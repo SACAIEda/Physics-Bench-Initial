@@ -1,0 +1,16 @@
+# Core
+openai>=1.40.0          # used as the generic OpenAI-compatible client (base_url + key)
+python-dotenv>=1.0.0    # all model config is read from .env
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Reliability / UX
+tenacity>=8.2.0         # automatic retry with exponential backoff
+tqdm>=4.66.0            # progress bars for the concurrent stages
+
+# Statistics for the report tables
+scipy>=1.11.0           # underlying stats
+statsmodels>=0.14.0     # Wilson CIs, McNemar, Holm-Bonferroni correction
+
+# Dev / testing
+pytest>=7.4.0

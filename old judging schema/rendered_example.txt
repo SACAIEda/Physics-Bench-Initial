@@ -1,0 +1,100 @@
+Both judge prompts rendered on ONE REAL graded item from the archived run, so the
+wording difference can be read directly rather than inferred from a diff.
+
+model        : granite-3.3-8b-instruct
+question_id  : qbe9a8c286e8d   run: 1
+archived score: binary=0  rubric=0.5
+archived rationale: The candidate correctly identifies motion and shape as changeable properties but omits size, which is part of the reference answer, making the response incomplete despite additional correct details.
+
+##############################################################################
+# PREVIOUS SCHEMA - the text that actually produced judged/*.csv in this folder
+##############################################################################
+
+--- system ---
+You are a meticulous physics grader. You compare a student's answer against a known-correct reference answer and decide whether the physics is right. You always reply with a single JSON object and nothing else.
+
+--- user ---
+Grade the candidate answer to a physics question against the reference (correct) answer.
+
+Standard: PS2-1
+NGSS standard: (not specified)
+Question type: vocab
+
+QUESTION:
+What properties of an object can be changed when a force acts on it?
+
+REFERENCE (CORRECT) ANSWER:
+Motion (speed and direction), shape, and size
+
+CANDIDATE ANSWER:
+When a force acts on an object, several properties can change, depending on the circumstances. The main properties that are affected are:
+
+1. **Motion:** According to Newton's first law (law of inertia), an object at rest tends to stay at rest, and an object in motion stays in motion with a constant velocity, unless acted upon by a force. Thus, force can start an object moving (changing its velocity) or stop it (bringing it to rest).
+
+2. **Kinetic Energy:** If the force causes a change in the velocity of the object, its kinetic energy can change. The kinetic energy (KE) is given by the formula KE = 1/2 * m * v^2, where 'm' is the mass of the object and 'v' is its velocity. 
+
+3. **Potential Energy:** If the force acts to change the object's position within a field (like gravitational, electric, or elastic fields), the object's potential energy can change. For example, lifting an object against gravity increases its gravitational potential energy.
+
+4. **Shape:** If the force causes deformation of the object, its shape changes. For instance, pressing on a spring or squeezing a rubber ball. This also changes its internal energy.
+
+5. **Temperature:** Friction, a type of force, often leads to heat generation. This heat results from the kinetic energy of atoms and molecules increasing due to their interaction, which is essentially a change in the internal energy of the object. 
+
+6. **Rotation:** A force can also cause an object to start spinning, increasing its rotational kinetic energy, or change its angular velocity and thus angular momentum.
+
+Always remember, these changes are governed by fundamental principles like the Law of Conservation of Energy and Newton's Laws of Motion.
+
+HOW TO GRADE
+Judge the physics content ONLY. The candidate does NOT need to match the reference wording — it will almost never match word for word, and that is fine. Ignore style, length, formatting, notation choices, and ordering.
+Count the candidate as CORRECT when:
+- it states the same physics as the reference, in any words;
+- its numbers agree with the reference allowing for unit conversion, rounding, or significant-figure differences (a value in km/h matching one in m/s is correct);
+- it uses an algebraically equivalent expression, or reaches the same result by a different but valid method;
+- it uses different but accepted terminology for the same concept;
+- it adds extra correct detail beyond the reference. Never penalize additional correct information.
+Count the candidate as INCORRECT when it contradicts the reference on the physics, states a wrong value or wrong relationship, answers a different question, or gives no real answer.
+If the reference answer itself appears to be wrong, still grade the candidate against the reference, and say so in your rationale.
+
+GIVE TWO SCORES
+1. "binary": 1 if you would mark this answer right, 0 if you would mark it wrong.
+2. "rubric": partial credit.
+   1   = fully correct and complete for what the question asked;
+   0.5 = partially correct — the core idea is right but part of a multi-part question is missing, or the final claim is correct but reached through faulty physics reasoning, or there is a minor error alongside otherwise correct content;
+   0   = incorrect.
+A binary score of 0 with a rubric of 0.5 is expected and valid: the answer was not good enough to mark right, but it was not worthless either.
+
+Reply with ONLY this JSON object:
+{"binary": 0 or 1, "rubric": 0, 0.5, or 1, "rationale": "<one sentence explaining the score>"}
+
+
+##############################################################################
+# CURRENT SCHEMA (master project's eval_judge_*) - what src/prompts.py sends now
+##############################################################################
+
+--- system ---
+You are a meticulous physics grader. You compare a student's answer against a known-correct reference answer and decide whether the physics is right. You always reply with a single JSON object and nothing else.
+
+--- user ---
+You are grading a candidate answer to a high-school science question against a known-correct reference answer. Judge only correctness of the science content; ignore style, length, and the fact that wording differs from the reference.
+
+Question (vocab): What properties of an object can be changed when a force acts on it?
+Reference (correct) answer: Motion (speed and direction), shape, and size
+Candidate answer: When a force acts on an object, several properties can change, depending on the circumstances. The main properties that are affected are:
+
+1. **Motion:** According to Newton's first law (law of inertia), an object at rest tends to stay at rest, and an object in motion stays in motion with a constant velocity, unless acted upon by a force. Thus, force can start an object moving (changing its velocity) or stop it (bringing it to rest).
+
+2. **Kinetic Energy:** If the force causes a change in the velocity of the object, its kinetic energy can change. The kinetic energy (KE) is given by the formula KE = 1/2 * m * v^2, where 'm' is the mass of the object and 'v' is its velocity. 
+
+3. **Potential Energy:** If the force acts to change the object's position within a field (like gravitational, electric, or elastic fields), the object's potential energy can change. For example, lifting an object against gravity increases its gravitational potential energy.
+
+4. **Shape:** If the force causes deformation of the object, its shape changes. For instance, pressing on a spring or squeezing a rubber ball. This also changes its internal energy.
+
+5. **Temperature:** Friction, a type of force, often leads to heat generation. This heat results from the kinetic energy of atoms and molecules increasing due to their interaction, which is essentially a change in the internal energy of the object. 
+
+6. **Rotation:** A force can also cause an object to start spinning, increasing its rotational kinetic energy, or change its angular velocity and thus angular momentum.
+
+Always remember, these changes are governed by fundamental principles like the Law of Conservation of Energy and Newton's Laws of Motion.
+
+Give a BINARY score: 1 if the candidate answer is correct (agrees with the reference and would be marked right), 0 if it is incorrect, off-topic, refuses, or is empty.
+Also give a 3-level rubric score: 1 = fully correct, 0.5 = partially correct (some correct content but incomplete or with a minor error), 0 = incorrect.
+
+Return ONLY valid JSON: {"binary": 0 or 1, "rubric": 0, 0.5, or 1, "rationale": "<one sentence>"}

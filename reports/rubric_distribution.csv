@@ -1,0 +1,8 @@
+model,n_graded,n_incorrect,n_partial,n_correct,pct_incorrect,pct_partial,pct_correct,rubric_mean,n_refusals
+gpt-oss-120b,35,1,1,33,0.0286,0.0286,0.9429,0.9571,0
+nemotron-3-nano-30b-a3b,35,2,1,32,0.0571,0.0286,0.9143,0.9286,0
+gemma-4-31b-it,35,2,3,30,0.0571,0.0857,0.8571,0.9,0
+gpt-oss-20b,35,4,0,31,0.1143,0.0,0.8857,0.8857,0
+llama-3.3-70b-instruct,35,5,2,28,0.1429,0.0571,0.8,0.8286,0
+gemma-3-27b-it,35,7,4,24,0.2,0.1143,0.6857,0.7429,0
+granite-3.3-8b-instruct,35,8,4,23,0.2286,0.1143,0.6571,0.7143,0

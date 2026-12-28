@@ -1,0 +1,23 @@
+standard,ngss_standard,qtype,n_questions
+PS2-1,,applied,4
+PS2-1,,conceptual,3
+PS2-1,,vocab,2
+PS2-1,"Analyze data to support the claim that Newton’s second law of motion describes the mathematical relationship among the net force on a macroscopic object, its mass, and its acceleration.",vocab,1
+PS2-2,,applied,4
+PS2-2,,conceptual,3
+PS2-2,,vocab,2
+PS2-2,Use mathematical representations to support the claim that the total momentum of a system of objects is conserved when there is no net force on the system.,vocab,1
+PS2-3,,applied,3
+PS2-3,,conceptual,3
+PS2-3,,vocab,2
+PS2-3,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",applied,1
+PS2-3,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",vocab,1
+PS2-4,,applied,4
+PS2-4,,conceptual,3
+PS2-4,,vocab,2
+PS2-4,Use mathematical representations of Newton’s Law of Gravitation and Coulomb’s Law to describe and predict the gravitational and electrostatic forces between objects.,vocab,1
+PS2-5,,applied,4
+PS2-5,,conceptual,3
+PS2-5,,vocab,2
+PS2-5,Plan and conduct an investigation to provide evidence that an electric current can produce a magnetic field and that a changing magnetic field can produce an electric current.,vocab,1
+TOTAL,,,50

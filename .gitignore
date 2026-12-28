@@ -1,0 +1,47 @@
+# Secrets: never commit. .env holds real API keys; .env.example is the committed template.
+.env
+.env.*
+!.env.example
+
+# Python, test and build caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+
+# `--fresh` and `--regrade-failed` move superseded result files here: recoverable copies,
+# not part of the record.
+_backups/
+
+# Editor / OS / office lock files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+.~lock.*#
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Local AI-assistant files (kept out of the public repo)
+CLAUDE.md
+.claude/
+
+# Deliberately NOT ignored: data/, results/ (including results/_runs/*.log and
+# results/_runs/env.redacted), reports/, old judging schema/ and comparison_tables/ are the
+# benchmark's record and are checked by SHA256SUMS. Do not add *.log or *.csv patterns here.

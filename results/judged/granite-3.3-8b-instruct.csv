@@ -1,0 +1,793 @@
+question_id,standard,ngss_standard,qtype,run,question,answer,response,binary_score,rubric_score,is_refusal,judge_ok,judge_rationale,judge_model,judge_error
+q7e1ec5cb710d,PS2-1,,conceptual,1,"An object has a velocity v, acceleration a, and is acted on by a force F. Which quantities must be in the same direction?","F and a must be in the same direction. According to Newton's second law, force is proportional to acceleration so they are always in the same direction.","The force F and acceleration a must be in the same direction. According to Newton's second law of motion, force causing acceleration on an object is directly proportional to the acceleration and the direction in which it acts. This can be expressed as F = ma, where m is the mass of the object. This equation implies that the direction of force and acceleration is the same. Velocity v, on the other hand, may or may not be in the same direction as force or acceleration, depending upon whether the object is speeding up, slowing down, or changing direction.",1,1.0,0,1,The candidate correctly states that force and acceleration must be in the same direction per Newton's second law and correctly notes that velocity need not share that direction.,nemotron-3-super-120b-a12b,
+q852430a35d12,PS2-1,"Analyze data to support the claim that Newton’s second law of motion describes the mathematical relationship among the net force on a macroscopic object, its mass, and its acceleration.",vocab,1,What formula can be used to calculate the acceleration of free fall of an object?,Weight/Gravitational force divided by mass,"The acceleration of free fall (g) can be calculated using the formula derived from the gravitational force equation by setting the mass of the object (m) to 1 (for simplicity), which results in:
+
+g = F/m = (G * M/r^2) / m
+
+Where:
+- G is the gravitational constant (approximately 6.674 × 10^-11 m^3 kg^-1 s^-2),
+- M is the mass of the planet (e.g., for Earth, 5.972 × 10^24 kg), 
+- r is the radius of the planet (for Earth at the surface, approximately 6.371 × 10^6 m), 
+- m is the mass of the object.
+
+When you simplify this by assuming m is 1 kg, you get:
+
+g ≈ G * M / r^2
+
+On the surface of the Earth, this approximation simplifies to approximately 9.8 m/s^2. This is the standard value for gravitational acceleration (g) used in most basic physics problems. 
+
+Remember, this explanation assumes standard gravity on Earth’s surface, and actual values may vary slightly based on elevation, latitude, and local geophysical conditions.",1,,0,1,"The candidate correctly derives g = F/m = GM/r^2, which matches the reference concept that acceleration of free fall equals gravitational force divided by mass.",nemotron-3-super-120b-a12b,
+qe36937b1a637,PS2-1,,conceptual,1,How is the relationship between mass and acceleration in a constant force?,"Mass is inversely proportional to the acceleration so when the object is two times heavier, the acceleration will decrease half in case the resultant force stays the same","In Newtonian physics, the relationship between mass and acceleration in a constant force is described by Newton's Second Law of Motion. This law states that force (F) equals mass (m) times acceleration (a). The formula is given by:
+
+\[ F = ma \]
+
+This means that the acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass. 
+
+In other words, if the applied force remains constant, the acceleration of the object will decrease as the mass of the object increases. Conversely, for a given mass, the acceleration will increase as the force increases.
+
+For example, if you apply a constant force to a small pebble and then to a large truck, the pebble will accelerate much faster (higher acceleration), because it has much less mass. 
+
+The unit of force is the Newton (N), mass is measured in kilograms (kg), and acceleration in meters per second squared (m/s²).",1,1.0,0,1,"The candidate correctly states Newton's second law, explains the inverse proportionality between mass and acceleration for constant force, and provides an appropriate example, matching the reference answer.",nemotron-3-super-120b-a12b,
+q90e2ad278bed,PS2-1,,conceptual,1,Two forces of 200 N and 100 N act on an object to the right. The frictional force acting on the object is 50 N to the left. What is the resultant force acting on the object?,"Force is a vector quantity so direction matters. Forces going to the same direction with the object can be valued as positive magnitude, and friction is one of resistive force so the magnitude will be negative. Therefore, the resultant force will be 200+100-50 =250 N.","The resultant force is the vector sum of all individual forces. In this case, there are three forces: two forces acting to the right and one force acting to the left due to friction. 
+
+The forces to the right are 200 N and 100 N. The force to the left due to friction is 50 N. 
+
+To find the resultant force, we can simply add the forces to the right and then subtract the force to the left (since friction opposes the motion):
+
+Net force to the right = 200 N + 100 N = 300 N
+Net force to the left = 50 N (friction)
+
+Resultant force = Net force to the right - Net force to the left = 300 N - 50 N = 250 N
+
+The resultant force acts to the right. The magnitude of this resultant force is 250 N. Since no up or down forces are mentioned, the resultant force is purely horizontal.",1,1.0,0,1,"The candidate correctly added the rightward forces (200 N + 100 N) and subtracted the leftward frictional force (50 N), obtaining a resultant force of 250 N to the right, matching the reference answer.",nemotron-3-super-120b-a12b,
+qf77ac103453f,PS2-1,,applied,1,A block of mass 8 kg is pulled across a rough surface by a 64 N force. Force X also acts on the block but in opposite direction. The acceleration of the block is 4 m/s2. What is the magnitude of X?,"Use 2nd Newton Law. Resultant Force equals to mass multiplied by acceleration. Let's find the resultant force first. Sigma F = m x a = 8 x 4 = 32 N. 
+Sigma F = F - X  so X = F - sigma F 
+X = 64 - 32 = 32 N, the magnitude of X is 32 N","To determine the magnitude of force X, we can use Newton's second law of motion, which states that the net force acting on an object is equal to the mass of the object multiplied by its acceleration.
+
+Net force = mass × acceleration
+
+Given:
+- Mass (m) = 8 kg
+- Acceleration (a) = 4 m/s²
+- Force applied (F_pull) = 64 N
+- Unknown: Force X
+
+Calculate the net force:
+Net force = m × a = 8 kg × 4 m/s² = 32 N
+
+This net force is also equal to theApplied Force minus the unknown force X (in opposite direction, so subtracted):
+Net force = F_pull - X
+
+Plug the calculated net force into the equation:
+32 N = 64 N - X
+
+Now solve for X:
+X = 64 N - 32 N
+X = 32 N
+
+So, the magnitude of force X is 32 N. The direction is opposite to the direction of the applied force, as stated.",1,1.0,0,1,"The candidate correctly applies Newton's second law, calculates the net force as 32 N, and solves for X = 32 N, matching the reference solution.",nemotron-3-super-120b-a12b,
+qb794b349f0fe,PS2-1,,vocab,1,"Which statement about acceleration is correct?
+1. acceleration is the changing speed of an object
+2. acceleration is the force acting on an object divided by the distance in one second
+3. acceleration is the distance an object travels in one second
+4. acceleration is the force acting on an object when it is near to the Earth","The correct statement is number 1, statement 2 is incorrect as Acceleration is related to force through Newton's Second Law (a=F/m), not force divided by distance. Statement 3 is incorrect as it describes speed, not acceleration. Statement 4 is incorrect as this confuses acceleration with gravity or gravitational force.","Acceleration is not the changing speed of an object, it's the rate at which the velocity (speed in a particular direction) of an object changes over time. This can be a change in speed, a change in direction, or both. The formula for acceleration (a) is force (F) divided by mass (m), not distance over time. The correct statement should be: 
+
+""Acceleration is the force acting on an object (F) divided by its mass (m), which gives a result in meters per second squared (m/s²)."" 
+
+So none of the provided options precisely capture this definition. However, if we must select one, option 1 is the closest common understanding, despite being technically imprecise. It's important to note that understanding acceleration involves grasping that it's about changes in velocity, not merely speed.",0,,0,1,"The candidate claims option 1 is incorrect, whereas the reference identifies option 1 as the correct statement about acceleration.",nemotron-3-super-120b-a12b,
+qabc34019c04f,PS2-1,,applied,1,An object of mass 5 kg has a weight of 30 N on planet P. What is the gravitational field strength of Planet P?,"Gravitational field strength = g which is the same as gravitational acceleration. 
+Use the formula Weight = mass x gravity
+so g = W/ m = 30 / 5 = 6 m/s2","The weight of an object is calculated as the product of its mass and the gravitational field strength (g) on that planet. The formula for weight (W) is:
+
+W = m * g
+
+where W is the weight, m is the mass, and g is the gravitational field strength.
+
+The problem provides:
+- Weight, W = 30 N
+- Mass, m = 5 kg
+
+We need to find the gravitational field strength, g. Rearranging the formula to solve for g, we get:
+
+g = W / m
+
+Plugging in the given values:
+
+g = 30 N / 5 kg = 6 m/s²
+
+Therefore, the gravitational field strength of Planet P is 6 meters per second squared (m/s²).",1,1.0,0,1,"The candidate correctly applied the weight formula and computed g = 6 m/s², matching the reference answer.",nemotron-3-super-120b-a12b,
+qc8ca58da66b7,PS2-2,,vocab,1,What is the unit of momentum?,Unit of momentum can be kgm/s or Ns,The unit of momentum in the International System of Units (SI) is kilogram-meter per second (kg·m/s).,1,,0,1,"The candidate correctly states that the SI unit of momentum is kilogram-meter per second (kg·m/s), which matches the reference answer.",nemotron-3-super-120b-a12b,
+q4562d8c3e360,PS2-1,,applied,1,A car of mass 500 kg has a horizontal force driving force of 3000 N acting on it. It has a forward horizontal acceleration of 3 m/s2. What is the resistive force acting horizontally?,"first find the resultant force (sigma F)
+sigma F = mass x acceleration = 500 x 3 = 1,500 N
+Find the resistive force
+Sigma F = Driving Force - Resistive Force
+Resistive Force = Driving Force - Sigma F = 3,000 - 1,500 = 1,500 N
+so the resistive force is 1,500 N","According to Newton's second law of motion, the net force (F_net) causing an acceleration (a) is the difference between the driving force (F_driving) and the resistive force (F_resistive):
+
+F_net = F_driving - F_resistive
+
+We are given the car's mass, driving force, and acceleration. We can first calculate the net force using the mass and acceleration:
+
+F_net = m * a 
+= 500 kg * 3 m/s^2 
+= 1500 N
+
+Now, we know from Newton's second law that:
+
+F_driving - F_resistive = F_net
+
+Rearranging this equation to solve for the resistive force, we have:
+
+F_resistive = F_driving - F_net
+
+Substitute in the given values:
+
+F_resistive = 3000 N - 1500 N
+F_resistive = 1500 N
+
+The resistive force acting horizontally on the car is 1500 N.",1,1.0,0,1,"The candidate correctly computes the net force and resistive force, matching the reference answer.",nemotron-3-super-120b-a12b,
+qee4cf76f9db5,PS2-1,,applied,1,An athlete accelerates a 6 kg metal ball in a straight line. The ball moves from rest to a speed of 10 m/s in a distance of 15 m. What is the average resultant force on the metal ball?,"The ball starts from rest and reaches a speed of 10 m/s over a distance of 15 m. First, we find its acceleration using the equation:
+
+v2=u2+2asv^2 = u^2 + 2asv2=u2+2as
+
+where:
+
+u=0u = 0u=0 m/s (initial speed),
+v=10v = 10v=10 m/s (final speed),
+s=15s = 15s=15 m (distance),
+aaa = acceleration.
+
+Substituting the values and a is 3.33 m/s2
+use Newton's Second Law
+F=ma 
+F=6×3.33 =19.98 = 20 N
+the average resultant force acting on the metal ball is 20 N.","To find the average resultant force on the metal ball, we can use Newton's second law, which states that force (F) equals mass (m) times acceleration (a): F = m * a.
+First, we need to find the acceleration (a) of the ball. We can do this using the kinematic equation that relates distance (d), initial velocity (u), final velocity (v), and acceleration (a):
+
+v² = u² + 2 * a * d
+
+Here, the ball starts from rest, so the initial velocity (u) is 0 m/s, the final velocity (v) is 10 m/s, and the distance (d) is 15 meters. Plugging these values into the equation gives:
+
+(10 m/s)² = (0 m/s)² + 2 * a * 15 m
+
+Solving for acceleration (a), we get:
+
+100 m²/s² = 30 a
+a = 100 m²/s² / 30
+a ≈ 3.33 m/s²
+
+Now we can calculate the force:
+
+F = m * a
+F = 6 kg * 3.33 m/s²
+F ≈ 20 N
+
+The average resultant force on the metal ball is approximately 20 Newtons.",1,1.0,0,1,"The candidate correctly applied the kinematic equation to find acceleration and then used Newton's second law to obtain the average resultant force of approximately 20 N, matching the reference solution.",nemotron-3-super-120b-a12b,
+q749651fe7c8f,PS2-2,Use mathematical representations to support the claim that the total momentum of a system of objects is conserved when there is no net force on the system.,vocab,1,What is momentum?,Momentum is a measure of how difficult it is to stop a moving object. It is the product of an object's mass and velocity.,"Momentum in physics is the product of an object's mass and its velocity. Mathematically, it is expressed as:
+
+p = m * v 
+
+where 'p' denotes momentum, 'm' denotes mass, and 'v' denotes velocity (speed with a direction). The SI unit of momentum is kilogram meter per second (kg.m/s). 
+
+Momentum is a vector quantity, meaning it has both magnitude and direction. The momentum of an object can tell us not only how difficult the object is to stop (its mass), but also in which direction it will move (its velocity).",1,,0,1,"The candidate answer correctly defines momentum as the product of mass and velocity and accurately adds that it is a vector with SI units kg·m/s, agreeing with the reference.",nemotron-3-super-120b-a12b,
+qfe57c6989cd7,PS2-2,,conceptual,1,"In an inelastic collision where no external forces act on the system, is momentum conserved? is kinetic energy conserved?","In an inelastic collision with no external forces, momentum is conserved, but kinetic energy is not conserved. Momentum remains constant because there is no external force acting on the system.","In an inelastic collision with no external forces, momentum is always conserved. This is a fundamental principle in physics stating that the total momentum of a closed system remains constant if no external forces are acting upon it (as per Newton's First Law, often referred to as the law of conservation of momentum). 
+
+However, kinetic energy is not conserved in an inelastic collision. In an inelastic collision, some kinetic energy is transformed into other forms of energy, such as sound and heat. The maximum case of inelastic collision is when the objects stick together after impact, transforming all their kinetic energy into heat and sound. Therefore, while the total energy is conserved (according to the law of conservation of energy), the kinetic energy is not.",1,1.0,0,1,"The candidate correctly states that momentum is conserved and kinetic energy is not conserved in an inelastic collision with no external forces, agreeing with the reference answer.",nemotron-3-super-120b-a12b,
+q1d0d3cd681e5,PS2-2,,vocab,1,What is the principle of conservation of momentum?,The total momentum of two bodies after collision is equal to their total momentum before collision,"The principle of conservation of momentum states that the total momentum of a closed system remains constant if no external forces are acting. In simpler terms, this means that the sum of momenta of all the objects in an isolated system doesn't change over time, regardless of the nature of the interactions between those objects.
+
+This principle applies to both elastic and inelastic collisions. In an elastic collision, both momentum and kinetic energy are conserved. In an inelastic collision, while total momentum is conserved, kinetic energy is not. 
+
+Mathematically, the principle of conservation of momentum is represented as:
+
+\[ \sum \text{p}_i = \sum \text{p}_f \]
+
+where $\sum \text{p}_i$ is the initial total momentum and $\sum \text{p}_f$ is the final total momentum. The momentum (p) is a vector quantity, equal to the mass (m) of the object multiplied by its velocity (v), or \( p = mv \).
+
+Hence, if there is no net external force acting on a system, the total momentum before a collision (or interaction) will equal the total momentum after the collision. This principle is fundamental in understanding collisions and interactions within classical mechanics.",1,,0,1,"The candidate answer correctly states the conservation of momentum principle, matching the reference's meaning and extending it appropriately.",nemotron-3-super-120b-a12b,
+q444a3f332a30,PS2-2,,conceptual,1,A car starts from rest and gains momentum as it moves. What does the slope of a momentum-time graph represent?,The slope of a momentum-time graph represents the resultant force acting on the car. This is because force is equal to the rate of change of momentum.,"The slope of a momentum-time graph represents the rate of change of momentum with respect to time. This rate is defined as force, according to Newton's second law of motion, F = dp/dt, where p is momentum and t is time. In unit terms, the slope will therefore be in kg·m/s², or equivalently Newtons (N).",1,1.0,0,1,"The candidate correctly states that the slope of a momentum‑time graph equals dp/dt, which is the resultant force, matching the reference answer.",nemotron-3-super-120b-a12b,
+qbe9a8c286e8d,PS2-1,,vocab,1,What properties of an object can be changed when a force acts on it?,"Motion (speed and direction), shape, and size","When a force acts on an object, several properties can change, depending on the circumstances. The main properties that are affected are:
+
+1. **Motion:** According to Newton's first law (law of inertia), an object at rest tends to stay at rest, and an object in motion stays in motion with a constant velocity, unless acted upon by a force. Thus, force can start an object moving (changing its velocity) or stop it (bringing it to rest).
+
+2. **Kinetic Energy:** If the force causes a change in the velocity of the object, its kinetic energy can change. The kinetic energy (KE) is given by the formula KE = 1/2 * m * v^2, where 'm' is the mass of the object and 'v' is its velocity. 
+
+3. **Potential Energy:** If the force acts to change the object's position within a field (like gravitational, electric, or elastic fields), the object's potential energy can change. For example, lifting an object against gravity increases its gravitational potential energy.
+
+4. **Shape:** If the force causes deformation of the object, its shape changes. For instance, pressing on a spring or squeezing a rubber ball. This also changes its internal energy.
+
+5. **Temperature:** Friction, a type of force, often leads to heat generation. This heat results from the kinetic energy of atoms and molecules increasing due to their interaction, which is essentially a change in the internal energy of the object. 
+
+6. **Rotation:** A force can also cause an object to start spinning, increasing its rotational kinetic energy, or change its angular velocity and thus angular momentum.
+
+Always remember, these changes are governed by fundamental principles like the Law of Conservation of Energy and Newton's Laws of Motion.",1,,0,1,"The candidate correctly identifies that force can change motion and shape, and adds further valid effects (energy, temperature, rotation) without contradicting the reference answer.",nemotron-3-super-120b-a12b,
+q0680c734ca1f,PS2-2,,applied,1,"A truck with a mass of 25,000 kg is acted on by a constant resultant force. The truct accelerates from 8 m/s to 28 m/s in 250 s. Calculate the change in momentum of the truck!","Change in momentum = mass multiplied by the change of speed
+delta p = m x (v-u)
+delta p = 25,000 x (28-8)
+delta p = 500,000 kg m/s
+so the change in momentum is 500,000 kgm/s","To find the change in momentum, we use the formula Δp = m(v_f - v_i), where m is the mass, v_f is the final velocity, and v_i is the initial velocity.
+
+Given:
+- Mass (m) = 25,000 kg
+- Initial velocity (v_i) = 8 m/s
+- Final velocity (v_f) = 28 m/s
+- Time (t) = 250 s (though not necessary for this specific calculation)
+
+First, let's calculate the change in velocity (Δv):
+
+Δv = v_f - v_i = 28 m/s - 8 m/s = 20 m/s
+
+Now, use the change in velocity to find the change in momentum (Δp):
+
+Δp = m * Δv
+Δp = 25,000 kg * 20 m/s
+Δp = 500,000 kg·m/s
+
+Therefore, the change in momentum of the truck is 500,000 kg·m/s.",1,1.0,0,1,"The candidate correctly computed Δp = m(v_f - v_i) = 25000 kg × (28 m/s − 8 m/s) = 500,000 kg·m/s, matching the reference answer.",nemotron-3-super-120b-a12b,
+qa85398d6a7b7,PS2-2,,applied,1,"Two railway trucks of masses m and 3m are moving toward each other in opposite directions with speeds 2v and v, respectively. The trucks collide and stick together. What is the speed of the combined trucks after the collision?","Since the trucks stick together, momentum is conserved.
+(m)(2v)+(3m)(-v)=2mv-3mv= -mv
+The combined mass after the collision is:
+m+3m=4m
+Using conservation of momentum:
+4mV= -mv
+The negative sign indicates the direction of the 3m truck. Therefore, the speed of the combined trucks is:
+v/4","To solve this, we apply the principle of conservation of momentum, as the system is isolated and no external forces are acting upon it.
+
+Initial momentum before collision:
+- The momentum of truck with mass m moving at 2v is \( m \times 2v = 2mv \).
+- The momentum of truck with mass 3m moving at v is \( 3m \times v = 3mv \).
+
+Total initial momentum:
+\[ 2mv + 3mv = 5mv \]
+
+After the collision, the trucks stick together, resulting in a combined mass of \( m + 3m = 4m \).
+
+Let \( u \) be the final velocity of the combined trucks after the collision.
+
+By the conservation of momentum, the total momentum after the collision should equal the total initial momentum:
+
+\[ 4m \times u = 5mv \]
+
+Solving for \( u \):
+
+\[ u = \frac{5mv}{4m} = \frac{5v}{4} \]
+
+The final speed of the combined trucks after the collision is \( \frac{5v}{4} \). This represents the speed of the system going in the direction of the heavier (3m) truck.
+
+The units are consistent since the initial speeds have been given in terms of \( v \), and the final speed \( u \) is expressed using the same variable. Therefore, the unit of \( u \) is meters per second (m/s), just as \( v \) is.",0,0.0,0,1,"The candidate incorrectly calculated the final speed as 5v/4 instead of the correct v/4, indicating a fundamental error in applying momentum conservation.",nemotron-3-super-120b-a12b,
+qaf18f05d0206,PS2-3,,vocab,1,What is the formula of impulse?,"Force multiplied by time, or the change of momentum","The impulse experienced by an object is calculated using the formula: 
+
+Impulse (J) = Force (F) × Time (t)
+
+The unit of measurement for Impulse is the Newton-second (N·s) in the International System of Units (SI). This formula indicates that impulse depends directly on the magnitude of the applied force and the duration of time over which it is applied. If the force remains constant, a longer application time results in a greater impulse, and vice versa.",1,,0,1,"The candidate correctly states that impulse equals force multiplied by time and includes the appropriate SI unit, matching the reference answer.",nemotron-3-super-120b-a12b,
+q8882d1851efd,PS2-2,,conceptual,1,"According to Newton's Second Law, how is the resultant force on an object related to its momentum?","According to Newton's Second Law, the resultant force acting on an object is equal or proportional to the rate of change of the object's momentum and acts in the same direction as the change in momentum.","Newton's Second Law, typically expressed as F = ma, relates the resultant force acting on an object (F) to its mass (m) and its acceleration (a). However, it's also closely related to an object's momentum (p). 
+
+Momentum is defined as the product of an object's mass and its velocity (p = mv). If we consider Newton's Second Law in terms of velocity (since acceleration is the rate of change of velocity), we can write it as F = m(dv/dt) - meaning that the force on an object is also related to the rate of change of momentum. 
+
+If there are no external forces acting on a system (F=0), then according to Newton's Second Law, the momentum of the system remains constant, which is the principle of conservation of momentum. 
+
+In summary, the resultant force on an object is directly proportional to the rate of change of its momentum. If the force is constant, it causes a constant change in momentum (Δp = FΔt for a constant force). This relationship is fundamental in understanding collisions and interactions in physics.",1,1.0,0,1,"The candidate correctly states that the resultant force equals the rate of change of momentum (F = dp/dt) and links this to Newton's Second Law, matching the reference answer.",nemotron-3-super-120b-a12b,
+q98aad46f10fc,PS2-3,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",vocab,1,How are impulse and momentum related?,Impulse is equal to the change in momentum of an object.,"Impulse and momentum are closely related through the fundamental principle of physics known as the ""impulse-momentum theorem."" This theorem states that the impulse applied to a system equals the change in momentum of the system. 
+
+Mathematically, this can be expressed as:
+
+Impulse (J) = Δp (delta p)
+
+Where:
+- Impulse (J) is measured in Newton-seconds (N.s) in SI units.
+- Δp (delta p) represents the change in momentum.
+
+Momentum (p) itself is the product of an object's mass (m) and its velocity (v), or p = mv. Therefore, the change in momentum (Δp) is the change in mass times the change in velocity (Δp = Δm * Δv).
+
+Given the direct relation between impulse and change in momentum, if an impulse is applied to a system (J = F * t, where F is force and t is time), the resulting change in the object's velocity will be proportional and in the same direction as the applied force. Conversely, if you know the change in momentum of a system, you can determine the impulse applied to it. 
+
+This relationship is crucial in understanding collisions, explosions, and any situations involving changes in motion or force over time in physics.",0,,0,1,"The candidate incorrectly states that the change in momentum Δp equals Δm·Δv, which is not the correct expression for Δp (it should be Δp = mΔv for constant mass).",nemotron-3-super-120b-a12b,
+qbdc0a6b20f2d,PS2-3,,vocab,1,What is the difference between elastic and inelastic collisions?,An elastic collision is a collision in which both momentum and kinetic energy are conserved. An inelastic collision is a collision in which momentum is conserved but some kinetic energy is transformed into other forms of energy.,"In physics, a collision can be classified into two types: elastic and inelastic collisions.
+
+An elastic collision is a type of collision where two or more bodies interact in such a way that their total kinetic energy remains unchanged—conserved—before and after the collision. This implies that there is no net loss in energy, including no sound, heat, or work generated. It's an ideal scenario where the colliding bodies preferentially repel each other and only exchange momentum without changing their internal structure or composition. An example is the collision of two steel balls in a frictionless pool table. 
+
+In contrast, an inelastic collision is a type of collision where some of the kinetic energy is lost. This loss typically manifests as heat, sound, or deformation in the objects involved. In a perfectly inelastic collision (another idealized scenario), the colliding bodies stick together after impact and move with a common velocity. The kinetic energy, and thus momentum, is not conserved because some of it is used up to change the structure or composition of colliding objects. A real-world example of this would be a car crash where the vehicles crumple and energy is lost as deformation and heat.
+
+To summarize, the key difference lies in the conservation of kinetic energy during and after the collision. In elastic collisions, kinetic energy is conserved while in inelastic collisions, it is not.",0,,0,1,"The candidate incorrectly states that momentum is not conserved in inelastic collisions, contradicting the reference which says momentum is conserved in both elastic and inelastic collisions.",nemotron-3-super-120b-a12b,
+qefa16ea8164c,PS2-2,,applied,1,"A molecule of mass m moves horizontally with a velocity u toward a vertical wall. After colliding with the wall, the molecule rebounds in the opposite direction with the same speed. What is the change in momentum of the molecule?","The molecule's momentum changes because it rebounds in the opposite direction after hitting the wall.
+Initially, the momentum is mu. After the collision, the momentum is -mu because the speed is unchanged but the direction is reversed. Therefore, the change in momentum is:
+delta p= -mu - mu= -2mu
+The change in momentum is -2mu. The negative sign indicates that the change is opposite to the molecule's original direction of motion.","The change in momentum (Δp) of the molecule can be calculated by finding the difference in momentum before and after the collision.
+
+Initial momentum (p_initial) before the collision is given by:
+p_initial = m * u  
+where m is the mass of the molecule and u is its initial velocity.
+
+After the collision, the molecule reverses direction but keeps the same speed, i.e., its final velocity (v_final) is -u.
+
+Final momentum (p_final) after the collision is:
+p_final = m * (-u)
+
+The change in momentum is:
+Δp = p_final - p_initial
+Δp = (m * (-u)) - (m * u)
+Δp = -mu - mu
+Δp = -2mu
+
+The negative sign indicates that the momentum is in the opposite direction to its initial momentum. The numerical value of the change in momentum is 2mu, and since momentum is a vector quantity, its magnitude is 2mu, without any units. If specified units (like kg*m/s) were initially given for m and u, those units would carry through to Δp.",1,0.5,0,1,"The candidate correctly calculates the change in momentum as –2mu and explains the direction, with only a minor, non‑essential remark about units.",nemotron-3-super-120b-a12b,
+qdfe2162403d4,PS2-3,,conceptual,1,Why are padded dashboards safer than non-padded dashboards during a car collision?,"A padded dashboard makes a collision safer by increasing the time of impact. Since the same change in momentum occurs over a longer period, the force on the passenger is reduced, decreasing the likelihood of injury.","Padded dashboards, also known as energy-absorbing dashboards, are safer in car collisions primarily because they increase the time over which the force is applied to the driver during an impact. This is based on the principles of impulse and momentum in physics. 
+
+Impulse (J) is the change in momentum (p) of an object, and is calculated as J = F * t (force multiplied by time). When a collision occurs, the force (F) applied to the driver can be substantial. However, a padded dashboard increases the time (t) of impact, which decreases the resultant force felt by the driver. 
+
+The physics principle at play here is that a constant force applied over a longer period of time results in a smaller resultant force. This allows the car's safety systems more time to funcion, such as seat belts and airbags, thereby reducing the risk of injury to the driver. The padding absorbs energy from the impact, thereby dampening the force transmitted to the driver. This principle applies to all cushioning in cars, from dashboards to steering wheels and seats.",1,1.0,0,1,"The candidate correctly explains that padding increases impact time, reducing force via impulse-momentum principles, matching the reference answer.",nemotron-3-super-120b-a12b,
+q1f87201a9475,PS2-3,,conceptual,1,"When dropped from the same height, a ball that rebounds more receives a smaller impulse. is this true or false?",False because a higher rebound corresponds to a greater change in momentum and impulse equals to the change in momentum,"True. Impulse experienced by an object is given by the formula J = FΔt. For a ball dropped from the same height, regardless of the rebound characteristic, it only experiences gravitational force during the fall, thus the impulse mainly depends on the force (which is approximately constant due to gravity being constant near the Earth's surface) and the time of impact (Δt). According to the conservation of energy, a ball with greater rebound capability would ascend higher after each impact. This implies that it would spend more time going up (a longer Δt) but with less speed at any given moment, resulting in a smaller average force experienced during the collision with the ground and thus a smaller impulse.",0,0.0,0,1,"The candidate claims a more rebound leads to smaller impulse, but a higher rebound means a greater change in momentum and thus a larger impulse, making the statement false.",nemotron-3-super-120b-a12b,
+qfa97cfbc6890,PS2-3,,conceptual,1,How can a smaller force produce the same change in momentum as a larger force?,"Impulse depends on both force and the length of time the force acts. Therefore, a small force acting for a long time can generate the same change in momentum as a large force acting for a short time.","A smaller force can produce the same change in momentum as a larger force if they act for different durations, according to the impulse-momentum theorem. This theorem states that the change in momentum of an object is equal to the impulse applied to it, and impulse is defined as the product of the force applied and the time interval over which the force is applied (Impulse = Force × Time). 
+
+Therefore, if a smaller force is applied over a longer period of time, it can result in the same change in momentum as a larger force applied over a shorter period of time. 
+
+For example, consider a force of 2 Newtons applied for 1 second and a force of 10 Newtons applied for 0.2 seconds. Despite the 5 times greater force, the impulse (change in momentum) in both cases would be the same because the product (Force × Time) yields the same result:
+
+For the smaller force: Impulse = 2 N × 1 s = 2 kg m/s
+For the larger force: Impulse = 10 N × 0.2 s = 2 kg m/s
+
+The key point is that the change in momentum depends on both the magnitude of the force and the duration over which it acts, not just the force itself.",1,1.0,0,1,"The candidate accurately explains that impulse (force × time) determines change in momentum and provides a correct example, fully agreeing with the reference answer.",nemotron-3-super-120b-a12b,
+qb25734bf35b8,PS2-4,Use mathematical representations of Newton’s Law of Gravitation and Coulomb’s Law to describe and predict the gravitational and electrostatic forces between objects.,vocab,1,What is the standard unit of mass?,Kilograms,"The standard unit of mass is the kilogram, denoted as 'kg' in the International System of Units (SI).",1,,0,1,"The candidate correctly states that the standard unit of mass is the kilogram, matching the reference answer.",nemotron-3-super-120b-a12b,
+qb9f884d39535,PS2-3,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",applied,1,"A 62kg human is in a car crash. They were not wearing a seatbelt and was driving at 40km/hr until 10 ms later they were completely still. If the driver was wearing their seatbelt, and they took 100ms to come to a complete stop, what is the difference in force the driver experiences between the two scenarios?","A 62 kg human moving at 40km/hr has a momentum of 688.82 kg*m/s. F = the change in momentum over the change in time. p initial = 688.82 kg*m/s and p final = 0, so delta p = p initial. In the scenario where the driver was not wearing a seatbelt, F = 688.82 kg*m/s / 10 ms = 68,882 N. With a seatbelt, the driver experiences F = 688.82 kg*m/s / 100 ms = 6,888.2 N. The difference being ~62,000 N. For reference, a human bone breaks at ~4,000 N.","To solve this question, we need to apply Newton's second law of motion, which states that force equals mass times acceleration (F = ma). Here, acceleration will be calculated from the change in velocity and the time taken to stop.
+
+1. First, convert the velocity from km/hr to m/s (since 1 km/hr = 1000m/3600s = 5/18 m/s):
+   - Initial velocity (u) = 40 km/hr = (40 * 5/18) m/s = 11.11 m/s.
+
+2. The change in velocity (v - u) is equal to the final velocity (since the car comes to a stop):
+   - v - u = 0 - 11.11 m/s = -11.11 m/s.
+
+3. Calculate the acceleration (a) for both scenarios:
+   - a (without seatbelt) = (v - u) / t = (-11.11 m/s) / 0.01 s = -1111 m/s².
+   - a (with seatbelt) = (v - u) / t = (-11.11 m/s) / 0.1 s = -111.1 m/s².
+
+4. Calculate the forces in both scenarios using F = ma:
+   - F (without seatbelt) = 62 kg * 1111 m/s² = 68,882 N (Newtons).
+   - F (with seatbelt) = 62 kg * 111.1 m/s² = 6,888.2 N (Newtons).
+
+5. The difference in force is:
+   - ΔF = F (without seatbelt) - F (with seatbelt) = 68,882 N - 6,888.2 N = 62,093.8 N.
+
+Thus, the driver experiences a force difference of 62,093.8 N when not wearing a seatbelt compared to when wearing it, due to the difference in stopping time and acceleration. This significant force reduction highlights the importance of seatbelts in car crashes.",1,1.0,0,1,"The candidate correctly calculates the forces for both scenarios using F=ma, obtains values consistent with the reference answer, and reports the appropriate difference.",nemotron-3-super-120b-a12b,
+q24b2f85709a7,PS2-3,,applied,1,"A meteor with a mass of 500,000 kg is moving towards Earth at a speed of 3,000 m/s. Earth has developed rockets meant to collide with the meteor and slow it down. If the rockets have a mass of 100kg each and move at a speed of 40,000 m/s, how many rockets will Earth need to send to make the meteor stop moving? Assume this is an elastic collision where all bodies stop moving post collision.","We can describe the momentum of the meteor as MV where M is 500,000 kg and V is 3,000 m/s giving us a total momentum of 1.5x10^9 kg*m/s. Every rocket has a total momentum of 100kg*40,000 m/s = 4x10^6 kg*m/s prior to colliding with the meteor. Each rocket is subtracting their momentum from the meteors total momentum, so to figure out how many rockets are needed, we set up the following equation: MV - n(mv) = 0. Solving for n, we get n = MV/mv = 375 rockets.","To solve this problem, we need to understand the principle of conservation of momentum, which states that the total momentum of a system before and after a collision remains the same. This is particularly useful in elastic collisions.
+
+Let's denote the number of rockets as n. Each rocket has a mass of 100 kg. The initial momentum of the meteor (before any rockets are colliding with it) is:
+
+Momentum_meteor_initial = meters per second * mass_meteor = 3000 m/s * 500,000 kg = 1,500,000,000 kg*m/s
+
+Each rocket has a momentum before the collision:
+
+Momentum_rocket_initial = 40,000 m/s * 100 kg = 4,000,000 kg*m/s
+
+For n rockets, the total initial momentum is:
+
+Total_momentum_rockets = n * 4,000,000 kg*m/s
+
+Since the meteor stops moving after collision, its final velocity is 0 m/s. The final momentum of the meteor is:
+
+Momentum_meteor_final = 0 m/s * 500,000 kg = 0 kg*m/s
+
+The final momentum of n rockets combined will be the total initial momentum of the meteors and rockets because, in an elastic collision, kinetic energy and momentum are conserved. So, we set up the equation:
+
+Momentum_meteor_initial = Total_momentum_rockets
+
+1,500,000,000 kg*m/s = n * 4,000,000 kg*m/s
+
+To find n, we solve this equation:
+
+n = 1,500,000,000 kg*m/s / 4,000,000 kg*m/s = 375
+
+Earth would need to send 375 rockets to stop the meteor, assuming they can each collide elastically and transfer their momentum effectively to bring the meteor to a halt.",1,1.0,0,1,"The candidate correctly calculated the meteor's momentum, each rocket's momentum, set up the conservation equation, and solved for n = 375 rockets, matching the reference answer.",nemotron-3-super-120b-a12b,
+q80a388cb9c4d,PS2-4,,vocab,1,What does it mean when an object has neutral charge?,The object has an equal amount of positive and negative charge.,"An object is said to have a neutral charge when it has an equal number of positive and negative charges, resulting in a net charge of zero. This means there's no electrostatic force exerted by the object. For example, a commonly used model to illustrate this is a tiny sphere with equal amounts of positive and negative charges spread throughout its volume. Despite having charges, since they balance each other out, it doesn't attract or repel other charged objects. In terms of measurement, since neutral charge means zero net charge, it doesn't carry any numerical value beyond indicating balance.",1,,0,1,"The candidate correctly states that a neutral object has equal numbers of positive and negative charges, resulting in a net charge of zero.",nemotron-3-super-120b-a12b,
+q33b70dc73fb5,PS2-3,,applied,1,"On a pool table, a 170g cue ball is hit and moving at 6 m/s. It collides with the 170g 8 ball. After the collision, the cue ball rolls backward towards the player at 0.6 m/s. How fast is the 8 ball moving?","The momentum in the system must be conserved. Before the collision, the momentum of the cue ball is (0.17kg)*(6 m/s) and the momentum of the 8 ball is 0. After the collision, the momentum of the cue ball is (0.17kg)*(-0.6 m/s) and the momentum of the 8 ball is (0.17kg)*(v). We can cancel out the mass in all terms leaving 6 m/s = -0.6 m/s + v giving us a final v of 6.6 m/s.","In this problem, we can use the law of conservation of momentum to solve it. The total momentum before and after the collision remains the same.
+
+The momentum of an object is calculated as the product of its mass and velocity. Since both balls have the same mass (170g or 0.17 kg when converted from grams to kilograms), we can focus on the velocities.
+
+Let's denote the speed of the 8 ball after the collision as $v_8$.
+
+Before the collision, the total momentum is just the cue ball's momentum because the 8 ball is at rest:
+
+$p_{initial} = m_{cue} \times v_{cue} = 0.17 \text{ kg} \times 6 \text{ m/s} = 1.02 \text{ kg m/s}$
+
+After the collision, the total momentum is the sum of the cue ball's and 8 ball's momenta:
+
+$p_{final} = m_{cue} \times v_{cue} + m_{8} \times v_{8} = 0.17 \text{ kg} \times (-0.6 \text{ m/s}) + 0.17 \text{ kg} \times v_8$
+
+Setting the initial and final momenta equal (conservation of momentum):
+
+$1.02 \text{ kg m/s} = 0.17 \text{ kg} \times (-0.6 \text{ m/s}) + 0.17 \text{ kg} \times v_8$
+
+Solving for $v_8$:
+
+$1.02 = -0.102 + 0.17v_8$
+
+$1.122 = 0.17v_8$
+
+$v_8 = \frac{1.122}{0.17} \approx 6.6 \text{ m/s}$
+
+Therefore, the 8 ball is moving at approximately $6.6 \text{ m/s}$.",1,1.0,0,1,"The candidate correctly applies conservation of momentum, computes the 8‑ball's speed as 6.6 m/s, and matches the reference solution.",nemotron-3-super-120b-a12b,
+qb1d094e1041f,PS2-4,,vocab,1,What does electrostatic mean?,The word electrostatic can be split up into two parts. Electro means we are looking at charged objects and static means we are looking at a snapshot in time. So electrostatic is the study of physics where we have charged objects that are not moving.,"Electrostatic refers to charge that is stationary or in electric equilibrium. The term comes from the fact that it involves the study of electric charges at rest. This field of physics explores the forces, fields, and effects produced by static electric charges, which do not move. Significantly, it's the basis for understanding more complex Electricity and Electromagnetism. The unit of electric charge, the coulomb (C), is named in recognition of this field, honoring Charles-François de Coulomb who developed the law of electrostatic force.",1,,0,1,"The candidate answer correctly defines electrostatics as the study of stationary electric charges and their effects, which aligns with the reference definition.",nemotron-3-super-120b-a12b,
+qa02961180e18,PS2-4,,conceptual,1,"Is Coulomb's constant always constant? If not, give an example of when it could change.","Coulomb's constant depends on epsilon. Epsilon changes based on the medium in which the two charges exist, for example in water versus air.","Coulomb's constant, denoted as k, is considered constant under normal conditions in classical electrodynamics. Its approximate value in vacuum is 8.9875 × 10^9 N m²/C². 
+
+However, in the context of quantum field theory or in extreme environments such as very high energy scales or strong gravitational fields, it could theoretically change. This is related to the concept of ""running of coupling constants"" in quantum field theory, where fundamental constants like Coulomb's constant can change with energy scale, although it's important to note that these changes are extremely small at the energy scales we typically encounter in everyday physics. 
+
+Under normal conditions, though, Coulomb's constant remains effectively constant, so we generally treat it as a universal constant for practical purposes in physics and engineering. There are no known examples where Coulomb's constant would significantly vary in ""normal"" conditions on Earth.",0,0.0,0,1,"The candidate answer does not mention that Coulomb's constant depends on the medium's permittivity (e.g., water vs air) and incorrectly states there are no known examples of change in normal conditions, missing the core concept required by the reference.",nemotron-3-super-120b-a12b,
+q9c659c4dedea,PS2-4,,conceptual,1,How would you describe the net charge of an object that is gaining electrons?,The object is becoming more negatively charged.,"An object that is gaining electrons is becoming more negatively charged because electrons carry a negative charge (-1 in units of elementary charge, e). So, as more electrons are added, the net charge of the object decreases (in closer proximity to -e) and leans more negative. The change can be mathematically represented as Q = ne, where Q is the total charge, n is the number of extra electrons, and e is the elementary charge (approximately -1.602 x 10^-19 Coulombs).",1,1.0,0,1,The candidate correctly states that gaining electrons makes the object more negatively charged and provides accurate supporting reasoning.,nemotron-3-super-120b-a12b,
+qf213d0f93b70,PS2-4,,conceptual,1,"In a conductive sphere, why does all of the charge rest on the surface?","Like charge repels one another, so if a sphere is charged one way or the other, that charge wants to get far away from one another. In a conductive material, charge is free to move around; therefore, all of the charge goes to the surface because it is the furthest they can get to move away from one another.","The charge resides on the surface of a conductor, including a conductive sphere, due to the mutual repulsion of like charges. In a conductor, electrons are free to move. When an external electric field is applied, these electrons redistribute to cancel out any internal fields, obeying the principle that electric fields inside a conductor in static equilibrium are zero. 
+
+For a sphere, the charges will distribute themselves equally, leading to a uniform surface charge density. This uniform distribution of charges minimizes the repulsive forces between like charges and results in the lowest possible potential energy configuration. 
+
+If charges were to be inside the interior of the sphere, they would experience a non-zero internal electric field which would cause the remaining charge to move until they reach the surface to minimize their repulsive forces. In other words, the charges will seek the highest point on the surface to maximize distance from other charges, leading to a surface charge distribution without any charge residing inside the volume.",1,1.0,0,1,"The candidate answer correctly explains that like-charge repulsion and free charge movement in a conductor cause all charge to reside on the surface, resulting in zero internal field and minimal potential energy, which matches the reference.",nemotron-3-super-120b-a12b,
+q3d7dba3b2cd4,PS2-5,Plan and conduct an investigation to provide evidence that an electric current can produce a magnetic field and that a changing magnetic field can produce an electric current.,vocab,1,What does ferromagnetic mean?,"Ferromagnetic materials strongly align themselves with magnetic fields. Additionally, they will continue to be magnetized even after the external magnetic field is removed.","Ferromagnetism is a type of magnetism that occurs due to the alignment of magnetic moments of electrons in certain materials. This alignment results in a net magnetic field. The key characteristic of ferromagnetic materials is that they can be magnetized—that is, they can be attracted to an external magnetic field and then become magnetic themselves. Unlike paramagnetic materials, ferromagnetic materials retain their magnetism even after the external magnetic field is removed. Familiar examples of ferromagnetic materials include iron, nickel, and cobalt.",1,,0,1,"The candidate answer correctly describes ferromagnetic materials as aligning with magnetic fields and retaining magnetization after the external field is removed, matching the reference.",nemotron-3-super-120b-a12b,
+q01719092a9af,PS2-4,,applied,1,Show how Newton's Law of Gravitation on Earth simplifies to F = mg where g is approximately 9.81 m/s^2. Assume the mass of the Earth is approximately 5.97e24 kg and the distance from Earth's center to its surface is 6.371e3 m.,Newton's Gravitational Constant G * the mass of the Earth / the distance from Earth's center to its surface squared yields g = 9.81 m/s^2.,"Newton's Law of Gravitation states that every particle of matter in the universe attracts every other particle with a force that is directly proportional to the product of their masses and inversely proportional to the square of the distance between their centers. Mathematically, this is represented as:
+
+F = G * (m1 * m2) / r^2
+
+where:
+- F is the force of attraction between the two bodies,
+- G is Newton's gravitational constant (approximately 6.674 * 10^-11 Nm^2/kg^2),
+- m1 and m2 are the masses of the two bodies, and
+- r is the distance between the centers of the two bodies.
+
+On the surface of the Earth, we can consider m1 as the mass of an object on the surface (let's call it m) and m2 as the mass of the Earth (let's call it M_earth, approximately 5.97e24 kg). The distance r is the radius of the Earth, approximately 6.371e6 m.
+
+Substituting these into Newton's Law of Gravitation, we get:
+
+F = G * (m * M_earth) / r^2
+
+To simplify this to the standard formula F = mg, where g is essentially the ""gravity constant"" dependent only on the Earth's mass and radius, we divide both sides by the mass of the object (m):
+
+F/m = G * M_earth / r^2
+
+On the surface of the Earth, the acceleration due to gravity (g) is the force per unit mass experienced by an object in free fall. So,
+
+g = G * M_earth / r^2
+
+Now, we can plug in the numerical values to find g:
+
+g ≈ (6.674 * 10^-11 Nm^2/kg^2) * (5.97e24 kg) / (6.371e6 m)^2
+
+Calculating this, we find:
+
+g ≈ 9.81 m/s^2
+
+Thus, near the Earth's surface, the force of gravity on an object due to Earth's pull can be approximated by F = mg, where g is approximately 9.81 m/s^2. This simplified formula makes calculations easier and provides a convenient way to understand gravity's effect without dealing with the masses and distances involved directly.",1,1.0,0,1,"The candidate correctly derives g = G M_earth / r^2, substitutes the given Earth mass and radius, and shows the result ≈ 9.81 m/s², matching the reference.",nemotron-3-super-120b-a12b,
+qb2895bbbb4c9,PS2-3,,applied,1,"An object with a mass of 3m and a velocity of 5 m/s collides with an object of mass m and a velocity of -1 m/s. If this is a perfectly inelastic collision, what is the velocity of the resulting object(s)?","In a perfectly inelastic collision, the objects masses combine after the collision. This leaves us with the following equation: 3m * 5m/s - 1m * 1m/s = 4m * v => 15m m/s - 1m m/s = 4m * v => 14m m/s = 4m * v => v = 3.5 m/s.","In a perfectly inelastic collision, the two objects stick together after impact and move as a single combined object. The key to solving this problem is to apply the conservation of momentum.
+
+Given:
+- Mass of first object, m1 = 3m
+- Velocity of first object, v1 = 5 m/s
+- Mass of second object, m2 = m
+- Velocity of second object, v2 = -1 m/s
+
+Let v be the velocity of the combined mass after the collision.
+
+According to the law of conservation of momentum, the total momentum before the collision equals the total momentum after the collision:
+
+m1 * v1 + m2 * v2 = (m1 + m2) * v
+
+Substitute the known values into the equation:
+
+(3m * 5 m/s) + (m * -1 m/s) = (3m + m) * v
+
+Simplify and solve for v:
+
+(15m m/s - m m/s) = (4m) * v
+14m m/s = 4m * v
+
+Now divide both sides by 4m to isolate v:
+
+v = (14m m/s) / (4m)
+v = 3.5 m/s
+
+Therefore, the velocity of the combined object(s) after the collision is 3.5 m/s in the original direction of the 3m object's initial motion (since the direction of m1 is positive and m2 is negative, their motion cancellation effectively results in movement in the same initial direction for m1, which is positive). The units are consistent with velocity (m/s).",1,1.0,0,1,"The candidate correctly applied conservation of momentum, derived the same equation as the reference, and obtained the correct velocity of 3.5 m/s.",nemotron-3-super-120b-a12b,
+q4d419c5acbf7,PS2-5,,vocab,1,What does magnetic flux mean?,Magnetic flux is the proportion of the magnetic field that travels orthogonally through an area.,"Magnetic flux is a fundamental concept in electromagnetism. It represents the amount of magnetic field passing through a given area. It's denoted by the Greek letter Phi (Φ). The unit of magnetic flux in the International System of Units (SI) is the weber (Wb), which is equivalent to tesla meters squared (T·m²). 
+
+Mathematically, magnetic flux Φ is calculated by Φ = B⋅A, where B is the magnetic field in teslas (T) and A is the area of the surface perpendicular to the magnetic field in square meters (m²). The dot signifies a vector dot product, implying that the area should be oriented in the direction of the magnetic field for maximum flux.",1,,0,1,"The candidate correctly defines magnetic flux as the amount of magnetic field passing through an area, which aligns with the reference definition of flux as the proportion of the field traveling orthogonally through an area.",nemotron-3-super-120b-a12b,
+q0fd8ae9abfe9,PS2-4,,applied,1,What is Earth's acceleration towards a human who has a mass of 62 kg? Assume the mass of the Earth is approximately 5.97e24 kg and the distance from Earth's center to its surface is 6.371e3 m.,"Newton's second law tells us that all actions have an equal and opposite reaction which means the force on the Earth from the human is the same as the force on the human from the earth. Using F = ma for both, we can set the two equal to one another yielding ma = MA, where m is the mass of the human, a is the acceleration of the human towards the Earth, M is the mass of the Earth, and A is the acceleration of the Earth towards the human. a is equal to 9.81 m/s^2 which is known or can be solved with Newton's Law of Gravitation. The two masses are known. Plugging in all of our values gives us an acceleration of A = 1.019x10-22","The acceleration (a) of an object towards another is given by Newton's law of gravitation, which is:
+
+\[ a = \frac{G \cdot M}{r^2} \]
+
+where:
+- \( G \) is the gravitational constant, approximately \( 6.674 \times 10^{-11} \, \text{m}^3\text{kg}^{-1}\text{s}^{-2} \)
+- \( M \) is the mass of the Earth
+- \( r \) is the distance from Earth's center to its surface
+
+Substituting the given values into the formula, we get:
+
+\[ a = \frac{(6.674 \times 10^{-11} \, \text{m}^3\text{kg}^{-1}\text{s}^{-2}) \cdot (5.97e24 \, \text{kg})}{(6.371e6 \, \text{m})^2} \]
+
+Calculating this gives:
+
+\[ a \approx 9.81 \, \text{m/s}^2 \]
+
+So, a 62 kg human exerts approximately 9.81 m/s² of gravitational acceleration on each other and on Earth, the same value as Earth's surface gravity. It is not possible to calculate a different acceleration based solely on the human's mass because, in gravitational attraction, both objects are attracted to each other with equal force, and the acceleration experienced by both is independent of the mass of either object.",0,0.0,0,1,"The candidate incorrectly states that Earth's acceleration toward the human is the same as the human's acceleration (~9.81 m/s²), whereas Earth's acceleration is much smaller (~1.0×10⁻²² m/s²).",nemotron-3-super-120b-a12b,
+q332ce2bc6a17,PS2-5,,conceptual,1,"If there are two wires a little bit apart from one another, and you flip a switch that sends current through the wires in the same direction, what will happen?","Both of the wires will begin to emit a magnetic field, and because we know moving charge aka current in a magnetic field feels a force, both of the wires will begin to move towards each other.","Nothing significant will happen to the wires themselves due to the flow of current in the same direction. Since these wires appear to be non-conductive or insulated from each other, they won't directly conduct the current despite its flow. If these wires were metallic, they could form part of an electrical circuit and either contribute to producing a magnetic field or powering a connected device, but given no such details, we assume they are simply parallel to each other. The current flowing in the same direction through parallel, non-touching wires will result in the generation of magnetic fields around them. However, this magnetic interaction would be minimal and challenging to observe without sensitive equipment. There would be no spark or immediate noticeable effect as the wires are not forming a closed loop for the current.",0,0.5,0,1,"Candidate correctly notes that magnetic fields are generated but incorrectly claims there is no significant force, whereas parallel currents actually attract each other.",nemotron-3-super-120b-a12b,
+q38d09cf58555,PS2-4,,applied,1,What is the acceleration of an electron that is 1 mm away from another electron?,"Using Coulomb's law and equating it to ma we get ma = k(q^2)/(r^2). Solving for a with known constants and values, we get 253x10^6 m/s^2.","To determine the electrostatic acceleration of an electron due to another electron, we can apply Coulomb's law which describes the force between two point charges. The formula is:
+
+\[ F = \frac{k_e \cdot |q_1 \cdot q_2|}{r^2} \]
+
+Where:
+- \( F \) is the force between the charges,
+- \( k_e \) is Coulomb's constant (\(8.9875 \times 10^9 \text{ N m}^2 \text{ C}^{-2}\)),
+- \( q_1 \) and \( q_2 \) are the magnitudes of the charges (+1 elementary charge, e = \(1.602 \times 10^{-19} \text{ C}\) for an electron),
+- \( r \) is the distance between the charges (1 mm = \(1 \times 10^{-3} \text{ m}\)).
+
+First, calculate the force between the two electrons:
+
+\[ F = \frac{8.9875 \times 10^9 \cdot (1.602 \times 10^{-19})^2}{(1 \times 10^{-3})^2} \]
+
+\[ F \approx 2.307 \times 10^{-8} \text{ N} \]
+
+According to Newton's second law, force is also equal to mass times acceleration (\( F = m \cdot a \)). The mass of an electron, \( m_e \), is approximately \(9.109 \times 10^{-31} \text{ kg}\).
+
+To find the acceleration, \( a \), of the electron:
+
+\[ a = \frac{F}{m_e} \]
+
+\[ a = \frac{2.307 \times 10^{-8} \text{ N}}{9.109 \times 10^{-31} \text{ kg}} \]
+
+\[ a \approx 2.531 \times 10^{22} \text{ m/s}^2 \]
+
+So, the acceleration of an electron that is 1 mm away from another electron is approximately \( 2.531 \times 10^{22} \text{ m/s}^2 \).",0,0.0,0,1,"The candidate’s force calculation is off by ~10^14, yielding an acceleration many orders of magnitude larger than the correct value.",nemotron-3-super-120b-a12b,
+q10efdf91aabf,PS2-5,,vocab,1,What does drift velocity refer to?,Drift velocity refers to the speed particles physically move through a wire.,"Drift velocity refers to the average velocity that the charge carriers, like electrons, in a material move towards under the influence of an electric field. It's a crucial concept in understanding electrical current. When an electric field (E) is applied across a conductor, it causes a small fraction of the charge carriers to accelerate. However, due to frequent collisions with atoms of the conductor, these charge carriers continuously change direction. The drift velocity (v_d) is the average velocity of these charge carriers, calculated as the net displacement per unit time.
+
+Its formula is: 
+v_d = I / (n * A * e) 
+
+where:
+- I = current
+- n = number density of charge carriers
+- A = cross-sectional area of the conductor
+- e = charge of the charge carriers (for electrons, e ≈ -1.6 × 10^-19 C)
+
+The unit for drift velocity is meters per second (m/s). In practical materials, the drift velocity is quite slow — on the order of millimeters per second. But even such small velocities add up with the large number of charge carriers (like electrons in a conductor), resulting in significant currents. 
+
+Remember, this microscopic velocity of charge carriers is vastly different from the speed of electricity, which is near the speed of light (in the case of electromagnetic waves), demonstrating an important distinction between microscopic phenomena and their macroscopic effects in electrical systems.",1,,0,1,"The candidate answer correctly defines drift velocity as the average velocity of charge carriers (e.g., electrons) under an electric field, which aligns with the scientific concept referenced.",nemotron-3-super-120b-a12b,
+qe8ed081523d6,PS2-5,,conceptual,1,What will happen to an electron travelling through a magnetic field?,The electron will begin to experience a force in the direction of the cross product between the electron's velocity and the magnetic field.,"When an electron travels through a magnetic field, it experiences a deflection perpendicular to both its velocity and the magnetic field according to the Lorentz Force Law, which states that the force (\(F\)) experienced by a charged particle in a magnetic field (\(B\)) is given by:
+
+\[ F = q(\mathbf{v} \times \mathbf{B}) \]
+
+where \(q\) is the charge, \(\mathbf{v}\) is the velocity of the particle, and \(\times\) denotes the cross product. Given that the electron has a negative charge (\(-e\)), under the standard assumption for simplicity, the force will be in the opposite direction to that given by the equation. 
+
+The magnitude of this force is also proportional to the particle's velocity, the strength of the magnetic field, and the charge of the particle. Mathematically, it's 
+
+\[ F = -e v B \sin(\theta) \]
+
+where \(\theta\) is the angle between \(\mathbf{v}\) and \(\mathbf{B}\). As \( \sin(\theta) \) reaches its maximum value of 1 when the particle's motion is perpendicular to the field, this results in the maximum deflection.
+
+The trajectory of the electron will be a circular path if:
+1. The velocity component perpendicular to the field remains constant (i.e., the magnetic field does no work on the electron), and
+2. The electron enters the field at a right angle to it.
+
+The radius (\(r\)) of this circle is given by:
+
+\[ r = \frac{mv}{qB} \]
+
+where \(m\) is the mass of the electron.
+
+It's important to note that the electron's path doesn't change its speed, only the direction. The frequency of the electron's motion (called the cyclofrequency, \(\omega\)) is:
+
+\[ \omega = \frac{qB}{2\pi m} \]
+
+which, combined with the radius equation, demonstrates the inverse proportionality between radius and magnetic field strength for a given frequency.
+
+In modern technology, this principle is extensively used in devices such as mass spectrometers and cathode ray tubes in old television sets.",1,1.0,0,1,"The candidate accurately describes the Lorentz force on an electron, including the direction opposite to v×B due to its negative charge, and correctly elaborates on magnitude, trajectory, and applications, which aligns with the reference answer's core concept.",nemotron-3-super-120b-a12b,
+q19866db0b279,PS2-5,,applied,1,A long straight wire is carrying 0.5 A of current. What is the magnitude of its magnetic field 1 meter away?,"Ampere's law gives us B*circumference = mu naught * I enclosed. The circumference of the circle at 1 m is 2 pi meters. This equation gives us B = mu naught * I enclosed / 2 pi. Plugging in known values, we get 1x10^-7 T.","The magnetic field, B, created by a long straight wire at a distance r is given by the equation B = μ₀I / (2πr), where μ₀ is the permeability of free space (4π × 10⁻⁷ T·m/A) and I is the current flowing through the wire.
+
+Here, the current I = 0.5 A and the distance r = 1 meter. Plugging these values into the equation gives:
+
+B = (4π × 10⁻⁷ T·m/A) * (0.5 A) / (2π m)
+= (4π × 10⁻⁷ T·m/A) * (0.5 / 2π) A·m⁻¹
+= 1.0 × 10⁻⁷ T
+
+The magnitude of the magnetic field 1 meter away from a long straight wire carrying 0.5 A of current is 1.0 × 10⁻⁷ Tesla (T).",1,1.0,0,1,"The candidate correctly used the formula B = μ₀I/(2πr) and calculated the magnetic field as 1.0×10⁻⁷ T, matching the reference answer.",nemotron-3-super-120b-a12b,
+q25d2122d6a01,PS2-5,,conceptual,1,How can you increase the amount of voltage received by a closed loop of wire in a magnetic field?,"Increase the number of wires in the loop, increase the strength of the magnetic field, increase the area of the loop, change the direction of the magnetic field, decrease the intervals that the flux changes.","To increase the voltage, or electromotive force (EMF), induced in a closed loop of wire moving within a magnetic field, you can employ Faraday's Law of Induction, which states that the EMF is equal to the rate of change of magnetic flux. 
+
+Mathematically, this is written as:
+
+\[ \varepsilon = -N \frac{d\Phi}{dt} \]
+
+where:
+- \( \varepsilon \) (epsilon) is the induced EMF,
+- \( N \) is the number of turns in the coil,
+- \( \Phi \) (phi) is the magnetic flux, and
+- \( \frac{d\Phi}{dt} \) is the rate of change of magnetic flux.
+
+There are two main ways to increase the induced EMF under this equation:
+
+1. **Increase the number of turns (N):** This would directly increase the voltage, but you can't change the number of turns in a given wire loop unless you add or remove wire, which isn't mentioned in the problem.
+
+2. **Increase the rate of change of magnetic flux (\( \frac{d\Phi}{dt} \)):** This can be achieved by either increasing the strength of the magnetic field (B), increasing the area of the loop (A) that's within the magnetic field, or changing the orientation of the loop so it moves faster through the field or changes orientation more rapidly.
+
+In practical terms, if you're dealing with a stationary coil, you could achieve this by:
+
+- Moving the coil in and out of the magnetic field more quickly, increasing the rate of change \( \frac{dA}{dt} \),
+- Making the coil larger, to capture more of the magnetic field lines (increase A),
+- Using a stronger magnetic field, increasing B.
+
+Remember that the direction of the induced EMF will be such that it creates a current that opposes the change causing it, according to Lenz's Law. So, if you're trying to increase the magnetic flux through the coil, the induced EMF will act to push against that increase.",1,1.0,0,1,"The candidate correctly identifies all ways to increase induced EMF—increasing turns, magnetic field strength, loop area, and the rate of flux change—matching the reference answer.",nemotron-3-super-120b-a12b,
+qce9f2da116f3,PS2-2,,applied,1,"Two balls with the same mass, A and B, move toward each other along a straight line. Ball A moves to the right at 8 m/s, and Ball B moves to the left at 20 m/s. The balls undergo a perfectly elastic head-on collision. After the collision, Ball B moves to the right at 10 m/s. Determine the speed and direction of Ball A after the collision.","Take motion to the right as positive.
+Before collision:
+
+Velocity of Ball A, uA=+8 m/s
+Velocity of Ball B, uB= -20 m/s
+
+For a perfectly elastic collision, the relative speed of approach equals the relative speed of separation:
+uA-uB=−(vA-vB)
+
+Substitute the values:
+so the uA = -18 m/s
+The negative sign indicates that Ball A moves to the left.","To find the final speed and direction of Ball A, we can employ the conservation of momentum and the conservation of kinetic energy principles inherent in a perfectly elastic collision.
+
+Let's denote the final speed of Ball A after collision as $v_{Aafter}$.
+
+**Conservation of Momentum:**
+The total momentum before and after the collision remains the same. Momentum is given by the product of mass and velocity (p = mv). Since both balls have the same mass, $m$, the equation for conservation of momentum becomes:
+
+\[ m \cdot v_{Abefore} + m \cdot v_{Bbefore} = m \cdot v_{Aafter} + m \cdot v_{Bafter} \]
+
+Plugging in the known values:
+
+\[ m(8 \, \text{m/s}) + m(-20 \, \text{m/s}) = m \cdot v_{Aafter} + m(10 \, \text{m/s}) \]
+
+Cancel out the mass, $m$, from all terms:
+
+\[ 8 - 20 = v_{Aafter} - 10 \]
+
+\[ -12 = v_{Aafter} - 10 \]
+
+So, 
+
+\[ v_{Aafter} = -2 \, \text{m/s} \]
+
+The negative sign indicates that Ball A is now moving to the left.
+
+**Verification with Conservation of Kinetic Energy:**
+
+For a perfectly elastic collision, kinetic energy before and after the collision should also be equal. The kinetic energy (KE) of an object is given by $\frac{1}{2}mv^2$.
+
+Let's check:
+
+Before collision:
+
+\[ \text{KE}_\text{before} = \frac{1}{2}m(8^2) + \frac{1}{2}m(20^2) = 32m + 200m \]
+
+After collision:
+
+\[ \text{KE}_\text{after} = \frac{1}{2}m(-2)^2 + \frac{1}{2}m(10^2) = 2m + 50m \]
+
+For an elastic collision:
+
+\[ \text{KE}_\text{before} = \text{KE}_\text{after} \]
+
+\[ 32m + 200m = 2m + 50m \]
+
+This confirms our calculation, reinforcing that $v_{Aafter} = -2 \, \text{m/s}$.
+
+Hence, after the collision, Ball A moves to the left at $2 \, \text{m/s}$.",0,0.0,0,1,"Candidate answer gave Ball A’s final velocity as –2 m/s (left), whereas the reference answer requires –18 m/s (left).",nemotron-3-super-120b-a12b,
+q6214938b875c,PS2-5,,applied,1,"4 wires are bundled together. 3 of the wires have a positive current of 4 A each, while the last wire has a current of -2A. What is the enclosed current if you wanted to find a magnetic field that surrounded all 4 wires?",The 3 wires with positive current are added together to yield a current of 12 A. The wire with a negative current is subracted from the total yielding 10 A overall.,"The magnetic field produced by a current-carrying wire is found using Ampere's Law, which states that the magnetic field B around a wire is given by B = μ₀I/2πr, where I is the current and r is the distance from the wire.
+
+However, to find the total magnetic field due to multiple currents, we simply sum the individual magnetic fields produced by each wire. Note that current in opposite directions (like the -2A in this case) contribute with a minus sign.
+
+So, the total enclosed current (I_total) would just be the sum of all individual currents:
+
+I_total = 4 A + 4 A + 4 A - 2 A = 10 A
+
+This is the equivalent current that would produce the same combined magnetic field as the four wires. Each wire's individual direction of current matters to find the net magnetic field at a point in space, but when summing currents to find the 'enclosed' current for calculating a total magnetic field, we just add the magnitudes.",0,0.5,0,1,"The candidate correctly calculates the net enclosed current as 10 A, but incorrectly states that enclosing current is found by just adding magnitudes, which contradicts the proper signed sum.",nemotron-3-super-120b-a12b,
+qbc4f538011c7,PS2-4,,applied,1,Two electrons are 1 picometer away from one another. How many orders of magnitude less is the effect of the force from gravity compared to electrostatic force?,The electrostatic force is of the order of 10^-4 while gravity is on the order of 10^-47. Gravity is negligible with subatomic particles.,"To answer this, we need to understand the forces at play: gravity and electrostatic force.
+
+The force of gravity (F_gravity) between two masses (m) can be calculated using Newton's law of universal gravitation:
+\[ F_{gravity} = \frac{G \cdot m1 \cdot m2}{r^2} \]
+where G is the gravitational constant (approximately \(6.674 \times 10^{-11} \, \text{Nm}^2/\text{kg}^2\)), m1 and m2 are the masses of the objects, and r is the distance between them.
+
+For electrons, we use their masses (approximately \(9.11 \times 10^{-31}\, \text{kg}\) each) and distance (1 picometer = \(1 \times 10^{-12}\, \text{m}\)). The force of gravity between two electrons would thus be:
+
+\[ F_{gravity,elec} = \frac{(6.674 \times 10^{-11}) \cdot (9.11 \times 10^{-31})^2}{(1 \times 10^{-12})^2} \, (\text{N}) \]
+
+For the electrostatic force (F_electrostatic) between two charges (q), Coulomb's law is used:
+\[ F_{electrostatic} = \frac{k_e \cdot q1 \cdot q2}{r^2} \]
+where k_e is Coulomb's constant (approximately \(8.988 \times 10^9 \, \text{Nm}^2/C^2\)), q1 and q2 are the charges of the objects, and r is the distance between them.
+
+For electrons, both have a charge (q) of approximately \(1.602 \times 10^{-19}\, \text{C}\). So, the force of electrostatic repulsion would be:
+
+\[ F_{electrostatic,elec} = \frac{(8.988 \times 10^9) \cdot (1.602 \times 10^{-19})^2}{(1 \times 10^{-12})^2} \, (\text{N}) \]
+
+To determine how many orders of magnitude less the gravity force is compared to electrostatic force, we calculate the ratio \(\frac{F_{electrostatic,elec}}{F_{gravity,elec}}\).
+
+#### Calculation:
+
+1. Calculate \(F_{gravity,elec}\):
+   \[ F_{gravity,elec} = \frac{(6.674 \times 10^{-11}) \cdot (9.11 \times 10^{-31})^2}{(1 \times 10^{-12})^2} \, \text{N} \approx 7.83 \times 10^{-55} \, \text{N} \]
+
+2. Calculate \(F_{electrostatic,elec}\):
+   \[ F_{electrostatic,elec} = \frac{(8.988 \times 10^9) \cdot (1.602 \times 10^{-19})^2}{(1 \times 10^{-12})^2} \, \text{N} \approx 2.31 \times 10^{-8} \, \text{N} \]
+
+3. Form the ratio:
+   \[ \frac{F_{electrostatic,elec}}{F_{gravity,elec}} = \frac{2.31 \times 10^{-8}}{7.83 \times 10^{-55}} \]
+
+4. Simplify the ratio:
+   \[ \frac{F_{electrostatic,elec}}{F_{gravity,elec}} \approx 3 \times 10^{37} \]
+
+This ratio indicates that the electrostatic force is about \(3 \times 10^{37}\) times stronger than the gravitational force between two electrons separated by 1 picometer.
+
+Thus, the effect of the electrostatic force is approximately \(3 \times 10^{37} - 1 \approx 3 \times 10^{37}\) orders of magnitude greater than the gravitational force. 
+
+Since the question asks for ""how many orders of magnitude less"" the gravitational force effect is, we express this as positively: Gravity is less by about \(3 \times 10^{37}\) orders of magnitude. 
+
+This resultant magnitude difference clearly shows the dominance of electrostatic interactions at atomic and subatomic scales compared to gravitational interactions.",0,0.0,0,1,"The candidate's numerical calculations for both gravitational and electrostatic forces are incorrect, leading to an erroneous ratio (~10^37) instead of the correct ~10^42‑10^43 difference.",nemotron-3-super-120b-a12b,
+q7c3f77c9fc44,PS2-5,,applied,1,"You have a 0.3 m circle of 10 wires that are tightly bound together connected in parallel to a voltmeter. Inside of the circle is a bar magnet that we will assume creates a uniform magnetic field within the circle of 0.01 T. The angle between the bar magnet and the normal of the circle is 0 degrees. If the bar magent suddenly flips 180 degrees over the course of 10 ms, what will the voltmeter read?","Faraday's law tells us a change in magnetic flux within a closed loop of wire will produce an electromotive force (voltage). Faraday's law states V = -N * delta magnetic flux / delta time. The magnetic flux = B*A*cos(theta). A = pi*r^2 because it is a circle. So, the change in magnetic flux is written as delta magnetic flux = BAcos(0) - BAcos(pi) = BA(1 - - 1) = 2BA. Plugging this into Faraday's law gives us V = -N * 2BA / delta t. Solving with our known values gives us -5.655 V.","The scenario described involves Faraday's Law of Electromagnetic Induction, which states that a changing magnetic field through a loop induces an electromotive force (EMF) in the loop.
+
+Here, the magnetic field is 0.01 T, the area enclosed by the wire loop is A = πr² = π(0.3 m)² ≈ 0.283 m², and the time interval over which the magnetic field changes is 10 ms or 10 x 10^-3 s.
+
+The voltage (EMF) induced in the loop (connected in parallel to the voltmeter) is given by:
+
+EMF = -N * (dΦ/dt)
+
+where N is the number of wires (10), and dΦ/dt is the rate of change of magnetic flux.
+
+Magnetic flux, Φ, is given by:
+
+Φ = B * A * cos(θ)
+
+Since the magnet flips 180 degrees, θ changes from 0 to π radians (180 degrees), resulting in cos(θ) changing from 1 to -1.
+
+Initially, Φ = B * A (since cos(0) = 1), and finally, Φ = -B * A (since cos(π) = -1).
+
+The rate of change of magnetic flux (dΦ/dt) is:
+
+dΦ/dt = -B * A * d(cos(θ))/dt
+
+given that θ changes from 0 to π over 10 ms, d(cos(θ))/dt = π / (10 x 10^-3 s) = 314 s^-1.
+
+Plugging in the values,
+
+dΦ/dt = -0.01 T * 0.283 m² * 314 s^-1 = -0.74372 V/s
+
+So, the induced EMF is:
+
+EMF = -10 * (-0.74372 V/s) = 7.4372 V
+
+The negative sign indicates the direction of the induced EMF according to Lenz's Law, but the absolute value is what the voltmeter would read.
+
+Keep in mind that this is a simplified model making assumptions such as the magnetic field is uniform and the magnet's orientation changes uniformly over time. Real-world scenarios might involve additional complexities.
+
+Therefore, the voltmeter would read approximately 7.44 V.",0,0.5,0,1,"The candidate correctly applies Faraday's law and identifies the flux change but incorrectly computes the rate of change of flux, resulting in an incorrect voltage magnitude.",nemotron-3-super-120b-a12b,
+q95dc3c1075b1,PS2-5,,applied,1,"You want to know what the magnetic field is on the inside of a wire. If you have a wire with a radius of 0.1 m and a uniform current of 3 A, what is the magnetic field at 0.05m in the wire?","Using ratios, we can figure out that a 0.05 m radius circle is 1/4 the area of a 0.1 m radius circle. Because the wire has a uniform current, the ratio of current in the wire is the same as the ratio of the circles. 1/4 of 3 A is 0.75 A. Now using Ampere's law, we get B = mu naught * 0.75 A / 2 * pi * 0.05m which gives us 2.96*10^-5 T.","To determine the magnetic field inside a wire, we can use Ampere’s Law, which relates the magnetic field to the current flowing through a closed loop. Ampere's Law is expressed as:
+
+\[ \oint \mathbf{B} \cdot d\mathbf{l} = \mu_0 I \]
+
+where:
+- \( \mathbf{B} \) is the magnetic field,
+- \( d\mathbf{l} \) is an infinitesimal vector along the loop,
+- \( \mu_0 \) is the permeability of free space (\(4\pi \times 10^{-7} \) T·m/A),
+- \( I \) is the current enclosed by the loop.
+
+For a long, straight wire, the magnetic field at a distance r from the wire axis (which, in this case, is 0.05 m from the center if we are looking inside at that radius) is given by:
+
+\[ B = \frac{\mu_0 I}{2\pi r} \]
+
+Here, substituting the values given:
+- \( I = 3 \) A (amperes)
+- \( r = 0.05 \) m (meters)
+- \( \mu_0 = 4\pi \times 10^{-7} \) T·m/A
+
+The calculation is as follows:
+
+\[ B = \frac{4\pi \times 10^{-7} \, \text{T}\cdot\text{m/A} \times 3 \, \text{A}}{2\pi \times 0.05 \, \text{m}} \]
+
+Simplify:
+
+1. Cancel \(2\pi\) in the numerator and denominator:
+   \[ B = \frac{4\pi \times 10^{-7} \times 3}{\pi \times 0.05} \]
+
+2. Cancel \(\pi\):
+   \[ B = \frac{4 \times 10^{-7} \times 3}{0.05} \]
+
+3. Multiply out:
+   \[ B = \frac{12 \times 10^{-7}}{0.05} \]
+
+4. Do the division:
+   \[ B = 0.24 \times 10^{-7} \, \text{T} \]
+
+5. Simplify to standard form:
+   \[ B = 0.24 \times 10^{-6} \, \text{T} \]
+
+So, the magnetic field at a radius of 0.05 m inside the wire is \(0.24 \times 10^{-6}\) T or 0.24 microtesla (µT).",0,0.0,0,1,"The candidate used the total current instead of the fraction enclosed by the radius and made arithmetic errors, yielding a magnetic field that is incorrect by orders of magnitude compared to the correct value.",nemotron-3-super-120b-a12b,

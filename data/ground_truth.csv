@@ -1,0 +1,104 @@
+Standard,NGSS Standard,Qtype,Question,Answer
+PS2-1,"Analyze data to support the claim that Newton’s second law of motion describes the mathematical relationship among the net force on a macroscopic object, its mass, and its acceleration.",vocab,What formula can be used to calculate the acceleration of free fall of an object?,Weight/Gravitational force divided by mass
+PS2-1,,vocab,What properties of an object can be changed when a force acts on it?,"Motion (speed and direction), shape, and size"
+PS2-1,,vocab,"Which statement about acceleration is correct?
+1. acceleration is the changing speed of an object
+2. acceleration is the force acting on an object divided by the distance in one second
+3. acceleration is the distance an object travels in one second
+4. acceleration is the force acting on an object when it is near to the Earth ","The correct statement is number 1, statement 2 is incorrect as Acceleration is related to force through Newton's Second Law (a=F/m), not force divided by distance. Statement 3 is incorrect as it describes speed, not acceleration. Statement 4 is incorrect as this confuses acceleration with gravity or gravitational force."
+PS2-1,,conceptual," An object has a velocity v, acceleration a, and is acted on by a force F. Which quantities must be in the same direction? ","F and a must be in the same direction. According to Newton's second law, force is proportional to acceleration so they are always in the same direction. "
+PS2-1,,conceptual,How is the relationship between mass and acceleration in a constant force?,"Mass is inversely proportional to the acceleration so when the object is two times heavier, the acceleration will decrease half in case the resultant force stays the same"
+PS2-1,,conceptual,Two forces of 200 N and 100 N act on an object to the right. The frictional force acting on the object is 50 N to the left. What is the resultant force acting on the object?,"Force is a vector quantity so direction matters. Forces going to the same direction with the object can be valued as positive magnitude, and friction is one of resistive force so the magnitude will be negative. Therefore, the resultant force will be 200+100-50 =250 N."
+PS2-1,,applied,A block of mass 8 kg is pulled across a rough surface by a 64 N force. Force X also acts on the block but in opposite direction. The acceleration of the block is 4 m/s2. What is the magnitude of X?,"Use 2nd Newton Law. Resultant Force equals to mass multiplied by acceleration. Let's find the resultant force first. Sigma F = m x a = 8 x 4 = 32 N. 
+Sigma F = F - X  so X = F - sigma F 
+X = 64 - 32 = 32 N, the magnitude of X is 32 N"
+PS2-1,,applied,An object of mass 5 kg has a weight of 30 N on planet P. What is the gravitational field strength of Planet P?,"Gravitational field strength = g which is the same as gravitational acceleration. 
+Use the formula Weight = mass x gravity
+so g = W/ m = 30 / 5 = 6 m/s2"
+PS2-1,,applied,An athlete accelerates a 6 kg metal ball in a straight line. The ball moves from rest to a speed of 10 m/s in a distance of 15 m. What is the average resultant force on the metal ball? ,"The ball starts from rest and reaches a speed of 10 m/s over a distance of 15 m. First, we find its acceleration using the equation:
+
+v2=u2+2asv^2 = u^2 + 2asv2=u2+2as
+
+where:
+
+u=0u = 0u=0 m/s (initial speed),
+v=10v = 10v=10 m/s (final speed),
+s=15s = 15s=15 m (distance),
+aaa = acceleration.
+
+Substituting the values and a is 3.33 m/s2
+use Newton's Second Law
+F=ma 
+F=6×3.33 =19.98 = 20 N
+the average resultant force acting on the metal ball is 20 N."
+PS2-1,,applied,A car of mass 500 kg has a horizontal force driving force of 3000 N acting on it. It has a forward horizontal acceleration of 3 m/s2. What is the resistive force acting horizontally?,"first find the resultant force (sigma F)
+sigma F = mass x acceleration = 500 x 3 = 1,500 N
+Find the resistive force
+Sigma F = Driving Force - Resistive Force
+Resistive Force = Driving Force - Sigma F = 3,000 - 1,500 = 1,500 N
+so the resistive force is 1,500 N"
+PS2-2,Use mathematical representations to support the claim that the total momentum of a system of objects is conserved when there is no net force on the system.,vocab,What is momentum?,Momentum is a measure of how difficult it is to stop a moving object. It is the product of an object's mass and velocity. 
+PS2-2,,vocab,What is the unit of momentum?,Unit of momentum can be kgm/s or Ns
+PS2-2,,vocab,What is the principle of conservation of momentum?,The total momentum of two bodies after collision is equal to their total momentum before collision
+PS2-2,,conceptual,"According to Newton's Second Law, how is the resultant force on an object related to its momentum?","According to Newton's Second Law, the resultant force acting on an object is equal or proportional to the rate of change of the object's momentum and acts in the same direction as the change in momentum. "
+PS2-2,,conceptual,"In an inelastic collision where no external forces act on the system, is momentum conserved? is kinetic energy conserved? ","In an inelastic collision with no external forces, momentum is conserved, but kinetic energy is not conserved. Momentum remains constant because there is no external force acting on the system."
+PS2-2,,conceptual,A car starts from rest and gains momentum as it moves. What does the slope of a momentum-time graph represent?,The slope of a momentum-time graph represents the resultant force acting on the car. This is because force is equal to the rate of change of momentum.
+PS2-2,,applied,"Two balls with the same mass, A and B, move toward each other along a straight line. Ball A moves to the right at 8 m/s, and Ball B moves to the left at 20 m/s. The balls undergo a perfectly elastic head-on collision. After the collision, Ball B moves to the right at 10 m/s. Determine the speed and direction of Ball A after the collision. ","Take motion to the right as positive.
+Before collision:
+
+Velocity of Ball A, uA=+8 m/s
+Velocity of Ball B, uB= -20 m/s
+
+For a perfectly elastic collision, the relative speed of approach equals the relative speed of separation:
+uA-uB=−(vA-vB)
+
+Substitute the values:
+so the uA = -18 m/s
+The negative sign indicates that Ball A moves to the left."
+PS2-2,,applied,"A truck with a mass of 25,000 kg is acted on by a constant resultant force. The truct accelerates from 8 m/s to 28 m/s in 250 s. Calculate the change in momentum of the truck!","Change in momentum = mass multiplied by the change of speed
+delta p = m x (v-u)
+delta p = 25,000 x (28-8)
+delta p = 500,000 kg m/s
+so the change in momentum is 500,000 kgm/s"
+PS2-2,,applied,"A molecule of mass m moves horizontally with a velocity u toward a vertical wall. After colliding with the wall, the molecule rebounds in the opposite direction with the same speed. What is the change in momentum of the molecule?","The molecule's momentum changes because it rebounds in the opposite direction after hitting the wall.
+Initially, the momentum is mu. After the collision, the momentum is -mu because the speed is unchanged but the direction is reversed. Therefore, the change in momentum is:
+delta p= -mu - mu= -2mu
+The change in momentum is -2mu. The negative sign indicates that the change is opposite to the molecule's original direction of motion."
+PS2-2,,applied,"Two railway trucks of masses m and 3m are moving toward each other in opposite directions with speeds 2v and v, respectively. The trucks collide and stick together. What is the speed of the combined trucks after the collision?","Since the trucks stick together, momentum is conserved.
+(m)(2v)+(3m)(-v)=2mv-3mv= -mv
+The combined mass after the collision is:
+m+3m=4m
+Using conservation of momentum:
+4mV= -mv
+The negative sign indicates the direction of the 3m truck. Therefore, the speed of the combined trucks is:
+v/4"
+PS2-3,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",vocab,How are impulse and momentum related?,Impulse is equal to the change in momentum of an object.
+PS2-3,,vocab,What is the difference between elastic and inelastic collisions?,An elastic collision is a collision in which both momentum and kinetic energy are conserved. An inelastic collision is a collision in which momentum is conserved but some kinetic energy is transformed into other forms of energy.
+PS2-3,,vocab,What is the formula of impulse?,"Force multiplied by time, or the change of momentum"
+PS2-3,,conceptual,How can a smaller force produce the same change in momentum as a larger force?,"Impulse depends on both force and the length of time the force acts. Therefore, a small force acting for a long time can generate the same change in momentum as a large force acting for a short time."
+PS2-3,,conceptual,"When dropped from the same height, a ball that rebounds more receives a smaller impulse. is this true or false?",False because a higher rebound corresponds to a greater change in momentum and impulse equals to the change in momentum
+PS2-3,,conceptual,Why are padded dashboards safer than non-padded dashboards during a car collision?,"A padded dashboard makes a collision safer by increasing the time of impact. Since the same change in momentum occurs over a longer period, the force on the passenger is reduced, decreasing the likelihood of injury."
+PS2-3,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",applied,"A 62kg human is in a car crash. They were not wearing a seatbelt and was driving at 40km/hr until 10 ms later they were completely still. If the driver was wearing their seatbelt, and they took 100ms to come to a complete stop, what is the difference in force the driver experiences between the two scenarios?","A 62 kg human moving at 40km/hr has a momentum of 688.82 kg*m/s. F = the change in momentum over the change in time. p initial = 688.82 kg*m/s and p final = 0, so delta p = p initial. In the scenario where the driver was not wearing a seatbelt, F = 688.82 kg*m/s / 10 ms = 68,882 N. With a seatbelt, the driver experiences F = 688.82 kg*m/s / 100 ms = 6,888.2 N. The difference being ~62,000 N. For reference, a human bone breaks at ~4,000 N."
+PS2-3,,applied,"On a pool table, a 170g cue ball is hit and moving at 6 m/s. It collides with the 170g 8 ball. After the collision, the cue ball rolls backward towards the player at 0.6 m/s. How fast is the 8 ball moving?","The momentum in the system must be conserved. Before the collision, the momentum of the cue ball is (0.17kg)*(6 m/s) and the momentum of the 8 ball is 0. After the collision, the momentum of the cue ball is (0.17kg)*(-0.6 m/s) and the momentum of the 8 ball is (0.17kg)*(v). We can cancel out the mass in all terms leaving 6 m/s = -0.6 m/s + v giving us a final v of 6.6 m/s."
+PS2-3,,applied,"A meteor with a mass of 500,000 kg is moving towards Earth at a speed of 3,000 m/s. Earth has developed rockets meant to collide with the meteor and slow it down. If the rockets have a mass of 100kg each and move at a speed of 40,000 m/s, how many rockets will Earth need to send to make the meteor stop moving? Assume this is an elastic collision where all bodies stop moving post collision.","We can describe the momentum of the meteor as MV where M is 500,000 kg and V is 3,000 m/s giving us a total momentum of 1.5x10^9 kg*m/s. Every rocket has a total momentum of 100kg*40,000 m/s = 4x10^6 kg*m/s prior to colliding with the meteor. Each rocket is subtracting their momentum from the meteors total momentum, so to figure out how many rockets are needed, we set up the following equation: MV - n(mv) = 0. Solving for n, we get n = MV/mv = 375 rockets."
+PS2-3,,applied,"An object with a mass of 3m and a velocity of 5 m/s collides with an object of mass m and a velocity of -1 m/s. If this is a perfectly inelastic collision, what is the velocity of the resulting object(s)?","In a perfectly inelastic collision, the objects masses combine after the collision. This leaves us with the following equation: 3m * 5m/s - 1m * 1m/s = 4m * v => 15m m/s - 1m m/s = 4m * v => 14m m/s = 4m * v => v = 3.5 m/s."
+PS2-4,Use mathematical representations of Newton’s Law of Gravitation and Coulomb’s Law to describe and predict the gravitational and electrostatic forces between objects.,vocab,What is the standard unit of mass?,Kilograms
+PS2-4,,vocab,What does it mean when an object has neutral charge?,The object has an equal amount of positive and negative charge.
+PS2-4,,vocab,What does electrostatic mean?,The word electrostatic can be split up into two parts. Electro means we are looking at charged objects and static means we are looking at a snapshot in time. So electrostatic is the study of physics where we have charged objects that are not moving.
+PS2-4,,conceptual,"Is Coulomb's constant always constant? If not, give an example of when it could change.","Coulomb's constant depends on epsilon. Epsilon changes based on the medium in which the two charges exist, for example in water versus air."
+PS2-4,,conceptual,How would you describe the net charge of an object that is gaining electrons?,The object is becoming more negatively charged.
+PS2-4,,conceptual,"In a conductive sphere, why does all of the charge rest on the surface?","Like charge repels one another, so if a sphere is charged one way or the other, that charge wants to get far away from one another. In a conductive material, charge is free to move around; therefore, all of the charge goes to the surface because it is the furthest they can get to move away from one another."
+PS2-4,,applied,Show how Newton's Law of Gravitation on Earth simplifies to F = mg where g is approximately 9.81 m/s^2. Assume the mass of the Earth is approximately 5.97e24 kg and the distance from Earth's center to its surface is 6.371e3 m. ,Newton's Gravitational Constant G * the mass of the Earth / the distance from Earth's center to its surface squared yields g = 9.81 m/s^2.
+PS2-4,,applied,What is Earth's acceleration towards a human who has a mass of 62 kg? Assume the mass of the Earth is approximately 5.97e24 kg and the distance from Earth's center to its surface is 6.371e3 m. ,"Newton's second law tells us that all actions have an equal and opposite reaction which means the force on the Earth from the human is the same as the force on the human from the earth. Using F = ma for both, we can set the two equal to one another yielding ma = MA, where m is the mass of the human, a is the acceleration of the human towards the Earth, M is the mass of the Earth, and A is the acceleration of the Earth towards the human. a is equal to 9.81 m/s^2 which is known or can be solved with Newton's Law of Gravitation. The two masses are known. Plugging in all of our values gives us an acceleration of A = 1.019x10-22"
+PS2-4,,applied,Two electrons are 1 picometer away from one another. How many orders of magnitude less is the effect of the force from gravity compared to electrostatic force?,The electrostatic force is of the order of 10^-4 while gravity is on the order of 10^-47. Gravity is negligible with subatomic particles.
+PS2-4,,applied,What is the acceleration of an electron that is 1 mm away from another electron?,"Using Coulomb's law and equating it to ma we get ma = k(q^2)/(r^2). Solving for a with known constants and values, we get 253x10^6 m/s^2."
+PS2-5,Plan and conduct an investigation to provide evidence that an electric current can produce a magnetic field and that a changing magnetic field can produce an electric current.,vocab,What does ferromagnetic mean?,"Ferromagnetic materials strongly align themselves with magnetic fields. Additionally, they will continue to be magnetized even after the external magnetic field is removed."
+PS2-5,,vocab,What does magnetic flux mean?,Magnetic flux is the proportion of the magnetic field that travels orthogonally through an area. 
+PS2-5,,vocab,What does drift velocity refer to?,Drift velocity refers to the speed particles physically move through a wire.
+PS2-5,,conceptual,What will happen to an electron travelling through a magnetic field?,The electron will begin to experience a force in the direction of the cross product between the electron's velocity and the magnetic field.
+PS2-5,,conceptual,"If there are two wires a little bit apart from one another, and you flip a switch that sends current through the wires in the same direction, what will happen?","Both of the wires will begin to emit a magnetic field, and because we know moving charge aka current in a magnetic field feels a force, both of the wires will begin to move towards each other."
+PS2-5,,conceptual,How can you increase the amount of voltage received by a closed loop of wire in a magnetic field?,"Increase the number of wires in the loop, increase the strength of the magnetic field, increase the area of the loop, change the direction of the magnetic field, decrease the intervals that the flux changes."
+PS2-5,,applied,"You have a 0.3 m circle of 10 wires that are tightly bound together connected in parallel to a voltmeter. Inside of the circle is a bar magnet that we will assume creates a uniform magnetic field within the circle of 0.01 T. The angle between the bar magnet and the normal of the circle is 0 degrees. If the bar magent suddenly flips 180 degrees over the course of 10 ms, what will the voltmeter read? ","Faraday's law tells us a change in magnetic flux within a closed loop of wire will produce an electromotive force (voltage). Faraday's law states V = -N * delta magnetic flux / delta time. The magnetic flux = B*A*cos(theta). A = pi*r^2 because it is a circle. So, the change in magnetic flux is written as delta magnetic flux = BAcos(0) - BAcos(pi) = BA(1 - - 1) = 2BA. Plugging this into Faraday's law gives us V = -N * 2BA / delta t. Solving with our known values gives us -5.655 V."
+PS2-5,,applied,A long straight wire is carrying 0.5 A of current. What is the magnitude of its magnetic field 1 meter away?,"Ampere's law gives us B*circumference = mu naught * I enclosed. The circumference of the circle at 1 m is 2 pi meters. This equation gives us B = mu naught * I enclosed / 2 pi. Plugging in known values, we get 1x10^-7 T."
+PS2-5,,applied,"You want to know what the magnetic field is on the inside of a wire. If you have a wire with a radius of 0.1 m and a uniform current of 3 A, what is the magnetic field at 0.05m in the wire?","Using ratios, we can figure out that a 0.05 m radius circle is 1/4 the area of a 0.1 m radius circle. Because the wire has a uniform current, the ratio of current in the wire is the same as the ratio of the circles. 1/4 of 3 A is 0.75 A. Now using Ampere's law, we get B = mu naught * 0.75 A / 2 * pi * 0.05m which gives us 2.96*10^-5 T."
+PS2-5,,applied,"4 wires are bundled together. 3 of the wires have a positive current of 4 A each, while the last wire has a current of -2A. What is the enclosed current if you wanted to find a magnetic field that surrounded all 4 wires?",The 3 wires with positive current are added together to yield a current of 12 A. The wire with a negative current is subracted from the total yielding 10 A overall.

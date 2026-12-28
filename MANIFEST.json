@@ -1,0 +1,110 @@
+{
+  "set": "initial-set",
+  "description": "50 annotated physics questions (PS2-1..PS2-5), 7 models x 1 run, judged by nemotron-3-super-120b-a12b under the master eval_judge_* schema.",
+  "frozen_at": "2026-11-12T09:47:45",
+  "config_used": "results/_runs/env.redacted",
+  "ground_truth": {
+    "n_questions": 50,
+    "by_standard": {
+      "PS2-1": 10,
+      "PS2-2": 10,
+      "PS2-3": 10,
+      "PS2-4": 10,
+      "PS2-5": 10
+    },
+    "by_qtype": {
+      "applied": 20,
+      "conceptual": 15,
+      "vocab": 15
+    },
+    "n_ngss_standard_blank": 44,
+    "question_ids": [
+      "q852430a35d12",
+      "qbe9a8c286e8d",
+      "qb794b349f0fe",
+      "q7e1ec5cb710d",
+      "qe36937b1a637",
+      "q90e2ad278bed",
+      "qf77ac103453f",
+      "qabc34019c04f",
+      "qee4cf76f9db5",
+      "q4562d8c3e360",
+      "q749651fe7c8f",
+      "qc8ca58da66b7",
+      "q1d0d3cd681e5",
+      "q8882d1851efd",
+      "qfe57c6989cd7",
+      "q444a3f332a30",
+      "qce9f2da116f3",
+      "q0680c734ca1f",
+      "qefa16ea8164c",
+      "qa85398d6a7b7",
+      "q98aad46f10fc",
+      "qbdc0a6b20f2d",
+      "qaf18f05d0206",
+      "qfa97cfbc6890",
+      "q1f87201a9475",
+      "qdfe2162403d4",
+      "qb9f884d39535",
+      "q33b70dc73fb5",
+      "q24b2f85709a7",
+      "qb2895bbbb4c9",
+      "qb25734bf35b8",
+      "q80a388cb9c4d",
+      "qb1d094e1041f",
+      "qa02961180e18",
+      "q9c659c4dedea",
+      "qf213d0f93b70",
+      "q01719092a9af",
+      "q0fd8ae9abfe9",
+      "qbc4f538011c7",
+      "q38d09cf58555",
+      "q3d7dba3b2cd4",
+      "q4d419c5acbf7",
+      "q10efdf91aabf",
+      "qe8ed081523d6",
+      "q332ce2bc6a17",
+      "q25d2122d6a01",
+      "q7c3f77c9fc44",
+      "q19866db0b279",
+      "q95dc3c1075b1",
+      "q6214938b875c"
+    ]
+  },
+  "results": {
+    "models": [
+      "gemma-3-27b-it",
+      "gemma-4-31b-it",
+      "gpt-oss-120b",
+      "gpt-oss-20b",
+      "granite-3.3-8b-instruct",
+      "llama-3.3-70b-instruct",
+      "nemotron-3-nano-30b-a3b"
+    ],
+    "judge_models": [
+      "nemotron-3-super-120b-a12b"
+    ],
+    "runs": [
+      "1"
+    ],
+    "response_rows": {
+      "gemma-3-27b-it": 50,
+      "gemma-4-31b-it": 50,
+      "gpt-oss-120b": 50,
+      "gpt-oss-20b": 50,
+      "granite-3.3-8b-instruct": 50,
+      "llama-3.3-70b-instruct": 50,
+      "nemotron-3-nano-30b-a3b": 50
+    },
+    "judged_rows": {
+      "gemma-3-27b-it": 50,
+      "gemma-4-31b-it": 50,
+      "gpt-oss-120b": 50,
+      "gpt-oss-20b": 50,
+      "granite-3.3-8b-instruct": 50,
+      "llama-3.3-70b-instruct": 50,
+      "nemotron-3-nano-30b-a3b": 50
+    },
+    "judged_rows_not_in_ground_truth": {}
+  }
+}

@@ -1,0 +1,997 @@
+question_id,standard,ngss_standard,qtype,run,response,model_id,model_label,finish_reason,is_error,error,latency_s,prompt_tokens,completion_tokens,reasoning_tokens,total_tokens
+qb794b349f0fe,PS2-1,,vocab,1,"**1. acceleration is the changing speed of an object**
+
+More precisely, acceleration is the rate of change of velocity:  
+
+\[
+a = \frac{\Delta v}{\Delta t}\qquad \text{(units: m s}^{-2}\text{)}
+\]
+
+It can result from a change in the magnitude of speed, a change in direction, or both.",gpt-oss-120b,gpt-oss-120b,stop,0,,3.8,204,315,0,519
+q7e1ec5cb710d,PS2-1,,conceptual,1,"Because Newton’s second law states  
+
+\[
+\mathbf{F}=m\,\mathbf{a},
+\]
+
+the force \(\mathbf{F}\) and the acceleration \(\mathbf{a}\) are always parallel (point in the same direction, with the sign taken into account). The velocity \(\mathbf{v}\) need not be aligned with either; it can be in the same direction, opposite, or at some angle, depending on the motion.  
+
+**Thus, the quantities that must be in the same direction are the force \(\mathbf{F}\) and the acceleration \(\mathbf{a}\).**",gpt-oss-120b,gpt-oss-120b,stop,0,,3.813,166,317,0,483
+q852430a35d12,PS2-1,"Analyze data to support the claim that Newton’s second law of motion describes the mathematical relationship among the net force on a macroscopic object, its mass, and its acceleration.",vocab,1,"The acceleration of free fall is the gravitational acceleration **g**. Near Earth’s surface it is essentially constant:
+
+\[
+a_{\text{free fall}} = g \approx 9.81\ \text{m·s}^{-2}
+\]
+
+More generally, at a distance \(r\) from the centre of a spherical body of mass \(M\),
+
+\[
+a_{\text{free fall}} = g(r)=\frac{GM}{r^{2}}
+\]
+
+where \(G = 6.674\times10^{-11}\ \text{N·m}^2\!\!/\text{kg}^2\) is the universal gravitational constant. For objects close to Earth’s surface, \(r\) ≈ Earth's radius, giving the familiar value \(g\approx9.81\ \text{m·s}^{-2}\).",gpt-oss-120b,gpt-oss-120b,stop,0,,3.867,154,322,0,476
+q90e2ad278bed,PS2-1,,conceptual,1,"The net force is the sum of the forces to the right minus the force to the left:
+
+\[
+F_{\text{net}} = (200\;\text{N} + 100\;\text{N}) - 50\;\text{N}
+               = 300\;\text{N} - 50\;\text{N}
+               = 250\;\text{N}
+\]
+
+**Resultant force:** \(250\ \text{N}\) directed to the right.",gpt-oss-120b,gpt-oss-120b,stop,0,,1.607,182,171,0,353
+qe36937b1a637,PS2-1,,conceptual,1,"For a constant net force **F**, Newton’s second law states  
+
+\[
+\mathbf{F}=m\mathbf{a}\;,
+\]
+
+so the magnitude of the acceleration is  
+
+\[
+a=\frac{F}{m}.
+\]
+
+- **Force (F)** is measured in newtons (N), where 1 N = 1 kg·m s⁻².  
+- **Mass (m)** is measured in kilograms (kg).  
+- **Acceleration (a)** is measured in metres per second squared (m s⁻²).
+
+Thus, with the force held fixed, acceleration is inversely proportional to mass: doubling the mass halves the acceleration, halving the mass doubles the acceleration. This relationship holds as long as the force remains constant and the motion is in an inertial frame.",gpt-oss-120b,gpt-oss-120b,stop,0,,2.275,151,250,0,401
+qf77ac103453f,PS2-1,,applied,1,"Using Newton’s second law in the forward direction  
+
+\[
+\sum F = ma \quad\Rightarrow\quad 64\ \text{N} - X = (8\ \text{kg})(4\ \text{m/s}^2)=32\ \text{N}
+\]
+
+Solve for \(X\):
+
+\[
+X = 64\ \text{N} - 32\ \text{N}= 32\ \text{N}
+\]
+
+\[
+\boxed{X = 32\ \text{N}}
+\]",gpt-oss-120b,gpt-oss-120b,stop,0,,2.396,189,265,0,454
+qbe9a8c286e8d,PS2-1,,vocab,1,"When a net external force acts on a body it can alter several physical quantities:
+
+| Property that can change | How the force changes it | Typical unit |
+|--------------------------|--------------------------|--------------|
+| **Linear momentum** \( \mathbf p = m\mathbf v \) | \( \displaystyle \Delta\mathbf p = \int \mathbf F\,dt \) (impulse) | kg·m s⁻¹ |
+| **Velocity (speed & direction)** | \( \displaystyle \mathbf a = \frac{\mathbf F}{m} \Rightarrow \mathbf v(t)=\mathbf v_0+\int\mathbf a\,dt \) | m s⁻¹ |
+| **Acceleration** | Directly \( \mathbf a = \mathbf F/m \) | m s⁻² |
+| **Kinetic energy** \( K=\tfrac12 mv^2 \) | \( \Delta K = \int \mathbf F\!\cdot d\mathbf s \) (work) | J |
+| **Angular momentum** \( \mathbf L = \mathbf r\times\mathbf p \) | \( \displaystyle \Delta\mathbf L = \int \boldsymbol{\tau}\,dt \) where \( \boldsymbol{\tau}= \mathbf r\times\mathbf F \) | kg·m² s⁻¹ |
+| **Angular velocity** | \( \boldsymbol{\alpha}= \boldsymbol{\tau}/I \) → change in rotation rate | rad s⁻¹ |
+| **Shape / dimensions (deformation)** | Stress \( \sigma = F/A \) produces strain \( \epsilon \) via material’s elastic modulus \(E\); large forces cause permanent plastic deformation | Pa (stress), dimensionless (strain) |
+| **Internal (thermal) energy** | Work of a non‑conservative force can be dissipated as heat, raising temperature | J (or K for temperature change) |
+| **Potential energy stored elastically** | \( U = \tfrac12 k x^2 \) for a spring; force does work compressing or stretching it | J |
+
+In summary, a net force can change an object’s **linear and angular motion** (velocity, momentum, kinetic energy, angular velocity, angular momentum), **its acceleration**, and, if the material yields, its **shape, internal energy, and stored elastic potential**. The specific change depends on the magnitude, direction, point of application, and duration of the force.",gpt-oss-120b,gpt-oss-120b,stop,0,,6.892,153,721,0,874
+qabc34019c04f,PS2-1,,applied,1,"The gravitational field strength \(g\) is the weight per unit mass:
+
+\[
+g = \frac{W}{m} = \frac{30\ \text{N}}{5\ \text{kg}} = 6\ \frac{\text{N}}{\text{kg}} = 6\ \text{m/s}^2.
+\]
+
+So the field strength on planet P is **6 N kg⁻¹ (6 m s⁻²).**",gpt-oss-120b,gpt-oss-120b,stop,0,,1.624,166,170,0,336
+qc8ca58da66b7,PS2-2,,vocab,1,"Momentum is defined as \(p = mv\), where \(m\) is mass (kilograms, kg) and \(v\) is velocity (meters per second, m s\(^{-1}\)).  
+
+\[
+\text{Unit of }p = \text{kg} \times \text{m s}^{-1}= \text{kg·m/s}
+\]
+
+Since \(1\;\text{N}=1\;\text{kg·m/s}^{2}\), the momentum unit can also be expressed as newton‑seconds (N·s).",gpt-oss-120b,gpt-oss-120b,stop,0,,1.66,145,187,0,332
+q749651fe7c8f,PS2-2,Use mathematical representations to support the claim that the total momentum of a system of objects is conserved when there is no net force on the system.,vocab,1,"Momentum (usually denoted **p**) is a vector quantity that measures the amount of motion an object has. It is defined as the product of an object’s mass **m** and its velocity **v**:
+
+\[
+\mathbf{p}=m\mathbf{v}
+\]
+
+- **Mass (m)** is a scalar (kg).  
+- **Velocity (v)** is a vector (m s⁻¹), giving both speed and direction.  
+
+Because velocity is a vector, momentum has the same direction as the object's motion. The SI unit of momentum is kilogram‑metre per second (kg·m/s).
+
+Momentum is conserved in an isolated system: the total momentum before any interaction equals the total momentum after the interaction (conservation of momentum). This principle underlies collisions, explosions, and many other physical processes.",gpt-oss-120b,gpt-oss-120b,stop,0,,2.001,142,225,0,367
+q4562d8c3e360,PS2-1,,applied,1,"The net horizontal force on the car is  
+
+\[
+F_{\text{net}} = ma = (500\;\text{kg})(3\;\text{m/s}^2)=1500\;\text{N}\;(\text{forward}).
+\]
+
+The forward driving force is \(F_{\text{drive}} = 3000\;\text{N}\).  
+Let \(F_{\text{resist}}\) be the resistive force acting backward.  
+
+\[
+F_{\text{drive}} - F_{\text{resist}} = F_{\text{net}} \;\Longrightarrow\;
+F_{\text{resist}} = F_{\text{drive}} - F_{\text{net}} = 3000\;\text{N} - 1500\;\text{N}=1500\;\text{N}.
+\]
+
+**Resistive force:** \(1500\;\text{N}\) opposite to the direction of motion.",gpt-oss-120b,gpt-oss-120b,stop,0,,2.678,182,307,0,489
+qee4cf76f9db5,PS2-1,,applied,1,"The kinetic‑energy change of the ball is  
+
+\[
+\Delta K = \tfrac12 m v^{2}= \tfrac12(6\;\text{kg})(10\;\text{m/s})^{2}=300\;\text{J}.
+\]
+
+Since the force acts along the straight‑line displacement, the work done by the average resultant force \(F_{\text{avg}}\) over the distance \(d=15\;\text{m}\) is  
+
+\[
+W = F_{\text{avg}}\,d.
+\]
+
+Thus  
+
+\[
+F_{\text{avg}} = \frac{W}{d}= \frac{300\;\text{J}}{15\;\text{m}} = 20\;\text{N}.
+\]
+
+\[
+\boxed{F_{\text{avg}} = 20\ \text{N}}
+\]",gpt-oss-120b,gpt-oss-120b,stop,0,,3.458,185,415,0,600
+qfe57c6989cd7,PS2-2,,conceptual,1,"Yes.  
+
+**Momentum:** With no external forces the total linear momentum of the system is conserved at all times, even in an inelastic collision.  
+\[
+\sum_i \mathbf p_i^{\;\text{initial}}=\sum_i \mathbf p_i^{\;\text{final}}
+\]
+
+**Kinetic energy:** In an inelastic collision part of the kinetic energy is transformed into other forms (heat, deformation, sound, internal energy). Only a perfectly elastic collision leaves the total kinetic energy unchanged. Therefore,
+\[
+\sum_i \tfrac12 m_i v_i^{2}\;(\text{initial})\;>\;\sum_i \tfrac12 m_i v_i^{2}\;(\text{final})
+\]
+in a truly inelastic event (equality holds only for the elastic limit).",gpt-oss-120b,gpt-oss-120b,stop,0,,2.1,161,238,0,399
+q444a3f332a30,PS2-2,,conceptual,1,"The slope of a momentum \(p\) versus time \(t\) graph is  
+
+\[
+\text{slope}= \frac{\Delta p}{\Delta t}\; ,
+\]
+
+which, by Newton’s second law, equals the net external force acting on the object:
+
+\[
+\frac{dp}{dt}=F_{\text{net}} .
+\]
+
+So the slope of the momentum‑time graph represents the net force on the car. Its units are newtons \(\left(\text{kg·m/s}^{2}\right)\). (The sign of the slope indicates the force direction.)",gpt-oss-120b,gpt-oss-120b,stop,0,,2.012,161,221,0,382
+q1d0d3cd681e5,PS2-2,,vocab,1,"The **principle of conservation of momentum** states that for a closed (isolated) system—i.e., one on which no net external force acts—the vector sum of the momenta of all its parts remains constant in time.
+
+Mathematically  
+
+\[
+\sum_{i} \mathbf{p}_i^{\;\text{(initial)}} = \sum_{i} \mathbf{p}_i^{\;\text{(final)}},
+\qquad\text{where }\mathbf{p}_i = m_i\mathbf{v}_i
+\]
+
+and the sums run over all objects \(i\) in the system.  
+
+Because \(\mathbf{F}_{\text{net}} = \frac{d\mathbf{p}}{dt}\) (Newton’s second law), if the net external force \(\mathbf{F}_{\text{net}} = 0\) then \(\frac{d\mathbf{p}}{dt}=0\), giving a constant total momentum.
+
+Thus, in collisions, explosions, or any interaction where external forces are negligible, the total momentum before the event equals the total momentum after the event. This holds for both linear and angular momentum (the latter expressed as \(\mathbf{L}= \mathbf{r}\times\mathbf{p}\)).",gpt-oss-120b,gpt-oss-120b,stop,0,,3.536,147,363,0,510
+q8882d1851efd,PS2-2,,conceptual,1,"Newton’s second law states that the resultant (net) force **F** on a body is equal to the time rate of change of its linear momentum **p**:
+
+\[
+\boxed{\mathbf{F}= \frac{d\mathbf{p}}{dt}}
+\]
+
+where \(\mathbf{p}=m\mathbf{v}\) is the momentum (mass \(m\) times velocity \(\mathbf{v}\)).  
+
+If the mass is constant, this becomes \(\mathbf{F}=m\,\frac{d\mathbf{v}}{dt}=m\mathbf{a}\).  
+
+The units are newtons (N), since \(1\;\text{N}=1\;\text{kg·m·s}^{-2}= \text{kg·(m/s)·s}^{-1}= \text{kg·m·s}^{-2}\).",gpt-oss-120b,gpt-oss-120b,stop,0,,4.263,158,279,0,437
+q0680c734ca1f,PS2-2,,applied,1,"The momentum change is  
+
+\[
+\Delta p = m\,(v_f - v_i)= (2.5\times10^{4}\,\text{kg})(28\ \text{m/s}-8\ \text{m/s})
+          = (2.5\times10^{4}\,\text{kg})(20\ \text{m/s})
+          = 5.0\times10^{5}\ \text{kg·m/s}.
+\]
+
+So the truck’s momentum increases by \(5.0\times10^{5}\ \text{kg·m/s}\) (or N·s).",gpt-oss-120b,gpt-oss-120b,stop,0,,1.936,187,234,0,421
+qefa16ea8164c,PS2-2,,applied,1,"The initial momentum is  
+
+\[
+\mathbf p_i = m\,u\;\hat{x}
+\]
+
+and after the elastic bounce the velocity is \(-u\), so  
+
+\[
+\mathbf p_f = m(-u)\;\hat{x}= -\,m u\;\hat{x}.
+\]
+
+The change in momentum is  
+
+\[
+\Delta\mathbf p = \mathbf p_f-\mathbf p_i = -m u\;\hat{x}-m u\;\hat{x}= -2\,m u\;\hat{x}.
+\]
+
+Thus the magnitude of the change is \(2 m u\) and it is directed opposite to the molecule’s original motion. (Units: kg·m/s.)",gpt-oss-120b,gpt-oss-120b,stop,0,,2.489,183,288,0,471
+q98aad46f10fc,PS2-3,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",vocab,1,"Impulse \( \mathbf{J} \) is defined as the time‑integral of a force:
+
+\[
+\mathbf{J}= \int_{t_i}^{t_f}\mathbf{F}\,dt .
+\]
+
+The result of this integral has the same units as momentum (\(\text{N·s}= \text{kg·m/s}\)).  
+Newton’s second law in its differential form is
+
+\[
+\mathbf{F}= \frac{d\mathbf{p}}{dt},
+\]
+
+so integrating both sides over the same time interval gives
+
+\[
+\int_{t_i}^{t_f}\mathbf{F}\,dt = \int_{p_i}^{p_f} d\mathbf{p}
+\quad\Longrightarrow\quad
+\mathbf{J}= \Delta\mathbf{p}= \mathbf{p}_f-\mathbf{p}_i .
+\]
+
+Thus **impulse equals the change in linear momentum**. In scalar form for a constant (or average) force over a time \(\Delta t\),
+
+\[
+J = F_{\text{avg}}\;\Delta t = \Delta p = m\,\Delta v .
+\]
+
+So applying a force for a certain time changes an object’s momentum by exactly the amount of impulse delivered.",gpt-oss-120b,gpt-oss-120b,stop,0,,2.927,145,345,0,490
+qaf18f05d0206,PS2-3,,vocab,1,"Impulse **J** is the time‑integral of the net force acting on an object:
+
+\[
+\boxed{ \displaystyle J = \int_{t_1}^{t_2} \mathbf{F}(t)\,dt }
+\]
+
+If the force is approximately constant during the interval \(\Delta t = t_2-t_1\),
+
+\[
+J = \mathbf{F}_{\text{avg}}\,\Delta t .
+\]
+
+Impulse is also equal to the change in linear momentum:
+
+\[
+\mathbf{J}= \Delta \mathbf{p}= \mathbf{p}_2-\mathbf{p}_1 .
+\]
+
+**Units:** newton‑seconds (N·s) which are equivalent to kilogram‑meter per second (kg·m/s).",gpt-oss-120b,gpt-oss-120b,stop,0,,2.081,145,233,0,378
+qbdc0a6b20f2d,PS2-3,,vocab,1,"**Elastic collision**  
+- **Momentum:** Total linear momentum before the impact equals the total linear momentum after the impact (always true for any isolated collision).  
+- **Kinetic energy:** The total kinetic energy is also conserved.  
+- **Result:** The bodies bounce off each other with unchanged speed magnitudes (though directions may change).  
+
+Mathematically, for two particles 1 and 2:  
+
+\[
+m_1\mathbf v_{1i}+m_2\mathbf v_{2i}=m_1\mathbf v_{1f}+m_2\mathbf v_{2f}
+\]
+
+\[
+\frac12 m_1 v_{1i}^{2}+ \frac12 m_2 v_{2i}^{2}= \frac12 m_1 v_{1f}^{2}+ \frac12 m_2 v_{2f}^{2}
+\]
+
+Typical examples: collisions between billiard balls, ideal gas molecules, a rubber ball hitting a hard wall (approximately elastic).
+
+---
+
+**Inelastic collision**  
+- **Momentum:** Still conserved (same equation as above).  
+- **Kinetic energy:** Some of the initial kinetic energy is transformed into other forms (heat, sound, deformation, internal energy). The kinetic‑energy sum after the impact is **less** than before.  
+
+\[
+\frac12 m_1 v_{1i}^{2}+ \frac12 m_2 v_{2i}^{2} \;>\; \frac12 m_1 v_{1f}^{2}+ \frac12 m_2 v_{2f}^{2}
+\]
+
+- **Result:** The objects usually stick together or deform.  
+
+A special case is a **perfectly inelastic** collision, where the two bodies stick together after impact. Then the final velocities are equal:
+
+\[
+\mathbf v_f = \frac{m_1\mathbf v_{1i}+m_2\mathbf v_{2i}}{m_1+m_2}
+\]
+
+and the kinetic‑energy loss is maximal for given masses and initial velocities.
+
+Typical examples: a lump of clay hitting the floor, car crash, a bullet embedding in a block of wood.",gpt-oss-120b,gpt-oss-120b,stop,0,,4.388,149,515,0,664
+qa85398d6a7b7,PS2-2,,applied,1,"Take the direction of the \(m\)‑truck as positive.  
+
+Initial momenta  
+\[
+p_1 = m(2v)=2mv,\qquad 
+p_2 = 3m(-v)=-3mv .
+\]
+
+Total momentum before collision  
+\[
+p_{\text{tot}} = 2mv-3mv = -\,mv .
+\]
+
+The trucks stick together, so the combined mass is  
+\[
+M = m+3m = 4m .
+\]
+
+Conservation of linear momentum gives the final velocity \(V\):
+\[
+V = \frac{p_{\text{tot}}}{M}= \frac{-mv}{4m}= -\frac{v}{4}.
+\]
+
+Thus the speed of the combined trucks after the collision is  
+
+\[
+\boxed{\;v/4\;}
+\]
+
+and it moves in the direction originally taken by the heavier (3\(m\)) truck.",gpt-oss-120b,gpt-oss-120b,stop,0,,6.348,185,381,0,566
+qce9f2da116f3,PS2-2,,applied,1,"Take rightward as the positive direction.  
+
+**Momentum conservation**
+
+\[
+m(8\;\text{m/s})+m(-20\;\text{m/s})=m\,v_{A,f}+m(10\;\text{m/s})
+\]
+
+\[
+8-20=v_{A,f}+10\;\Longrightarrow\;v_{A,f}=-22\;\text{m/s}
+\]
+
+Thus after the collision ball A moves at 22 m/s opposite to its original direction, i.e. to the left. (The given speeds satisfy momentum conservation; any discrepancy with kinetic‑energy conservation would imply the collision could not be perfectly elastic.)",gpt-oss-120b,gpt-oss-120b,stop,0,,10.574,221,1353,0,1574
+q1f87201a9475,PS2-3,,conceptual,1,"**False.**  
+
+Impulse on the ball equals the change in its momentum during the impact:
+
+\[
+J = \Delta p = m\,(v_{\text{after}}-v_{\text{before}}).
+\]
+
+For a ball dropped from height \(h\),
+
+\[
+v_{\text{before}} = -\sqrt{2gh}
+\]
+
+(downward is negative).  
+If the ball rebounds with speed \(v_{\text{after}} = e\sqrt{2gh}\) upward, where \(e\) (0 ≤ e ≤ 1) is the coefficient of restitution, then
+
+\[
+J = m\big(e\sqrt{2gh}+ \sqrt{2gh}\big)= m\sqrt{2gh}\,(1+e).
+\]
+
+A larger rebound means a larger \(e\), which makes the factor \((1+e)\) larger, so the impulse **increases**, not decreases. Hence a ball that rebounds more receives a **greater** impulse.",gpt-oss-120b,gpt-oss-120b,stop,0,,3.299,161,384,0,545
+qfa97cfbc6890,PS2-3,,conceptual,1,"The change in an object’s momentum \(\Delta p\) is given by the impulse it receives:
+
+\[
+\Delta p = \int_{t_i}^{t_f} F(t)\,dt\; \equiv\; \langle F\rangle \,\Delta t .
+\]
+
+- \(F(t)\) is the instantaneous force.  
+- \(\Delta t = t_f-t_i\) is the time interval over which the force acts.  
+- \(\langle F\rangle\) is the average (or “effective”) force during that interval.
+
+Because impulse depends on the **product** of force and time, many different force–time combinations can give the same impulse, and therefore the same \(\Delta p\).
+
+If a large force \(F_{\text{large}}\) acts for a short time \(\Delta t_{\text{short}}\),
+
+\[
+\Delta p = F_{\text{large}}\,\Delta t_{\text{short}} .
+\]
+
+A smaller force \(F_{\text{small}}\) can give the same \(\Delta p\) if it acts for a proportionally longer time:
+
+\[
+\Delta p = F_{\text{small}}\,\Delta t_{\text{long}},\qquad 
+\text{with }F_{\text{small}}\,\Delta t_{\text{long}} = F_{\text{large}}\,\Delta t_{\text{short}} .
+\]
+
+**Example:**  
+A 10 N push for 0.5 s produces an impulse \(J = 10\;\text{N}\times0.5\;\text{s}=5\;\text{N·s}\).  
+A 2 N push applied for 2.5 s also gives
+
+\[
+J = 2\;\text{N}\times2.5\;\text{s}=5\;\text{N·s},
+\]
+
+so both produce the same \(\Delta p = 5\;\text{kg·m/s}\).
+
+Thus, a smaller force can produce the same change in momentum as a larger force provided it acts for a proportionally longer duration (or with a suitable time‑varying profile) so that the impulse remains equal.",gpt-oss-120b,gpt-oss-120b,stop,0,,5.224,154,541,0,695
+qdfe2162403d4,PS2-3,,conceptual,1,"When a car crashes the driver’s body continues moving until something stops it. The stop‑force is set by Newton’s second law  
+
+\[
+F = \frac{\Delta p}{\Delta t}=m\,\frac{\Delta v}{\Delta t},
+\]
+
+so for a given change in momentum (the occupant’s mass \(m\) and the speed it must be brought to zero), the average force is inversely proportional to the time \(\Delta t\) over which the stop occurs.  
+
+A padded dashboard does two things that increase \(\Delta t\) and lower the force that the occupant experiences:
+
+1. **Longer stopping distance / time** – The soft material deforms (compresses) as the head or torso presses against it. If the deformation is, say, 5 cm instead of a rigid 0.5 cm, the occupant’s head travels 10 times farther while decelerating, so the deceleration time is about 10 times longer. The average force is therefore reduced by roughly the same factor.
+
+2. **Larger contact area** – The pad spreads the impact over a larger surface. The pressure that the body feels is  
+
+\[
+P = \frac{F}{A},
+\]
+
+so if the area of contact doubles, the pressure on any point of the body is halved even if the total force were unchanged.
+
+In addition, the pad’s material absorbs kinetic energy through plastic (irreversible) deformation, converting part of the occupant’s kinetic energy into internal energy of the foam. This “energy‑absorbing” work further reduces the kinetic energy that must be removed by the body’s own deceleration.
+
+Thus a padded dashboard lowers both the peak force (by increasing \(\Delta t\)) and the peak pressure (by increasing \(A\)), making the impact less severe and reducing the risk of head, facial and neck injuries compared with a hard, non‑padded dashboard.",gpt-oss-120b,gpt-oss-120b,stop,0,,5.564,153,571,0,724
+qb2895bbbb4c9,PS2-3,,applied,1,"For a perfectly inelastic collision, linear momentum is conserved while the two bodies stick together.
+
+**Initial momentum**
+
+\[
+p_{\text{initial}} = (3m)(5\ \text{m/s}) + (m)(-1\ \text{m/s})
+                 = 15m - 1m = 14m\ \text{kg·m/s}
+\]
+
+**Total mass after sticking together**
+
+\[
+M = 3m + m = 4m
+\]
+
+**Resulting velocity**
+
+\[
+v = \frac{p_{\text{initial}}}{M} = \frac{14m}{4m} = 3.5\ \text{m/s}
+\]
+
+So the combined object moves with a speed of **\(3.5\ \text{m/s}\)** in the original direction of the 5 m/s object.",gpt-oss-120b,gpt-oss-120b,stop,0,,4.682,191,356,0,547
+q33b70dc73fb5,PS2-3,,applied,1,"Using conservation of linear momentum (no external horizontal forces),
+
+\[
+m_1 v_{1i}+m_2 v_{2i}=m_1 v_{1f}+m_2 v_{2f}.
+\]
+
+Take the original direction of the cue ball as positive.
+
+- \(m_1 = m_2 = 0.170\ \text{kg}\)
+- \(v_{1i}=+6.0\ \text{m/s}\)
+- \(v_{2i}=0\) (the 8‑ball is initially at rest)
+- \(v_{1f}= -0.6\ \text{m/s}\) (backward)
+
+Plug in:
+
+\[
+0.170(6.0) + 0 = 0.170(-0.6) + 0.170\,v_{2f}.
+\]
+
+\[
+1.02 = -0.102 + 0.170\,v_{2f}
+\]
+
+\[
+1.122 = 0.170\,v_{2f}
+\]
+
+\[
+v_{2f}= \frac{1.122}{0.170}=6.6\ \text{m/s}.
+\]
+
+\[
+\boxed{v_{8\text{-ball}} = 6.6\ \text{m/s (in the original direction of the cue ball)}}
+\]",gpt-oss-120b,gpt-oss-120b,stop,0,,7.704,200,608,0,808
+q24b2f85709a7,PS2-3,,applied,1,"The total momentum that must be cancelled is the meteor’s momentum  
+
+\[
+p_{\text{meteor}} = M v = (5.0\times10^{5}\,\text{kg})(3.0\times10^{3}\,\text{m/s})
+                  = 1.5\times10^{9}\ \text{kg·m/s}.
+\]
+
+Each rocket brings momentum (in the opposite direction)
+
+\[
+p_{\text{rocket}} = m u = (1.0\times10^{2}\,\text{kg})(4.0\times10^{4}\,\text{m/s})
+                  = 4.0\times10^{6}\ \text{kg·m/s}.
+\]
+
+If \(N\) rockets collide head‑on and everything stops, momentum conservation gives  
+
+\[
+N\,p_{\text{rocket}} = p_{\text{meteor}} \quad\Rightarrow\quad
+N = \frac{p_{\text{meteor}}}{p_{\text{rocket}}}
+  = \frac{1.5\times10^{9}}{4.0\times10^{6}}
+  = 375.
+\]
+
+**Number of rockets needed: 375.**",gpt-oss-120b,gpt-oss-120b,stop,0,,7.002,232,525,0,757
+qb25734bf35b8,PS2-4,Use mathematical representations of Newton’s Law of Gravitation and Coulomb’s Law to describe and predict the gravitational and electrostatic forces between objects.,vocab,1,"The standard unit of mass in the International System of Units (SI) is the **kilogram (kg)**. It is defined by fixing the numerical value of the Planck constant h to 6.626 070 15 × 10⁻³⁴ J·s, which links the kilogram to fundamental constants rather than a physical artifact.",gpt-oss-120b,gpt-oss-120b,stop,0,,1.302,146,127,0,273
+q80a388cb9c4d,PS2-4,,vocab,1,"A neutral (or electrically neutral) object has **zero net electric charge**.  
+
+- At the microscopic level this means the total positive charge (from protons in the nuclei of its atoms) is exactly balanced by the total negative charge (from electrons).  
+- The algebraic sum of all charges, \( \sum q_i = 0\), so the object neither attracts nor repels other charged bodies by the electrostatic (Coulomb) force.  
+
+In practice, a neutral object can still contain charged particles, but their quantities are equal so the overall charge cancels out.",gpt-oss-120b,gpt-oss-120b,stop,0,,1.608,149,165,0,314
+qb9f884d39535,PS2-3,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",applied,1,"First convert the speed to SI units  
+
+\[
+v = 40 \,\text{km h}^{-1}= \frac{40\,000\ \text{m}}{3600\ \text{s}} = 11.11\ \text{m s}^{-1}
+\]
+
+The average deceleration is  
+
+\[
+a = \frac{\Delta v}{\Delta t}
+\]
+
+---
+
+### No seat‑belt (stop in 10 ms)
+
+\[
+\Delta t_1 = 10\ \text{ms}=0.010\ \text{s}
+\]
+\[
+a_1 = \frac{11.11}{0.010}=1.11\times 10^{3}\ \text{m s}^{-2}
+\]
+
+\[
+F_1 = m a_1 = 62\ \text{kg}\times 1.11\times10^{3}\ \text{m s}^{-2}
+      \approx 6.9\times10^{4}\ \text{N}
+\]
+
+---
+
+### With seat‑belt (stop in 100 ms)
+
+\[
+\Delta t_2 = 100\ \text{ms}=0.100\ \text{s}
+\]
+\[
+a_2 = \frac{11.11}{0.100}=1.11\times 10^{2}\ \text{m s}^{-2}
+\]
+
+\[
+F_2 = m a_2 = 62\ \text{kg}\times 1.11\times10^{2}\ \text{m s}^{-2}
+      \approx 6.9\times10^{3}\ \text{N}
+\]
+
+---
+
+### Difference in force
+
+\[
+\Delta F = F_1 - F_2 \approx 6.9\times10^{4}\ \text{N} - 6.9\times10^{3}\ \text{N}
+          \approx 6.2\times10^{4}\ \text{N}
+\]
+
+**Result:**  
+- Without a seat‑belt: ~\(6.9\times10^{4}\) N  
+- With a seat‑belt: ~\(6.9\times10^{3}\) N  
+- The seat‑belt reduces the force by about \(6.2\times10^{4}\) N, i.e., a factor of ten.",gpt-oss-120b,gpt-oss-120b,stop,0,,10.848,210,1019,0,1229
+qb1d094e1041f,PS2-4,,vocab,1,"**Electrostatic** refers to phenomena involving electric charges that are at rest (i.e., not moving).  
+When charges are stationary they produce a **static electric field** described by Coulomb’s law:
+
+\[
+\mathbf{E} = \frac{1}{4\pi\varepsilon_0}\frac{q}{r^{2}}\hat{r}
+\]
+
+where \(q\) is the charge, \(r\) the distance from the charge, \(\hat{r}\) the radial unit vector, and \(\varepsilon_{0}=8.85\times10^{-12}\,\text{C}^{2}\!/\!\text{N·m}^{2}\) the vacuum permittivity.
+
+Electrostatic effects include the attraction/repulsion between stationary charges, the buildup of static electricity on insulating surfaces, and the operation of devices such as electrostatic precipitators and capacitors (which store charge without a continuous current flow).  
+
+In short, “electrostatic” describes anything related to electric charges and fields in a non‑moving (static) situation.",gpt-oss-120b,gpt-oss-120b,stop,0,,2.554,144,282,0,426
+q9c659c4dedea,PS2-4,,conceptual,1,"When an object gains extra electrons, each added electron carries a charge of \(-e = -1.60\times10^{-19}\,\text{C}\). Therefore the object's net charge becomes **negative**.  
+
+If the object originally had no net charge and it acquires \(n\) additional electrons, its net charge is  
+
+\[
+Q = -n\,e \quad\text{(Coulombs)},
+\]
+
+where \(e = 1.60\times10^{-19}\,\text{C}\). Thus the object is negatively charged, with a magnitude proportional to the number of extra electrons.",gpt-oss-120b,gpt-oss-120b,stop,0,,1.995,153,216,0,369
+qa02961180e18,PS2-4,,conceptual,1,"In the SI system the “Coulomb constant’’  
+
+\[
+k=\frac{1}{4\pi\varepsilon_{0}} = 8.9875\times10^{9}\ \text{N·m}^{2}\text{/C}^{2}
+\]
+
+is defined by the (exact) value of the vacuum permittivity \(\varepsilon_{0}\).  
+Therefore **in a true vacuum** \(k\) never changes.
+
+However the factor that appears in Coulomb’s law can change when the electric field is not in vacuum. In a linear, isotropic dielectric the permittivity is  
+
+\[
+\varepsilon = \varepsilon_{0}\,\varepsilon_{r},
+\]
+
+where \(\varepsilon_{r}\) (the relative permittivity) depends on the material.  
+The force between two point charges then becomes  
+
+\[
+F = \frac{1}{4\pi\varepsilon}\frac{q_{1}q_{2}}{r^{2}}
+   = \frac{k}{\varepsilon_{r}}\frac{q_{1}q_{2}}{r^{2}} .
+\]
+
+Thus an **effective Coulomb constant** is  
+
+\[
+k_{\text{eff}} = \frac{k}{\varepsilon_{r}} .
+\]
+
+*Example:* In water at room temperature \(\varepsilon_{r}\approx 80\).  
+The force between two 1‑C charges 1 m apart in water would be  
+
+\[
+k_{\text{eff}} = \frac{8.99\times10^{9}}{80}\approx1.12\times10^{8}\ \text{N·m}^{2}\text{/C}^{2},
+\]
+
+about 1 % of the vacuum value.  
+
+So Coulomb’s constant is truly constant only in vacuum; in media with a non‑unity dielectric constant (or in speculative theories where the fundamental constants vary) the factor governing the force changes.",gpt-oss-120b,gpt-oss-120b,stop,0,,5.703,158,686,0,844
+qf213d0f93b70,PS2-4,,conceptual,1,"In electrostatic equilibrium a conductor must satisfy  
+
+\[
+\mathbf E_{\text{inside}}=0 ,\qquad V=\text{constant (everywhere inside)} .
+\]
+
+If any free charge were left in the interior, that charge would produce an electric field that does not cancel everywhere inside the material. The non‑zero field would exert a force on the mobile electrons (or ions) of the conductor, causing them to move. As soon as they move, the charge distribution changes and the field is reduced. The process continues until the interior field is completely cancelled. The only configuration that can make \(\mathbf E=0\) everywhere inside a closed conductor is for **all free charge to reside on the outer surface**.
+
+For a spherical conductor the symmetry makes the argument especially clear. Suppose a total charge \(Q\) were spread uniformly throughout the volume of a sphere of radius \(R\). Using Gauss’s law for a Gaussian surface of radius \(r<R\),
+
+\[
+\oint \mathbf{E}\cdot d\mathbf{A}= \frac{Q_{\text{enc}}}{\varepsilon_0}= \frac{Q\,r^{3}}{R^{3}\varepsilon_0},
+\]
+
+so  
+
+\[
+E(r)=\frac{Q\,r}{4\pi\varepsilon_0 R^{3}}\neq 0 .
+\]
+
+The field inside would not be zero, contradicting the condition for electrostatic equilibrium. The only way to make \(E=0\) for every \(r<R\) is to have \(Q_{\text{enc}}=0\) for any interior Gaussian surface, i.e. all the charge must be located at \(r=R\), the sphere’s surface.
+
+Consequently, in a conducting sphere (or any conductor), excess charge migrates to the outer surface where it spreads uniformly (for a perfect sphere) such that the field inside remains zero and the surface is an equipotential. This minimizes the electrostatic potential energy of the system.",gpt-oss-120b,gpt-oss-120b,stop,0,,5.088,154,611,0,765
+q01719092a9af,PS2-4,,applied,1,"Newton’s law of universal gravitation for a body of mass \(m\) at a distance \(r\) from the centre of the Earth is  
+
+\[
+F=\frac{G M_{\oplus} m}{r^{2}},
+\]
+
+where  
+
+* \(G = 6.67430\times10^{-11}\;{\rm N\,m^{2}\,kg^{-2}}\) (gravitational constant)  
+* \(M_{\oplus}=5.97\times10^{24}\;{\rm kg}\) (mass of the Earth)  
+* \(r\) is the distance from the Earth’s centre to the body.
+
+If the body is on the Earth’s surface, \(r\) equals the Earth’s mean radius
+
+\[
+r = 6.371\times10^{6}\;{\rm m}.
+\]
+
+Insert the numbers:
+
+\[
+g \equiv \frac{G M_{\oplus}}{r^{2}}
+      = \frac{ (6.67430\times10^{-11}\;{\rm N\,m^{2}\,kg^{-2}} )
+               (5.97\times10^{24}\;{\rm kg}) }
+             {(6.371\times10^{6}\;{\rm m})^{2}} .
+\]
+
+Calculate the denominator:
+
+\[
+(6.371\times10^{6}\;{\rm m})^{2}=4.058\times10^{13}\;{\rm m^{2}}.
+\]
+
+Now the numerator:
+
+\[
+6.67430\times10^{-11}\times5.97\times10^{24}
+   = 3.986\times10^{14}\;{\rm N\,m^{2}\,kg^{-1}} .
+\]
+
+Thus
+
+\[
+g = \frac{3.986\times10^{14}}{4.058\times10^{13}}
+    = 9.81\;{\rm m\,s^{-2}}.
+\]
+
+Therefore the gravitational force on a mass \(m\) at the Earth’s surface can be written
+
+\[
+F = \frac{G M_{\oplus} m}{r^{2}} = m g,
+\]
+
+with \(g \approx 9.81\;{\rm m\,s^{-2}}\). This shows how Newton’s law simplifies to the familiar \(F = mg\) near Earth’s surface.",gpt-oss-120b,gpt-oss-120b,stop,0,,5.24,199,630,0,829
+q0fd8ae9abfe9,PS2-4,,applied,1,"The force between the Earth (mass \(M_{\earth}=5.97\times10^{24}\,\text{kg}\)) and a 62‑kg person separated by the Earth’s radius \(r = 6.371\times10^{6}\,\text{m}\) is
+
+\[
+F = \frac{G\,M_{\earth}\,m}{r^{2}},
+\qquad G = 6.674\times10^{-11}\ \text{N·m}^{2}\!\!/\!\text{kg}^{2}.
+\]
+
+The Earth’s acceleration is the force divided by the Earth’s mass:
+
+\[
+a_{\earth}= \frac{F}{M_{\earth}} = \frac{G\,m}{r^{2}}.
+\]
+
+Insert the numbers:
+
+\[
+a_{\earth}= \frac{6.674\times10^{-11}\,\text{N·m}^{2}\!\!/\!\text{kg}^{2}\times 62\ \text{kg}}
+{(6.371\times10^{6}\,\text{m})^{2}}
+= \frac{4.14\times10^{-9}\ \text{N·m}^{2}\!\!/\!\text{kg}}
+{4.06\times10^{13}\ \text{m}^{2}}
+\approx 1.0\times10^{-22}\ \text{m/s}^{2}.
+\]
+
+\[
+\boxed{a_{\earth}\approx 1\times10^{-22}\ \text{m/s}^{2}}
+\]",gpt-oss-120b,gpt-oss-120b,stop,0,,5.529,187,675,0,862
+q3d7dba3b2cd4,PS2-5,Plan and conduct an investigation to provide evidence that an electric current can produce a magnetic field and that a changing magnetic field can produce an electric current.,vocab,1,"**Ferromagnetic** describes a class of materials whose atomic magnetic moments (spins) tend to line up parallel to one another because of a quantum‑mechanical exchange interaction. The result is a **spontaneous, macroscopic magnetization**—the material can become a permanent magnet without any external magnetic field.
+
+Key features:
+
+1. **Spontaneous alignment** – Below a characteristic temperature (the *Curie temperature*, \(T_{\mathrm C}\)), the exchange energy overcomes thermal agitation and the spins order together.
+2. **Magnetic domains** – In an unmagnetized piece, the material is divided into domains, each internally aligned but oriented randomly overall. An external field can grow domains that point in the field direction, producing a net magnetization.
+3. **Hysteresis** – When the external field is cycled, the magnetization follows a loop: the material retains a remanent magnetization after the field is removed, and a certain coercive field is needed to demagnetize it.
+4. **Temperature dependence** – Above \(T_{\mathrm C}\) the thermal energy randomizes the spins, and the material behaves as a paramagnet (no permanent magnetization).
+
+Typical ferromagnets are iron (Fe), cobalt (Co), nickel (Ni), and many of their alloys. In short, “ferromagnetic” means the material can sustain a permanent magnetic moment due to parallel alignment of its internal magnetic moments.",gpt-oss-120b,gpt-oss-120b,stop,0,,3.508,145,412,0,557
+q4d419c5acbf7,PS2-5,,vocab,1,"Magnetic flux ( Φ ) is a measure of how many magnetic‑field “lines” pass through a given surface.  
+
+For a surface of area **A** placed in a magnetic field **B**, the flux is the surface integral  
+
+\[
+\Phi = \int_{S} \mathbf{B}\cdot d\mathbf{A},
+\]
+
+where \(d\mathbf{A}\) is an infinitesimal area element whose direction is perpendicular to the surface (given by the right‑hand rule).  
+
+If the field is uniform and the surface is flat, the integral reduces to the simple product  
+
+\[
+\Phi = B\,A\cos\theta,
+\]
+
+where \(\theta\) is the angle between the magnetic‑field direction and the normal to the surface.  
+
+The SI unit of magnetic flux is the weber (Wb); \(1\;\text{Wb}=1\;\text{T·m}^2\) (tesla·meter\(^2\)).  
+
+Magnetic flux is the quantity that appears in Faraday’s law of electromagnetic induction: a changing flux through a closed loop induces an electromotive force \(\mathcal{E} = -\,d\Phi/dt\).",gpt-oss-120b,gpt-oss-120b,stop,0,,3.098,144,360,0,504
+q38d09cf58555,PS2-4,,applied,1,"The Coulomb force between two point charges is  
+
+\[
+F = k\frac{e^{2}}{r^{2}},
+\]
+
+with  
+
+* \(k = \dfrac{1}{4\pi\varepsilon_0}=8.988\times10^{9}\ \text{N·m}^{2}\!\!/\text{C}^{2}\),  
+* \(e = 1.602\times10^{-19}\ \text{C}\) (electron charge),  
+* \(r = 1\ \text{mm}=1.0\times10^{-3}\ \text{m}\).
+
+\[
+\begin{aligned}
+F &= 8.988\times10^{9}\,\frac{(1.602\times10^{-19})^{2}}{(1.0\times10^{-3})^{2}}\\
+  &= 8.988\times10^{9}\,\frac{2.566\times10^{-38}}{1.0\times10^{-6}}\\
+  &= 2.31\times10^{-22}\ \text{N}.
+\end{aligned}
+\]
+
+The electron mass is \(m_{e}=9.109\times10^{-31}\ \text{kg}\).  
+Using \(a = F/m\),
+
+\[
+a = \frac{2.31\times10^{-22}\ \text{N}}{9.109\times10^{-31}\ \text{kg}}
+   \approx 2.5\times10^{8}\ \text{m/s}^{2}.
+\]
+
+**Acceleration:** \(\boxed{a \approx 2.5\times10^{8}\ \text{m/s}^{2}}\) directed away from the other electron (repulsive).",gpt-oss-120b,gpt-oss-120b,stop,0,,7.021,155,846,0,1001
+q10efdf91aabf,PS2-5,,vocab,1,"Drift velocity is the **average net speed of charge carriers (usually electrons) in a conductor when an electric field is applied**.  
+
+Even though the carriers are moving randomly due to thermal energy, the field gives them a slight systematic motion in the direction of the field (opposite for electrons). The vector sum of all those microscopic motions divided by the number of carriers gives the drift velocity \(v_{d}\).
+
+For a uniform conductor of cross‑sectional area \(A\) carrying a steady current \(I\),
+
+\[
+v_{d}= \frac{I}{n\,q\,A},
+\]
+
+where  
+
+- \(n\) = number density of carriers (m\(^{-3}\))  
+- \(q\) = charge of each carrier (C)  
+
+The units of \(v_{d}\) are metres per second (m s\(^{-1}\)). Typical drift speeds in metal wires are on the order of \(10^{-4}\)–\(10^{-3}\) m s\(^{-1}\), much slower than the random thermal velocities of the electrons.",gpt-oss-120b,gpt-oss-120b,stop,0,,2.731,145,323,0,468
+qbc4f538011c7,PS2-4,,applied,1,"The ratio of the gravitational force to the electrostatic force between two electrons is  
+
+\[
+\frac{F_G}{F_E}= \frac{G\,m_e^{\,2}}{k\,e^{\,2}}
+               \approx \frac{6.67\times10^{-11}\;{\rm N\,m^2/kg^2}\;(9.11\times10^{-31}\;{\rm kg})^{2}}
+                         {8.99\times10^{9}\;{\rm N\,m^2/C^2}\;(1.60\times10^{-19}\;{\rm C})^{2}}
+               \approx 2.4\times10^{-43}.
+\]
+
+Thus the gravitational attraction is about \(2\times10^{-43}\) times the electric attraction.  
+
+**Orders of magnitude:** roughly \(10^{-43}\), i.e. the gravitational force is **about 43 orders of magnitude weaker** than the electrostatic force.",gpt-oss-120b,gpt-oss-120b,stop,0,,8.188,170,1007,0,1177
+q332ce2bc6a17,PS2-5,,conceptual,1,"When a current \(I\) flows in each of two long, straight, parallel wires separated by a distance \(d\), each wire creates a magnetic field that threads the other wire. The magnetic field produced by wire 1 at the location of wire 2 is  
+
+\[
+B_1 = \frac{\mu_0 I}{2\pi d},
+\]
+
+directed according to the right‑hand rule. The force on wire 2 due to this field is  
+
+\[
+\frac{F}{L}= I\,B_1 = \frac{\mu_0 I^2}{2\pi d},
+\]
+
+where \(F\) is the force and \(L\) the length of wire considered. The same magnitude acts on wire 1 in the opposite direction.
+
+Because the currents are **in the same direction**, the force is **attractive**: the two wires pull toward each other.  
+
+If the currents were opposite, the force would be repulsive instead. The magnitude of the attraction scales with the product of the currents and inversely with the separation distance.",gpt-oss-120b,gpt-oss-120b,stop,0,,2.883,171,340,0,511
+qe8ed081523d6,PS2-5,,conceptual,1,"An electron moving in a magnetic field experiences the magnetic part of the Lorentz force  
+
+\[
+\mathbf{F}=q\,\mathbf{v}\times\mathbf{B},
+\]
+
+where \(q=-e=-1.60\times10^{-19}\,\text{C}\), \(\mathbf v\) is the velocity of the electron, and \(\mathbf B\) is the magnetic‑field vector.  
+
+Because the force is the cross product of \(\mathbf v\) and \(\mathbf B\),
+
+* it is **perpendicular both to the velocity and to the field**,
+* its magnitude is \(F = |q|\,v\,B\,\sin\theta\), where \(\theta\) is the angle between \(\mathbf v\) and \(\mathbf B\).
+
+A force that is always perpendicular to the motion does no work, so the electron’s kinetic energy (and speed) stays constant. The perpendicular force continually changes the direction of the velocity, producing circular motion in the plane that is orthogonal to \(\mathbf B\).  
+
+If the initial velocity has a component \(v_{\parallel}\) parallel to \(\mathbf B\), that component is unchanged, so the overall trajectory is a **helix** (circular motion superimposed on uniform translation along the field lines).
+
+The radius of the circular part (the gyroradius) is obtained from the balance of magnetic force and centripetal force:
+
+\[
+\frac{m_e v_{\perp}^{2}}{r}=|q|\,v_{\perp} B
+\;\;\Longrightarrow\;\;
+r = \frac{m_e v_{\perp}}{|q| B},
+\]
+
+where \(m_e = 9.11\times10^{-31}\,\text{kg}\) and \(v_{\perp}\) is the component of the velocity perpendicular to \(\mathbf B\).
+
+The angular (cyclotron) frequency of the motion is
+
+\[
+\omega_c = \frac{|q| B}{m_e},
+\qquad
+f_c = \frac{\omega_c}{2\pi}.
+\]
+
+Thus, an electron entering a uniform magnetic field will follow a circular or helical path, with a radius set by its perpendicular speed and the field strength, while its speed remains unchanged. The direction of curvature is opposite to that of a positively charged particle (use the left‑hand rule for the electron).",gpt-oss-120b,gpt-oss-120b,stop,0,,7.141,150,607,0,757
+q25d2122d6a01,PS2-5,,conceptual,1,"The induced emf (voltage) in a closed conducting loop is given by Faraday’s law  
+
+\[
+\mathcal{E}= -\,\frac{d\Phi}{dt}= -\,\frac{d}{dt}\left(N\,\mathbf{B}\!\cdot\!\mathbf{A}\right)
+\]
+
+where  
+
+* \(N\) = number of turns of wire,  
+* \(\mathbf{B}\) = magnetic‑field vector (tesla, T),  
+* \(\mathbf{A}\) = area vector of the loop (m²), and  
+* \(\Phi = \mathbf{B}\!\cdot\!\mathbf{A}=BA\cos\theta\) is the magnetic flux (weber, Wb).  
+
+Thus the magnitude of the voltage can be increased by any of the following actions:
+
+1. **Increase the magnetic field strength \(B\).**  
+   Use a stronger permanent magnet or raise the current in an electromagnet. \(\mathcal{E}\propto B\).
+
+2. **Increase the effective area \(A\) (or the component of area perpendicular to \(\mathbf{B}\)).**  
+   Make the loop larger or tilt it so \(\cos\theta\) is closer to 1. \(\mathcal{E}\propto A\).
+
+3. **Increase the number of turns \(N\).**  
+   Wind the wire into a coil; each turn adds its own induced emf, giving \(\mathcal{E}\propto N\).
+
+4. **Increase the rate of change of flux \(\dfrac{d\Phi}{dt}\).**  
+   * Rotate the loop faster (higher angular speed \(\omega\)) so \(\Phi(t)=BA\cos(\omega t)\) and \(\mathcal{E}=N B A \omega \sin(\omega t)\).  
+   * Move the loop more quickly into or out of the field.  
+   * Vary the field strength with time (e.g., switch the current in a nearby coil).
+
+5. **Use a high‑permeability core.**  
+   Inserting a ferromagnetic core through the loop concentrates the field lines, effectively raising the flux \(\Phi\) that each turn experiences.
+
+In practice, the largest gains are usually obtained by combining several of these: a multi‑turn coil (large \(N\)), a strong magnet (large \(B\)), a sizable loop area oriented perpendicular to the field (large \(A\)), and rapid motion (large \(\omega\) or translation speed). The resulting emf will have units of volts (V).",gpt-oss-120b,gpt-oss-120b,stop,0,,5.94,158,728,0,886
+q19866db0b279,PS2-5,,applied,1,"For a long straight conductor the magnetic field at distance \(r\) is  
+
+\[
+B=\frac{\mu_0 I}{2\pi r},
+\]
+
+with \(\mu_0 = 4\pi\times10^{-7}\ \text{T·m/A}\).
+
+Insert \(I = 0.5\ \text{A}\) and \(r = 1\ \text{m}\):
+
+\[
+B = \frac{(4\pi\times10^{-7}\,\text{T·m/A})(0.5\ \text{A})}{2\pi(1\ \text{m})}
+   = \frac{2\pi\times10^{-7}}{2\pi}\ \text{T}
+   = 1.0\times10^{-7}\ \text{T}.
+\]
+
+**Magnitude of the magnetic field:** \( \boxed{1.0\times10^{-7}\ \text{tesla}} \).",gpt-oss-120b,gpt-oss-120b,stop,0,,3.251,165,384,0,549
+q6214938b875c,PS2-5,,applied,1,"The total current that is “enclosed’’ by an Amperian loop that surrounds all four wires is just the algebraic sum of the individual currents:
+
+\[
+I_{\text{enc}} = (4\ \text{A}) + (4\ \text{A}) + (4\ \text{A}) + (-2\ \text{A})
+               = 12\ \text{A} - 2\ \text{A}
+               = 10\ \text{A}.
+\]
+
+So the enclosed current is **10 A**.",gpt-oss-120b,gpt-oss-120b,stop,0,,1.837,191,198,0,389
+q95dc3c1075b1,PS2-5,,applied,1,"Inside a uniformly current‑carrying wire Ampère’s law gives  
+
+\[
+B(2\pi r)=\mu_0 I_{\text{enc}},\qquad 
+I_{\text{enc}} = I\;\frac{\pi r^{2}}{\pi R^{2}} = I\frac{r^{2}}{R^{2}} .
+\]
+
+Hence  
+
+\[
+B(r)=\frac{\mu_0 I}{2\pi R^{2}}\,r .
+\]
+
+With \(R = 0.10\;\text{m}\), \(I = 3\;\text{A}\) and \(r = 0.05\;\text{m}\):
+
+\[
+B = \frac{(4\pi \times 10^{-7}\,\text{T·m/A})\,(3\;\text{A})}{2\pi (0.10\;\text{m})^{2}} \times 0.05\;\text{m}
+   = \frac{4\pi \times 10^{-7}\times 3 \times 0.05}{2\pi \times 0.01}
+   = 3.0 \times 10^{-6}\,\text{T}.
+\]
+
+\[
+\boxed{B = 3 \;\mu\text{T} \text{ (azimuthal, given by the right‑hand rule)}}
+\]",gpt-oss-120b,gpt-oss-120b,stop,0,,4.605,192,615,0,807
+q7c3f77c9fc44,PS2-5,,applied,1,"The change in magnetic flux through the loop is  
+
+\[
+\Delta\Phi = \Phi_{\text{final}}-\Phi_{\text{initial}}
+          = N B A\cos 180^{\circ}-N B A\cos 0^{\circ}
+          = -N B A - (+N B A)= -2 N B A .
+\]
+
+The induced emf (average over the flipping time) is  
+
+\[
+\mathcal{E}= -\frac{\Delta\Phi}{\Delta t}= \frac{2 N B A}{\Delta t}.
+\]
+
+* Radius of the loop: \(r = 0.30\;\text{m}\) → area \(A = \pi r^{2}= \pi(0.30)^{2}=0.283\;\text{m}^{2}\).  
+* Magnetic field magnitude: \(B = 0.01\;\text{T}\).  
+* Number of turns (wires): \(N = 10\).  
+* Flip time: \(\Delta t = 10\;\text{ms}=0.010\;\text{s}\).
+
+\[
+\begin{aligned}
+\mathcal{E} &= \frac{2(10)(0.01\;\text{T})(0.283\;\text{m}^{2})}{0.010\;\text{s}} \\
+            &= \frac{2(10)(0.00283\;\text{Wb})}{0.010\;\text{s}} \\
+            &= \frac{0.0566\;\text{Wb}}{0.010\;\text{s}} \\
+            &\approx 5.6\;\text{V}.
+\end{aligned}
+\]
+
+The sign of the emf is opposite to the initial orientation (Lenz’s law), so the voltmeter will read about **5.6 V** (with polarity determined by the direction of the flip).",gpt-oss-120b,gpt-oss-120b,stop,0,,9.155,233,1178,0,1411

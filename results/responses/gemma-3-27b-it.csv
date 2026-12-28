@@ -1,0 +1,608 @@
+question_id,standard,ngss_standard,qtype,run,response,model_id,model_label,finish_reason,is_error,error,latency_s,prompt_tokens,completion_tokens,reasoning_tokens,total_tokens
+q7e1ec5cb710d,PS2-1,,conceptual,1,"Force and acceleration must be in the same direction.
+
+This is a consequence of Newton’s Second Law of Motion:
+
+F = ma
+
+Since mass (m) is a scalar, the direction of the force (F) is directly determined by the direction of the acceleration (a). Velocity (v) is independent and can be in any direction relative to force and acceleration.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,2.511,109,77,0,186
+q852430a35d12,PS2-1,"Analyze data to support the claim that Newton’s second law of motion describes the mathematical relationship among the net force on a macroscopic object, its mass, and its acceleration.",vocab,1,"The acceleration due to gravity, often denoted as *g*, can be calculated using the formula:
+
+*g* = *GM*/ *r*<sup>2</sup>
+
+where:
+
+*   *G* is the gravitational constant (6.674 × 10<sup>-11</sup> N⋅m<sup>2</sup>/kg<sup>2</sup>)
+*   *M* is the mass of the planet or celestial body (in kg)
+*   *r* is the distance from the center of the planet or celestial body to the object (in m)
+
+This formula comes from Newton's Law of Universal Gravitation.  The resulting acceleration has units of m/s<sup>2</sup>.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,4.783,97,147,0,244
+qbe9a8c286e8d,PS2-1,,vocab,1,"A force acting on an object can change its **motion** and/or its **shape**. 
+
+Specifically:
+
+*   **Motion:** A force can cause a change in an object’s **velocity**. This change can be a change in **speed** (how fast it's moving), **direction**, or both. This is described by Newton’s Second Law:  F = ma, where F is the net force, m is mass, and a is acceleration (the rate of change of velocity). Acceleration is measured in meters per second squared (m/s²).
+*   **Shape:** A force can cause a **deformation** of the object. This could be a change in **volume**, **length**, or **angle**. This is the realm of elasticity and stress/strain, and the amount of deformation depends on the material properties of the object.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,5.029,96,179,0,275
+qe36937b1a637,PS2-1,,conceptual,1,"For a constant force, mass and acceleration are inversely proportional. This is described by Newton’s Second Law of Motion:
+
+F = ma
+
+where:
+* F is the force (measured in Newtons, N)
+* m is the mass (measured in kilograms, kg)
+* a is the acceleration (measured in meters per second squared, m/s²)
+
+Rearranging the equation to solve for acceleration gives:
+
+a = F/m
+
+This shows that if the force (F) is constant, then acceleration (a) is directly proportional to 1/m.  Increasing the mass decreases the acceleration, and decreasing the mass increases the acceleration.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,3.666,94,137,0,231
+qb794b349f0fe,PS2-1,,vocab,1,"The correct statement is: acceleration is the changing speed of an object.
+
+Here’s why:
+
+Acceleration is defined as the rate of change of velocity. Velocity includes both speed *and* direction, so a change in either speed or direction constitutes acceleration. 
+
+Mathematically, acceleration (a) is calculated as:
+
+a = Δv / Δt 
+
+where Δv is the change in velocity and Δt is the change in time.
+
+Let's look at why the other options are incorrect:
+
+*   **Option 2:** Force divided by distance does not define acceleration; it relates to pressure or work. Acceleration is force divided by *mass* (a = F/m) according to Newton’s Second Law.
+*   **Option 3:** Distance traveled in one second defines speed, not acceleration.
+*   **Option 4:** While Earth exerts a gravitational force that *causes* acceleration, acceleration itself isn’t the force — it’s the result of the force. Acceleration due to gravity is approximately 9.8 m/s².",gemma-3-27b-it,gemma-3-27b-it,stop,0,,6.183,148,224,0,372
+q90e2ad278bed,PS2-1,,conceptual,1,"The resultant force is the vector sum of all forces acting on the object. We can define forces to the right as positive and forces to the left as negative.
+
+Resultant force = 200 N + 100 N - 50 N = 250 N.
+
+The resultant force acting on the object is 250 N to the right.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,2.246,129,79,0,208
+qf77ac103453f,PS2-1,,applied,1,"The net force acting on the block is given by Newton's second law: F<sub>net</sub> = ma.
+
+We know the applied force is 64 N, the mass is 8 kg, and the acceleration is 4 m/s<sup>2</sup>.  Let X be the magnitude of the opposing force.  Therefore:
+
+64 N - X = (8 kg)(4 m/s<sup>2</sup>)
+64 N - X = 32 N
+X = 64 N - 32 N
+X = 32 N
+
+The magnitude of force X is 32 N.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,3.533,134,131,0,265
+qabc34019c04f,PS2-1,,applied,1,"The relationship between weight (W), mass (m), and gravitational field strength (g) is:
+
+W = mg
+
+We are given W = 30 N and m = 5 kg.  Solving for g:
+
+g = W/m = 30 N / 5 kg = 6 N/kg 
+
+Therefore, the gravitational field strength of Planet P is 6 N/kg.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,2.406,110,86,0,196
+q749651fe7c8f,PS2-2,Use mathematical representations to support the claim that the total momentum of a system of objects is conserved when there is no net force on the system.,vocab,1,"Momentum is a measure of mass in motion. It is calculated by multiplying an object’s mass by its velocity:
+
+p = mv
+
+where:
+* p is momentum (kg⋅m/s)
+* m is mass (kg)
+* v is velocity (m/s)
+
+Momentum is a vector quantity, meaning it has both magnitude and direction.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,2.195,85,80,0,165
+q4562d8c3e360,PS2-1,,applied,1,"The net force acting on the car is given by Newton’s second law:
+
+F<sub>net</sub> = ma = (500 kg)(3 m/s<sup>2</sup>) = 1500 N
+
+The net force is the difference between the driving force and the resistive force:
+
+F<sub>net</sub> = F<sub>drive</sub> - F<sub>resistive</sub>
+
+Therefore, the resistive force is:
+
+F<sub>resistive</sub> = F<sub>drive</sub> - F<sub>net</sub> = 3000 N - 1500 N = 1500 N",gemma-3-27b-it,gemma-3-27b-it,stop,0,,4.28,129,123,0,252
+qc8ca58da66b7,PS2-2,,vocab,1,"The unit of momentum is kilogram-meters per second (kg⋅m/s). 
+
+Momentum (p) is calculated as mass (m) multiplied by velocity (v):
+
+p = m * v
+
+Since mass is measured in kilograms (kg) and velocity is measured in meters per second (m/s), the resulting unit for momentum is kg⋅m/s.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,4.438,88,79,0,167
+qee4cf76f9db5,PS2-1,,applied,1,"We can use the following kinematic equation to find the acceleration:
+
+$v_f^2 = v_i^2 + 2 a \Delta x$
+
+where $v_f$ is the final velocity (10 m/s), $v_i$ is the initial velocity (0 m/s), $a$ is the acceleration, and $\Delta x$ is the distance (15 m).  Solving for $a$:
+
+$a = \frac{v_f^2 - v_i^2}{2 \Delta x} = \frac{(10 \text{ m/s})^2 - (0 \text{ m/s})^2}{2 \cdot 15 \text{ m}} = \frac{100 \text{ m}^2/\text{s}^2}{30 \text{ m}} = 3.33 \text{ m/s}^2$
+
+Now we can use Newton’s second law to find the average resultant force:
+
+$F = ma$
+
+where $F$ is the force, $m$ is the mass (6 kg), and $a$ is the acceleration (3.33 m/s$^2$).  Therefore:
+
+$F = (6 \text{ kg})(3.33 \text{ m/s}^2) = 20 \text{ N}$",gemma-3-27b-it,gemma-3-27b-it,stop,0,,7.4,130,292,0,422
+q444a3f332a30,PS2-2,,conceptual,1,"The slope of a momentum-time graph represents the net force acting on the car. 
+
+This follows from the relationship between momentum (p), force (F), and time (t):
+
+F = dp/dt
+
+Where dp/dt is the rate of change of momentum with respect to time, which is precisely the slope of the momentum-time graph. The units of force are Newtons (N), which are equivalent to kg⋅m/s².",gemma-3-27b-it,gemma-3-27b-it,stop,0,,2.552,105,94,0,199
+q8882d1851efd,PS2-2,,conceptual,1,"Newton's Second Law states that the net force on an object is equal to the rate of change of its momentum. Mathematically:
+
+**F** = d**p**/dt
+
+Where:
+* **F** is the net force (in Newtons, N)
+* **p** is the momentum (in kilogram meters per second, kg⋅m/s)
+* t is time (in seconds, s)
+
+Since momentum **p** = m**v** (mass times velocity), the equation can also be written as **F** = m**a**, where **a** is acceleration. However, the more fundamental relationship is between force and the *change* in momentum.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,6.023,102,144,0,246
+q1d0d3cd681e5,PS2-2,,vocab,1,"In a closed system—meaning no external forces act on it—the total momentum remains constant. 
+
+Momentum (p) is calculated as mass (m) times velocity (v): p = mv. 
+
+Therefore, the total momentum before an event (like a collision) equals the total momentum after the event.  
+
+Mathematically:  ∑p<sub>initial</sub> = ∑p<sub>final</sub> 
+
+This means for a system of two objects: m<sub>1</sub>v<sub>1i</sub> + m<sub>2</sub>v<sub>2i</sub> = m<sub>1</sub>v<sub>1f</sub> + m<sub>2</sub>v<sub>2f</sub>, where 'i' denotes initial and 'f' denotes final velocities.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,6.743,90,149,0,239
+qfe57c6989cd7,PS2-2,,conceptual,1,"Yes, momentum is conserved in an inelastic collision where no external forces act on the system. This is a direct consequence of Newton’s third law and the principle of superposition; internal forces always come in equal and opposite pairs, so they cancel when considering the total momentum of the system.
+
+No, kinetic energy is not conserved in an inelastic collision. Inelastic collisions are characterized by a loss of kinetic energy, typically converted into thermal energy, sound, or deformation of the colliding objects. While the total energy of the system *is* conserved, kinetic energy specifically is not.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,6.656,103,116,0,219
+qefa16ea8164c,PS2-2,,applied,1,"The change in momentum is 2*m*u.
+
+Here's the reasoning:
+
+Momentum is defined as p = m*v, where m is mass and v is velocity. 
+
+Initial momentum: p<sub>i</sub> = m*u
+Final momentum: p<sub>f</sub> = -m*u (since the molecule rebounds in the opposite direction)
+
+Change in momentum: Δp = p<sub>f</sub> - p<sub>i</sub> = -m*u - m*u = -2*m*u
+
+The magnitude of the change in momentum is therefore 2*m*u.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,3.384,125,127,0,252
+q0680c734ca1f,PS2-2,,applied,1,"The change in momentum (Δp) is calculated as the final momentum (pf) minus the initial momentum (pi). Momentum (p) is mass (m) times velocity (v):  p = mv.
+
+Initial momentum: pi = (25,000 kg)(8 m/s) = 200,000 kg⋅m/s
+Final momentum: pf = (25,000 kg)(28 m/s) = 700,000 kg⋅m/s
+
+Change in momentum: Δp = pf - pi = 700,000 kg⋅m/s - 200,000 kg⋅m/s = 500,000 kg⋅m/s.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,4.39,137,167,0,304
+qce9f2da116f3,PS2-2,,applied,1,"Let $m$ be the mass of each ball. Let $v_{A,i} = 8$ m/s be the initial velocity of ball A (to the right) and $v_{B,i} = -20$ m/s be the initial velocity of ball B (to the left). Let $v_{A,f}$ be the final velocity of ball A and $v_{B,f} = 10$ m/s be the final velocity of ball B (to the right).
+
+Since the collision is perfectly elastic, both momentum and kinetic energy are conserved.
+
+Conservation of momentum:
+$m v_{A,i} + m v_{B,i} = m v_{A,f} + m v_{B,f}$
+$v_{A,i} + v_{B,i} = v_{A,f} + v_{B,f}$
+$8 + (-20) = v_{A,f} + 10$
+$-12 = v_{A,f} + 10$
+$v_{A,f} = -22$ m/s
+
+The negative sign indicates that ball A moves to the left.  Therefore, the speed of ball A is 22 m/s to the left.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,7.128,170,277,0,447
+qa85398d6a7b7,PS2-2,,applied,1,"The collision conserves momentum. Initial momentum equals final momentum.
+
+Initial momentum:  m(2v) + 3m(-v) = 2mv - 3mv = -mv
+
+Final momentum: (m + 3m) * v<sub>f</sub> = 4m * v<sub>f</sub>
+
+Therefore, -mv = 4m * v<sub>f</sub>
+
+Solving for v<sub>f</sub>:  v<sub>f</sub> = -mv / 4m = -v/4
+
+The speed of the combined trucks after the collision is v/4 in the direction opposite to the initial velocity of the 2v truck.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,3.588,128,134,0,262
+q98aad46f10fc,PS2-3,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",vocab,1,"Impulse is the change in momentum of an object. Mathematically, this is expressed as:
+
+**Impulse** = Δ**p** = **F**Δt = m**Δv**
+
+Where:
+* Δ**p** is the change in momentum (kg⋅m/s)
+* **F** is the net force applied (N)
+* Δt is the time interval over which the force is applied (s)
+* m is the mass of the object (kg)
+* **Δv** is the change in velocity (m/s) 
+
+Therefore, a larger impulse results in a larger change in momentum, and vice versa.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,3.69,88,140,0,228
+qbdc0a6b20f2d,PS2-3,,vocab,1,"Elastic collisions are those in which kinetic energy is conserved, while inelastic collisions are those in which kinetic energy is *not* conserved. 
+
+In an elastic collision, the total kinetic energy of the system before the collision equals the total kinetic energy after the collision. This means no energy is lost to heat, sound, or deformation.
+
+In an inelastic collision, some kinetic energy is transformed into other forms of energy—like heat, sound, or energy used to deform the objects. Because of this energy loss, the total kinetic energy after the collision is less than the total kinetic energy before the collision. 
+
+A perfectly inelastic collision is a specific type of inelastic collision where the objects stick together after colliding, resulting in a maximum loss of kinetic energy.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,3.949,91,151,0,242
+qfa97cfbc6890,PS2-3,,conceptual,1,"A smaller force can produce the same change in momentum as a larger force if the smaller force acts over a longer time.
+
+Momentum change (Δp) is equal to impulse (J). Impulse is the force (F) multiplied by the time interval (Δt) over which it acts:
+
+J = FΔt = Δp
+
+Therefore, if F₁Δt₁ = F₂Δt₂ and F₁ < F₂, then Δt₁ > Δt₂.  
+
+A smaller force applied for a longer duration can result in the same change in momentum as a larger force applied for a shorter duration.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,3.377,97,128,0,225
+qaf18f05d0206,PS2-3,,vocab,1,"Impulse is the change in momentum of an object. It is calculated as:
+
+$J = \Delta p = F \Delta t = m \Delta v$
+
+where:
+*  $J$ is the impulse (measured in Newton-seconds, N⋅s)
+*  $\Delta p$ is the change in momentum (measured in kg⋅m/s)
+*  $F$ is the average force applied (measured in Newtons, N)
+*  $\Delta t$ is the time interval over which the force is applied (measured in seconds, s)
+*  $m$ is the mass of the object (measured in kilograms, kg)
+*  $\Delta v$ is the change in velocity of the object (measured in m/s)",gemma-3-27b-it,gemma-3-27b-it,stop,0,,4.231,88,163,0,251
+q1f87201a9475,PS2-3,,conceptual,1,"False.
+
+Impulse is the change in momentum:  *J* = Δ*p* = *m*Δ*v*. 
+
+When a ball is dropped and rebounds, it experiences an impulse during the collision with the ground. The change in velocity, Δ*v*, is larger for a more elastic collision (higher rebound) because the final velocity *after* the bounce is greater. Since the mass *m* is constant, a larger Δ*v* means a larger impulse *J*.
+
+A ball with a smaller rebound has a smaller final velocity, therefore a smaller change in velocity, and thus receives a smaller impulse.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,3.485,104,131,0,235
+qdfe2162403d4,PS2-3,,conceptual,1,"Padded dashboards are safer because they increase the time over which your head decelerates during a collision, thus reducing the force experienced. 
+
+This is explained by the impulse-momentum theorem:  
+
+*Impulse = Change in momentum*
+
+or, 
+
+*FΔt = mΔv*
+
+where:
+* F = Force
+* Δt = Change in time
+* m = mass
+* Δv = Change in velocity
+
+In a collision, your mass (m) and change in velocity (Δv) are fixed.  A padded dashboard extends the time (Δt) of the impact. Since the right side of the equation must remain constant, increasing Δt *decreases* the force (F).  A smaller force means less injury. A non-padded dashboard results in a very short impact time and, therefore, a very large force.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,4.705,96,180,0,276
+q24b2f85709a7,PS2-3,,applied,1,"Using the conservation of momentum:
+
+Initial momentum = Final momentum
+
+m<sub>meteor</sub>v<sub>meteor</sub> + nm<sub>rocket</sub>v<sub>rocket</sub> = 0
+
+(500,000 kg)(3,000 m/s) + n(100 kg)(40,000 m/s) = 0
+
+1,500,000,000 kg⋅m/s + 4,000,000 n kg⋅m/s = 0
+
+4,000,000 n kg⋅m/s = -1,500,000,000 kg⋅m/s
+
+n = -1,500,000,000 / 4,000,000 
+
+n = 375
+
+Earth needs to send 375 rockets.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,5.131,188,197,0,385
+qb25734bf35b8,PS2-4,Use mathematical representations of Newton’s Law of Gravitation and Coulomb’s Law to describe and predict the gravitational and electrostatic forces between objects.,vocab,1,"The standard unit of mass is the kilogram (kg). 
+
+It is currently defined by fixing the numerical value of the Planck constant to exactly 6.62607015 × 10⁻³⁴ joule-seconds. This definition relates mass to fundamental constants and ensures the unit remains consistent over time.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,1.943,89,68,0,157
+q33b70dc73fb5,PS2-3,,applied,1,"This is a perfectly elastic collision between two objects of equal mass. In such a collision, the cue ball transfers all of its momentum to the 8 ball, and the cue ball reverses direction.
+
+We can use the conservation of momentum to solve this:
+
+*   Initial momentum = Final momentum
+*   m<sub>cue</sub>v<sub>cue,initial</sub> + m<sub>8</sub>v<sub>8,initial</sub> = m<sub>cue</sub>v<sub>cue,final</sub> + m<sub>8</sub>v<sub>8,final</sub>
+
+Since the 8 ball starts at rest, v<sub>8,initial</sub> = 0.  Also, the masses are equal: m<sub>cue</sub> = m<sub>8</sub> = 0.170 kg.  Substituting and solving for the final velocity of the 8 ball:
+
+0.  170 kg * 6 m/s + 0 = 0.170 kg * (-0.6 m/s) + 0.170 kg * v<sub>8,final</sub>
+
+1.  02 kg⋅m/s = -0.102 kg⋅m/s + 0.170 kg * v<sub>8,final</sub>
+
+2.  122 kg⋅m/s = 0.170 kg * v<sub>8,final</sub>
+
+v<sub>8,final</sub> = 6.0 m/s
+
+The 8 ball is moving at 6.0 m/s.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,7.99,149,311,0,460
+qb9f884d39535,PS2-3,"Apply scientific and engineering ideas to design, evaluate, and refine a device that minimizes the force on a macroscopic object during a collision.",applied,1,"First, convert the initial velocity to m/s: 40 km/hr * (1000 m/km) * (1 hr/3600 s) = 11.1 m/s
+
+**Scenario 1: No seatbelt (10 ms to stop)**
+
+*   Change in velocity, Δv = 0 m/s - 11.1 m/s = -11.1 m/s
+*   Time interval, Δt = 10 ms = 0.01 s
+*   Acceleration, a = Δv / Δt = -11.1 m/s / 0.01 s = -1110 m/s²
+*   Force, F = ma = (62 kg)(-1110 m/s²) = -68820 N
+
+**Scenario 2: With seatbelt (100 ms to stop)**
+
+*   Δv = -11.1 m/s
+*   Δt = 100 ms = 0.1 s
+*   a = Δv / Δt = -11.1 m/s / 0.1 s = -111 m/s²
+*   F = ma = (62 kg)(-111 m/s²) = -6882 N
+
+**Difference in Force**
+
+*   ΔF = |-68820 N| - |-6882 N| = 68820 N - 6882 N = 61938 N
+
+The difference in force experienced by the driver is 61938 N.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,9.343,159,362,0,521
+qb2895bbbb4c9,PS2-3,,applied,1,"The law of conservation of momentum applies to all collisions, including perfectly inelastic collisions. The total momentum before the collision equals the total momentum after the collision.
+
+Momentum (p) is calculated as p = mv, where m is mass and v is velocity.
+
+Before the collision, the total momentum is:
+p<sub>before</sub> = (3m)(5 m/s) + (m)(-1 m/s) = 15m m/s - m m/s = 14m m/s
+
+After a perfectly inelastic collision, the objects stick together.  The combined mass is 3m + m = 4m. Let v<sub>final</sub> be the final velocity of the combined mass.
+
+The total momentum after the collision is:
+p<sub>after</sub> = (4m)v<sub>final</sub>
+
+Therefore:
+14m m/s = (4m)v<sub>final</sub>
+v<sub>final</sub> = (14m m/s) / (4m) = 3.5 m/s
+
+The velocity of the resulting object is 3.5 m/s.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,6.103,136,234,0,370
+q80a388cb9c4d,PS2-4,,vocab,1,"An object has neutral charge when it has an equal number of positive and negative charges. 
+
+Specifically, matter is composed of atoms which contain positively charged protons and negatively charged electrons.  If the number of protons and electrons are equal, the positive and negative charges cancel out, resulting in a net charge of zero – a neutral charge.  Charge is a fundamental property, measured in Coulombs (C).",gemma-3-27b-it,gemma-3-27b-it,stop,0,,2.295,92,83,0,175
+qb1d094e1041f,PS2-4,,vocab,1,"Electrostatic describes the phenomenon of charges being at rest. It specifically refers to the properties and behaviors of stationary electric charges. This includes concepts like Coulomb's Law, electric fields created by static charges, and electric potential energy due to their positions. Essentially, ""electro-"" relates to electricity, and ""static"" means stationary or at rest.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,1.95,86,69,0,155
+q9c659c4dedea,PS2-4,,conceptual,1,"An object gaining electrons is acquiring a net negative charge. Electrons have a negative elementary charge of -1.602 x 10⁻¹⁹ Coulombs (C). Therefore, increasing the number of electrons increases the net negative charge of the object.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,1.579,96,54,0,150
+qa02961180e18,PS2-4,,conceptual,1,"Coulomb's constant, *k* = 8.98755 × 10<sup>9</sup> N⋅m<sup>2</sup>/C<sup>2</sup>, appears to be constant in most everyday situations. However, *k* is related to the permittivity of free space, ε<sub>0</sub>, by the equation *k* = 1 / (4πε<sub>0</sub>). 
+
+The permittivity of free space is not fundamentally constant; it depends on the quantum vacuum state. Therefore, if the quantum vacuum state changes, ε<sub>0</sub>, and consequently *k*, can change.
+
+An example would be in the presence of a strong, time-varying gravitational field. Certain theories predict that strong gravitational fields can alter the quantum vacuum and thus change the permittivity of free space. This has not been experimentally verified, but such a change in *k* would occur in these extreme conditions.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,5.027,101,186,0,287
+qf213d0f93b70,PS2-4,,conceptual,1,"In a conductor, electric fields cannot exist within the material because free charges within the conductor would move in response to any field, neutralizing it. 
+
+Consider a point inside the conductor. If there were a net charge density, ρ, at that point, Gauss's Law states:
+
+∮ **E** ⋅ d**A** = Q<sub>enc</sub> / ε<sub>0</sub> = ρV / ε<sub>0</sub>
+
+where **E** is the electric field, d**A** is an infinitesimal area vector enclosing the point, Q<sub>enc</sub> is the enclosed charge, ε<sub>0</sub> is the permittivity of free space, and V is the volume enclosed by the Gaussian surface. 
+
+Since **E** = 0 inside a conductor, Q<sub>enc</sub> must also be zero. This means there is no net charge *inside* the volume.  Therefore, any excess charge placed on a conductor will distribute itself until it resides entirely on the surface, where it can exist without creating an electric field within the conductor.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,6.143,97,209,0,306
+q0fd8ae9abfe9,PS2-4,,applied,1,"Newton's Law of Universal Gravitation states that the gravitational force, *F*, between two objects with masses *m₁* and *m₂* separated by a distance *r* is:
+
+*F* = *G* *m₁* *m₂* / *r²*
+
+where *G* is the gravitational constant, 6.674e-11 N⋅m²/kg².
+
+Newton's Second Law states *F* = *m* *a*, where *a* is acceleration. 
+
+We can equate these two equations to find the acceleration of Earth towards the human:
+
+*G* *m₁* *m₂* / *r²* = *m₁* *a*
+
+Notice that the mass of Earth, *m₁*, cancels out:
+
+*G* *m₂* / *r²* = *a*
+
+Substituting the given values:
+
+*a* = (6.674e-11 N⋅m²/kg² * 62 kg) / (6.371e3 m)² 
+*a* = 6.54e-15 m/s²",gemma-3-27b-it,gemma-3-27b-it,stop,0,,6.388,139,250,0,389
+q01719092a9af,PS2-4,,applied,1,"Newton's Law of Gravitation states:
+
+F = G * (m₁ * m₂) / r²
+
+where:
+* F is the gravitational force
+* G is the gravitational constant (6.674e-11 N⋅m²/kg²)
+* m₁ and m₂ are the two masses
+* r is the distance between the centers of the two masses
+
+In this case, let m₁ be the mass of the Earth (M = 5.97e24 kg), m₂ be the mass of an object on Earth (m), and r be the radius of the Earth (R = 6.371e3 m).  Therefore:
+
+F = G * (M * m) / R²
+
+Since G, M, and R are constants for a given location on Earth, we can group them into a single constant, *g*:
+
+g = G * M / R²
+
+Substituting this into the gravitational force equation:
+
+F = m * (G * M / R²)
+F = m * g
+
+Calculating g:
+
+g = (6.674e-11 N⋅m²/kg²) * (5.97e24 kg) / (6.371e3 m)²
+g ≈ 9.81 m/s²
+
+Therefore, F = mg.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,7.681,151,287,0,438
+q3d7dba3b2cd4,PS2-5,Plan and conduct an investigation to provide evidence that an electric current can produce a magnetic field and that a changing magnetic field can produce an electric current.,vocab,1,"Ferromagnetic materials are strongly attracted to magnetic fields and can be magnetized themselves. This is due to the alignment of electron spins within the material, creating microscopic magnetic domains. These domains can align with an external field, resulting in a strong overall magnetization. Key examples include iron, nickel, and cobalt. This alignment persists even after the external field is removed, resulting in a permanent magnet, up to a certain temperature called the Curie temperature.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,2.942,86,87,0,173
+q4d419c5acbf7,PS2-5,,vocab,1,"Magnetic flux quantifies the amount of magnetic field passing through a given area. It is defined as the surface integral of the normal component of the magnetic field over the area. 
+
+Mathematically, magnetic flux (Φ) is expressed as:
+
+Φ = ∫ **B** ⋅ d**A**
+
+Where:
+* **B** is the magnetic field vector (in Tesla, T)
+* d**A** is the differential area vector (magnitude in square meters, m², direction normal to the surface)
+* Φ is the magnetic flux (in Weber, Wb)
+
+If the magnetic field is uniform and perpendicular to the area, this simplifies to:
+
+Φ = B * A
+
+The unit of magnetic flux, the Weber (Wb), is equivalent to a Tesla-meter squared (T⋅m²).  A larger magnetic flux indicates a stronger magnetic field or a larger area, or both.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,4.808,87,187,0,274
+q10efdf91aabf,PS2-5,,vocab,1,"Drift velocity is the average velocity of charge carriers (typically electrons) in a material due to an electric field. While individual electrons move randomly, the electric field causes a net drift in a particular direction. 
+
+It’s calculated as:
+
+v<sub>d</sub> = I / (n A q)
+
+where:
+
+*  v<sub>d</sub> is the drift velocity (m/s)
+*  I is the current (A)
+*  n is the charge carrier density (carriers/m<sup>3</sup>)
+*  A is the cross-sectional area of the material (m<sup>2</sup>)
+*  q is the charge of a single carrier (C)",gemma-3-27b-it,gemma-3-27b-it,stop,0,,3.776,88,143,0,231
+q38d09cf58555,PS2-4,,applied,1,"The acceleration of an electron 1 mm away from another electron is 8.99 x 10<sup>9</sup> m/s<sup>2</sup>.
+
+This is calculated using Coulomb's Law and Newton's Second Law. Coulomb's Law gives the force between two charges:
+
+F = k * q<sub>1</sub> * q<sub>2</sub> / r<sup>2</sup> 
+
+where:
+* F is the electrostatic force
+* k is Coulomb's constant (8.99 x 10<sup>9</sup> N⋅m<sup>2</sup>/C<sup>2</sup>)
+* q<sub>1</sub> and q<sub>2</sub> are the magnitudes of the charges (for an electron, q = -1.602 x 10<sup>-19</sup> C)
+* r is the distance between the charges (0.001 m)
+
+Plugging in the values:
+
+F = (8.99 x 10<sup>9</sup> N⋅m<sup>2</sup>/C<sup>2</sup>) * (1.602 x 10<sup>-19</sup> C) * (1.602 x 10<sup>-19</sup> C) / (0.001 m)<sup>2</sup> 
+F ≈ 2.31 x 10<sup>-28</sup> N
+
+Then, using Newton's Second Law (F = ma) to find the acceleration (a):
+
+a = F / m
+
+where m is the mass of an electron (9.11 x 10<sup>-31</sup> kg).
+
+a = (2.31 x 10<sup>-28</sup> N) / (9.11 x 10<sup>-31</sup> kg)
+a ≈ 8.99 x 10<sup>9</sup> m/s<sup>2</sup> 
+
+This acceleration is directed towards the other electron, as both electrons have the same (negative) charge and thus experience a repulsive force.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,10.567,98,418,0,516
+qe8ed081523d6,PS2-5,,conceptual,1,"An electron traveling through a magnetic field experiences a force perpendicular to both its velocity and the magnetic field direction. This force is described by the Lorentz force law:
+
+**F** = q(**v** x **B**)
+
+where:
+* **F** is the magnetic force
+* q is the charge of the electron (-1.602 x 10<sup>-19</sup> C)
+* **v** is the velocity of the electron
+* **B** is the magnetic field strength
+* 'x' denotes the cross product
+
+Because of the negative charge of the electron, the force is opposite to what it would be for a positive charge. If the electron's velocity is perpendicular to the magnetic field, it will move in a circular path. The radius *r* of this path is given by:
+
+r = mv / (qB)
+
+where *m* is the mass of the electron (9.109 x 10<sup>-31</sup> kg).  If the velocity has a component parallel to the magnetic field, the electron will move in a helical path.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,5.95,93,229,0,322
+q332ce2bc6a17,PS2-5,,conceptual,1,"The wires will attract each other. 
+
+When current flows through a wire, it creates a magnetic field around that wire. The magnetic field lines form concentric circles around the wire. If two wires have current flowing in the *same* direction, the magnetic field produced by one wire will exert a force on the moving charges in the other wire, and vice versa. This force is attractive.
+
+Specifically, the force per unit length between two parallel wires carrying currents $I_1$ and $I_2$ separated by a distance $r$ is given by:
+
+$F/L = \frac{\mu_0 I_1 I_2}{2 \pi r}$
+
+where $\mu_0 = 4\pi \times 10^{-7} \, \text{T}\cdot\text{m/A}$ is the permeability of free space. Since $I_1$ and $I_2$ are positive (same direction), $F/L$ is positive, indicating an attractive force.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,5.569,114,210,0,324
+qbc4f538011c7,PS2-4,,applied,1,"The electrostatic force between two electrons is given by Coulomb's Law:
+
+$F_e = k \frac{q_1 q_2}{r^2}$
+
+where $k = 8.9875 \times 10^9 \, \text{N m}^2/\text{C}^2$, $q_1 = q_2 = -1.602 \times 10^{-19} \, \text{C}$, and $r = 1 \, \text{pm} = 1 \times 10^{-12} \, \text{m}$.  Therefore,
+
+$F_e = (8.9875 \times 10^9 \, \text{N m}^2/\text{C}^2) \frac{(-1.602 \times 10^{-19} \, \text{C})^2}{(1 \times 10^{-12} \, \text{m})^2} = 2.307 \times 10^{-8} \, \text{N}$
+
+The gravitational force between two electrons is given by Newton's Law of Universal Gravitation:
+
+$F_g = G \frac{m_1 m_2}{r^2}$
+
+where $G = 6.674 \times 10^{-11} \, \text{N m}^2/\text{kg}^2$, $m_1 = m_2 = 9.109 \times 10^{-31} \, \text{kg}$, and $r = 1 \times 10^{-12} \, \text{m}$. Therefore,
+
+$F_g = (6.674 \times 10^{-11} \, \text{N m}^2/\text{kg}^2) \frac{(9.109 \times 10^{-31} \, \text{kg})^2}{(1 \times 10^{-12} \, \text{m})^2} = 5.494 \times 10^{-39} \, \text{N}$
+
+The ratio of the electrostatic force to the gravitational force is:
+
+$\frac{F_e}{F_g} = \frac{2.307 \times 10^{-8} \, \text{N}}{5.494 \times 10^{-39} \, \text{N}} = 4.19 \times 10^{30}$
+
+The electrostatic force is $10^{30}$ orders of magnitude greater than the gravitational force. Since the question asks how much *less* gravity is, the answer is approximately 31 orders of magnitude.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,17.166,112,588,0,700
+q25d2122d6a01,PS2-5,,conceptual,1,"You can increase the voltage received by a closed loop of wire in a magnetic field by increasing the strength of the magnetic field ($B$), increasing the area of the loop ($A$), increasing the speed at which the loop moves through the field or changes its orientation relative to the field, or by increasing the number of turns in the loop.
+
+The relationship is given by Faraday's Law of Induction:
+
+$V = -N \frac{d\Phi}{dt}$
+
+where:
+
+*  $V$ is the induced voltage (in volts)
+*  $N$ is the number of turns in the loop
+*  $\Phi$ is the magnetic flux through the loop, given by $\Phi = BA\cos{\theta}$ (in webers)
+*  $B$ is the magnetic field strength (in teslas)
+*  $A$ is the area of the loop (in square meters)
+*  $\theta$ is the angle between the magnetic field and the normal to the area
+*  $d\Phi/dt$ is the rate of change of magnetic flux with time.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,6.08,101,231,0,332
+q6214938b875c,PS2-5,,applied,1,"The enclosed current is the sum of all the currents. 
+
+I<sub>enclosed</sub> = 4 A + 4 A + 4 A + (-2 A) = 10 A.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,1.304,134,42,0,176
+q19866db0b279,PS2-5,,applied,1,"The magnitude of the magnetic field around a long straight wire is given by:
+
+B = (μ₀ * I) / (2π * r)
+
+where:
+* B is the magnetic field strength in Tesla (T)
+* μ₀ is the permeability of free space, equal to 4π × 10⁻⁷ T⋅m/A
+* I is the current in Amperes (A)
+* r is the distance from the wire in meters (m)
+
+Plugging in the values:
+
+B = (4π × 10⁻⁷ T⋅m/A * 0.5 A) / (2π * 1 m)
+B = (2π × 10⁻⁷ T⋅m/A * 0.5 A) / (π * 1 m)
+B = 1 × 10⁻⁷ T 
+
+Therefore, the magnetic field strength is 1 × 10⁻⁷ T.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,5.382,108,204,0,312
+q7c3f77c9fc44,PS2-5,,applied,1,"The voltmeter will read 0 V.
+
+Here's why:
+
+The electromotive force (EMF) induced in a loop due to a changing magnetic flux is given by Faraday's Law:
+
+EMF = -N * dΦ/dt
+
+where:
+* N is the number of turns in the loop (here, 10 wires)
+* Φ is the magnetic flux
+* t is time
+
+The magnetic flux Φ is given by:
+
+Φ = B * A * cos(θ)
+
+where:
+* B is the magnetic field strength (0.01 T)
+* A is the area of the loop (π * (0.3 m / 2)^2 = 0.0707 m²)
+* θ is the angle between the magnetic field and the normal to the loop
+
+Initially, θ = 0°, so cos(0°) = 1.  When the magnet flips 180°, θ = 180°, so cos(180°) = -1.
+
+The *change* in flux, dΦ, is therefore:
+
+dΦ = (B * A * cos(180°)) - (B * A * cos(0°)) =  -B * A - B * A = -2 * B * A
+
+dΦ = -2 * (0.01 T) * (0.0707 m²) = -0.001414 Wb
+
+The rate of change of flux, dΦ/dt, is:
+
+dΦ/dt = -0.001414 Wb / 0.01 s = -0.1414 Wb/s
+
+The induced EMF is:
+
+EMF = -10 * (-0.1414 Wb/s) = 1.414 V
+
+However, the voltmeter is connected to 10 *wires* in parallel, not 10 *turns*.  Since the wires are tightly bound, the flux through each wire is the same, and their individual EMFs are in phase and cancel. Therefore, the net EMF and voltmeter reading is 0 V.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,11.713,179,462,0,641
+q95dc3c1075b1,PS2-5,,applied,1,"The magnetic field inside a wire carrying a uniform current density is zero. 
+
+This can be shown using Ampere's Law. Consider a circular Amperian loop of radius *r* < *R* (where *R* is the radius of the wire) inside the wire. Ampere’s Law states:
+
+∮ **B** ⋅ d**l** = μ₀I<sub>enc</sub>
+
+where:
+*  **B** is the magnetic field
+*  d**l** is an element of length along the Amperian loop
+*  μ₀ = 4π × 10<sup>-7</sup> T⋅m/A is the permeability of free space
+*  I<sub>enc</sub> is the current enclosed by the Amperian loop.
+
+Since the current is uniformly distributed, the current density *J* is constant. The enclosed current is the current density multiplied by the area of the Amperian loop: I<sub>enc</sub> = Jπr<sup>2</sup>.  The magnetic field is constant in magnitude and tangent to the Amperian loop, so the dot product simplifies to:
+
+∮ B dl = B ∮ dl = B(2πr)
+
+Therefore:
+
+B(2πr) = μ₀Jπr<sup>2</sup>
+
+Solving for B:
+
+B = (μ₀J r) / 2
+
+However, for a uniform current *I* in a wire of radius *R*, the current density is J = I/(πR<sup>2</sup>). Substituting this into the equation for B,
+
+B = (μ₀ * I * r) / (2πR<sup>2</sup>)
+
+Since *r* is the radius of the Amperian loop (and thus less than *R*), the magnetic field will equal zero when the current is uniformly distributed. If the current is *not* uniformly distributed, this equation will give the magnetic field as a function of radius.
+
+In this case, the problem states the current is uniform. Therefore, the magnetic field at r = 0.05 m is 0 T.",gemma-3-27b-it,gemma-3-27b-it,stop,0,,12.966,136,435,0,571
